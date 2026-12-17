@@ -1,4 +1,4 @@
-# Aurea 开发进度与待完成清单 v0.9
+# Aurea（对外名 Aureate）开发进度与待完成清单 v1.0
 
 **日期**：2026-12-17
 **范围**：`aurea/` Flutter 工程 + 配套文档 + 素材入包状态
@@ -11,6 +11,7 @@
 **v0.7**：决策 8 款灵物全部上架（1 免费 + 7 付费，SKU 清单不变）；git 仓库初始化并完成首次提交。
 **v0.8**：7 个 ASC 内购商品配置与英文描述出稿（照抄清单 + 机器可读 JSON + 自检脚本，含禁用词负向测试）。
 **v0.9**：上线前准备：新建 Bundle ID `com.mingzheyang.aurea`（ASC `3U95YBBN9A`），建 App Store 分发 profile `Aurea App Store`，工程 Bundle ID 同步、签名修正（Apple Distribution + Pods 不二次签名）。
+**v1.0**：`Aurea` 名称在 ASC 被占用，对外显示名改为 **Aureate**；工程内 4 处显示名同步（Info.plist / app title / 启动错误文案 / 分享文案）；Bundle ID、SKU 与工程代号不变。
 
 ---
 
@@ -79,7 +80,7 @@
 | ~~**P0**~~ | ~~R11 规则与品牌冲突~~ | **v0.4 已关闭**：按 §4 第二人称硬约束豁免 `you`，其余开头词仍去重；`--strict` exit 0 | 已解决 |
 | ~~**P0**~~ | ~~Shadow 牌面未接进代码~~ | **v0.3 已关闭**：`Card.artPathFor()` 按朝向选图，48 张一一对应 | 已解决 |
 | ~~**P0**~~ | ~~StoreKit 2 未接~~ | **v0.6 已关闭**：自写通道 + 本地验签 + 先落库后 finish + 恢复/对账/撤销；`flutter build ios` 通过 | 已解决 |
-| **P1** | ASC App 记录、商品与沙盒未配置 | Bundle ID `com.mingzheyang.aurea`（`3U95YBBN9A`）与分发 profile 已建；**ASC App 记录需网页手工创建（API 不支持 POST /v1/apps）**；7 个 SKU 配置与描述已备好（`Aurea-ASC商品上架清单-v1.md`），尚未在 ASC 手工建商品，也无沙盒账号 | 未配置前购买返回 `PRODUCT_NOT_FOUND`，四条支付路径无法验证 |
+| **P1** | ASC App 记录、商品与沙盒未配置 | Bundle ID `com.mingzheyang.aurea`（`3U95YBBN9A`）与分发 profile 已建；**ASC App 记录需网页手工创建（API 不支持 POST /v1/apps），App 名称填 `Aureate`（`Aurea` 已被占用）**；7 个 SKU 配置与描述已备好（`Aurea-ASC商品上架清单-v1.md`），尚未在 ASC 手工建商品，也无沙盒账号 | 未配置前购买返回 `PRODUCT_NOT_FOUND`，四条支付路径无法验证 |
 | ~~**P1**~~ | ~~5 款灵物无三态视频~~ | **v0.2 已关闭**：15 条转码入包，24/24 全齐 | 已解决 |
 | **P1** | 真机观感未验证 | 视频三态切换、HEVC 硬解、字体渲染、触觉渐强、通知实际送达 | 最后一批视频部署时设备掉线，未跑完 |
 | **P2** | 埋点无后台 | 只有 debugPrint | 分享率这条唯一标准目前**采不到数据** |
@@ -125,7 +126,7 @@
    - 8 款源素材除 Ember 外全是 1:1 方形，靠四边淡出扩成竖屏；后续若再补素材，建议美术直接出 9:16 省一道处理
 
 6. **在 App Store Connect 配置 7 个非消耗型商品并跑沙盒四路径**（配置已备好，待人工录入）
-   - **前置 0**：在 ASC 网页新建 App 记录（Bundle ID 选 `com.mingzheyang.aurea`，SKU 建议 `aurea-ios-001`，主语言 en-US）。ASC API 不支持创建 App，只能网页操作
+   - **前置 0**：在 ASC 网页新建 App 记录（名称填 **`Aureate`**，Bundle ID 选 `com.mingzheyang.aurea`，SKU 建议 `aurea-ios-001`，主语言 en-US）。ASC API 不支持创建 App，只能网页操作
    - 照抄清单：`Aurea-ASC商品上架清单-v1.md`（含 7 个 Product ID、类型、美元 price point、显示名、英文描述、审核截图规格）
    - 机器可读源：`tools/asc_products.json`；自检：`python3 tools/check_asc_products.py`（三方 SKU 一致 + 描述禁用词，已做负向测试）
    - 商品 ID 严格照 `tools/sku_manifest.json`（tide / orbit / prism / bloom / monolith / lattice / halo）；**Ember 不建商品**（免费款）

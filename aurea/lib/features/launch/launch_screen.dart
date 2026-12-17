@@ -62,7 +62,7 @@ class _LaunchScreenState extends ConsumerState<LaunchScreen> {
                     const Text('AUREA', style: AureaType.micro),
                     const SizedBox(height: AureaSpace.s5),
                     Text(
-                      'Aurea could not load its content. '
+                      'Aureate could not load its content. '
                       'Please update the app and try again.',
                       textAlign: TextAlign.center,
                       style: AureaType.uiSmall.copyWith(

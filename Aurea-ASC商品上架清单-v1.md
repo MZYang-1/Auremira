@@ -1,9 +1,10 @@
-# Aurea · App Store Connect 内购商品上架清单 v1
+# Aureate（工程代号 Aurea）· App Store Connect 内购商品上架清单 v1
 
 **日期**：2026-12-17
 **用途**：在 App Store Connect 手工创建 7 个非消耗型内购商品时逐项照抄，并作为上架前核对清单。
 **数据来源**：`aurea/tools/asc_products.json`（机器可读单一事实来源）、`aurea/assets/content/objects.json`、`aurea/tools/sku_manifest.json`。
 **重要说明**：当前工程没有 ASC API 凭证、也没有 fastlane 配置，因此本清单不能自动创建商品；需由持证账号在网页或 App Store Connect App 手工录入。录入后把实际状态回填到本文第 5 节。
+**命名变更（2026-12-17）**：`Aurea` 在 App Store Connect 已被占用（美区在架有 `Aurea - Video Editor`、`Aurea — Daily Wisdom` 等），App Store 显示名改为 **`Aureate`**（Aurea 的英文同源形容词，意为“金色的、灿烂的”）。Bundle ID `com.mingzheyang.aurea`、Product ID `aurea.object.*`、工程内 `Aurea*` 类名与文档名全部不变，仅对外显示名变更。
 
 ---
 
@@ -14,7 +15,7 @@
 | 0.1 | 付费协议 | Account Holder 已接受 Paid Apps Agreement（未完成则 App 只能是免费，内购无法提交） | ☐ |
 | 0.2 | 税务与银行 | 美国区税务表格（W-8BEN 等非美国居民）与收款银行已通过审核 | ☐ |
 | 0.3 | 角色权限 | 登录账号具备 Account Holder / Admin / App Manager，可建内购 | ☐ |
-| 0.4 | App 记录 | Aurea 的 App 记录已创建，Bundle ID 与 `ios/Runner.xcodeproj` 一致 | ☐ |
+| 0.4 | App 记录 | **Aureate** 的 App 记录已创建（名称不可填 `Aurea`，已被占用）；Bundle ID 与 `ios/Runner.xcodeproj` 一致（`com.mingzheyang.aurea`）；副标题建议 `Daily Ritual & Cards`（≤30 字符） | ☐ |
 | 0.5 | 沙盒账号 | 已建至少一个 Sandbox Tester（建议再备一个未成年人账号测 Ask to Buy） | ☐ |
 
 > 价格背景：Apple 自 2023 年起取消数字价格档位（tier），改为 price point；下表直接给美元价格点，在 ASC 里按金额选即可，不用换算 tier。价格以美国区为准，其余 174 个 storefront 由 Apple 自动换算，本 App 首期只上美国区。
@@ -35,7 +36,7 @@
 
 **不建商品**：Ember（`aurea.object.ember`）——免费引流款，`objects.json` 中 `sku: null`，`unlockType: free`。给它建内购会导致付费墙逻辑与文案不一致。
 
-**创建路径**：App Store Connect → Aurea → **In-App Purchases** → `+` → 选 **Non-consumable** → 逐项填 Product ID 与 Display Name → 保存后进入每个商品的 **App Store Localization** 填描述与审核截图 → 最后 **Pricing** 选美元价格点。
+**创建路径**：App Store Connect → Aureate → **In-App Purchases** → `+` → 选 **Non-consumable** → 逐项填 Product ID 与 Display Name → 保存后进入每个商品的 **App Store Localization** 填描述与审核截图 → 最后 **Pricing** 选美元价格点。
 
 ---
 
