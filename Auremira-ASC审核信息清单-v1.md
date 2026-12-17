@@ -99,7 +99,7 @@ First release. A quiet 30-second ritual: light your object, draw one card, and k
 | 隐私政策网址（Privacy Policy URL） | **待回填** | 上传 `site/privacy.html` 后的 https 地址（必填） |
 | 营销网址（Marketing URL） | 可选 | 上传 `site/index.html` 后的 https 地址 |
 
-> 三个页面都在 `site/` 下，纯静态、无外部 CDN 依赖（字体已随包放在 `site/assets/fonts/`）。上传整个 `site/` 目录即可，三个页面互相有导航链接。页面内联系方式目前写的是 `mingzheyang@hotmail.com`，如需换成专用支持邮箱请全局替换。
+> 三个页面都在 `site/` 下，纯静态、无外部 CDN 依赖（字体已随包放在 `site/assets/fonts/`）。上传整个 `site/` 目录即可，三个页面互相有导航链接。页面内联系方式统一为 `aurelight@163.com`。
 
 ---
 
@@ -110,7 +110,7 @@ First release. A quiet 30-second ritual: light your object, draw one card, and k
 | 登录要求 | 勾选「否」（无登录、无演示账号） |
 | 联系姓名 | `[CONTACT NAME]`（待填） |
 | 联系电话 | `[CONTACT PHONE]`（待填） |
-| 联系邮箱 | `[CONTACT EMAIL]`（待填，建议与支持页一致） |
+| 联系邮箱 | `aurelight@163.com`（已与支持页、隐私页一致） |
 | 备注（Notes） | 见下方，直接粘贴 |
 
 ```text
@@ -166,5 +166,5 @@ python3 tools/copy_authoring/precheck.py
 | 2 | 审核截图 | ⬜ 你在准备 | 6.9" 竖屏 1320×2868 或 1290×2796，sRGB 无 alpha，≥3 张（建议：仪式页、阅读页、收藏架/付费墙） |
 | 3 | 7 个内购的审核截图 | ⬜ 待补 | 每个 SKU ≥1 张，上传后内购才会从 `MISSING_METADATA` 转 Ready to Submit |
 | 4 | 三个页面托管 + URL 回填 | ⬜ 待上传 | 上传 `site/` 后把 Support / Privacy / Marketing URL 填进 ASC 与 `asc_metadata.json` |
-| 5 | 占位符替换 | ⬜ 待填 | 版权里的 `[LEGAL NAME]`、审核联系人的 `[CONTACT NAME]/[PHONE]/[EMAIL]`、支持页邮箱如需更换 |
+| 5 | 占位符替换 | ⬜ 待填 | 版权里的 `[LEGAL NAME]`、审核联系人的 `[CONTACT NAME]/[PHONE]`（邮箱已填 `aurelight@163.com`） |
 | 6 | 构建上传 | ⬜ 待做 | `flutter build ipa` 后通过 Xcode Organizer / Transporter 上传，选构建版本并提交审核 |

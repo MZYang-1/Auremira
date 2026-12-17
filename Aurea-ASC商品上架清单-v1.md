@@ -38,7 +38,7 @@
 
 **ASC 建档状态（2026-12-17）**：7 个商品已通过 ASC API 全部创建成功（app id `6848506109`），类型 `NON_CONSUMABLE`，均已写入 en-US 名称/描述、美元价格点（2.99/3.99/4.99/5.99）、全 175 区域可用性。当前状态 `MISSING_METADATA`，只差**审核截图**（见 §3）。各商品 ASC 资源 ID 见 §7。
 
-**创建路径**：App Store Connect → Aurelight → **In-App Purchases** → `+` → 选 **Non-consumable** → 逐项填 Product ID 与 Display Name → 保存后进入每个商品的 **App Store Localization** 填描述与审核截图 → 最后 **Pricing** 选美元价格点。
+**创建路径**：App Store Connect → Auremira → **In-App Purchases** → `+` → 选 **Non-consumable** → 逐项填 Product ID 与 Display Name → 保存后进入每个商品的 **App Store Localization** 填描述与审核截图 → 最后 **Pricing** 选美元价格点。
 
 ---
 

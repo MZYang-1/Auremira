@@ -46,7 +46,7 @@
     "signInRequired": false,
     "demoAccount": "不适用（无登录）",
     "contactName": "[CONTACT NAME]",
-    "contactEmail": "[CONTACT EMAIL]",
+    "contactEmail": "aurelight@163.com",
     "contactPhone": "[CONTACT PHONE]",
     "notes": "Thank you for reviewing Auremira.\n\n• No account or login is required. Every part of the app works offline.\n• The core flow is free: open the app, complete onboarding (birthday and notifications are optional), then light the object and draw the day's card.\n• In-app purchases are seven non-consumable object unlocks (aurea.object.*). They unlock animated objects only — the daily card flow and all text content are available without them. To view the paywall: open the Collection tab and tap any locked object.\n• No user data is collected, no analytics SDK is included, and no third-party tracking is present.\n• The app is a tool for reflection. It does not provide medical, psychological, financial, or spiritual advice."
   },
