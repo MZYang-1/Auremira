@@ -10,6 +10,8 @@
   4. displayName / priceUSD / objectId / sortOrder 与 objects.json 对齐
   5. 英文描述不含 tools/wordlists/ 下任何禁用词组（整词匹配，allowlist 豁免）
   6. 英文描述为纯 ASCII 可见字符（en-US 本地化不得混入中文）
+  7. 英文描述 ≤ 55 字符（ASC 内购本地化 description 字段硬上限，2026-12-17 实测）
+  8. 英文描述含解锁定位（unlock / yours to keep），防止被改成功效话术
 """
 
 import json
@@ -97,9 +99,12 @@ def check() -> int:
         for name, phrase in banned:
             if re.search(r"(?<![a-z])" + re.escape(phrase) + r"(?![a-z])", low):
                 errors.append(f"{pid} 描述命中禁用词 [{name}]: {phrase!r}")
-        # 固定定位句必须存在（防止有人改成功效话术）
-        if "permanent addition to your collection" not in text:
-            warnings.append(f"{pid} 描述缺少固定定位句，请确认是否为有意的改写")
+        # ASC 内购本地化 description 硬上限 55 字符
+        if len(text) > 55:
+            errors.append(f"{pid} 描述 {len(text)} 字符，超过 ASC 上限 55")
+        # 解锁定位必须存在（防止有人改成功效话术）
+        if "unlock" not in low and "yours to keep" not in low:
+            warnings.append(f"{pid} 描述缺少解锁定位（unlock / yours to keep），请确认是否为有意的改写")
 
     return 0 if not errors else 1
 
@@ -115,5 +120,5 @@ if __name__ == "__main__":
     if errors:
         print(f"\n失败：{len(errors)} 项错误")
         sys.exit(1)
-    print(f"通过：SKU 三方一致、显示名/价格对齐、描述过禁用词（{len(warnings)} 警告）")
+    print(f"通过：SKU 三方一致、显示名/价格对齐、描述 ≤55 字符且过禁用词（{len(warnings)} 警告）")
     sys.exit(0)

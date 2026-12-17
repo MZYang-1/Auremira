@@ -1,10 +1,10 @@
-# Aurelight（工程代号 Aurea）· App Store Connect 内购商品上架清单 v1
+# Auremira（工程代号 Aurea）· App Store Connect 内购商品上架清单 v1
 
 **日期**：2026-12-17
 **用途**：在 App Store Connect 手工创建 7 个非消耗型内购商品时逐项照抄，并作为上架前核对清单。
 **数据来源**：`aurea/tools/asc_products.json`（机器可读单一事实来源）、`aurea/assets/content/objects.json`、`aurea/tools/sku_manifest.json`。
 **重要说明**：当前工程没有 ASC API 凭证、也没有 fastlane 配置，因此本清单不能自动创建商品；需由持证账号在网页或 App Store Connect App 手工录入。录入后把实际状态回填到本文第 5 节。
-**命名变更（2026-12-17）**：`Aurea`、`Aureate`、`Auriel` 在 App Store Connect 均提示被占用，App Store 显示名定为 **`Aurelight`**（aurum 金 + light 光，意为“金色之光”；美英加澳德日六区精确无占用）。Bundle ID `com.mingzheyang.aurea`、Product ID `aurea.object.*`、工程内 `Aurea*` 类名与文档名全部不变，仅对外显示名变更。
+**命名变更（2026-12-17）**：`Aurea`、`Aureate`、`Auriel`、`Aurelight` 在 App Store Connect 均提示被占用，**最终 ASC App 记录名为 `Auremira`**（aurum 金 + mira 凝望；App 资源 ID `6848506109`，SKU `aurea-ios-001`），工程 4 处显示名已同步为 `Auremira`。Bundle ID `com.mingzheyang.aurea`、Product ID `aurea.object.*`、工程内 `Aurea*` 类名与文档名全部不变。
 
 ---
 
@@ -15,7 +15,7 @@
 | 0.1 | 付费协议 | Account Holder 已接受 Paid Apps Agreement（未完成则 App 只能是免费，内购无法提交） | ☐ |
 | 0.2 | 税务与银行 | 美国区税务表格（W-8BEN 等非美国居民）与收款银行已通过审核 | ☐ |
 | 0.3 | 角色权限 | 登录账号具备 Account Holder / Admin / App Manager，可建内购 | ☐ |
-| 0.4 | App 记录 | **Aurelight** 的 App 记录已创建（名称不可填 `Aurea` / `Aureate` / `Auriel`，均已被占用）；Bundle ID 与 `ios/Runner.xcodeproj` 一致（`com.mingzheyang.aurea`）；副标题建议 `Daily Ritual & Cards`（≤30 字符） | ☐ |
+| 0.4 | App 记录 | **Auremira** 的 App 记录已创建（ASC id `6848506109`，SKU `aurea-ios-001`）；Bundle ID `com.mingzheyang.aurea` 与 `ios/Runner.xcodeproj` 一致 | ☑ |
 | 0.5 | 沙盒账号 | 已建至少一个 Sandbox Tester（建议再备一个未成年人账号测 Ask to Buy） | ☐ |
 
 > 价格背景：Apple 自 2023 年起取消数字价格档位（tier），改为 price point；下表直接给美元价格点，在 ASC 里按金额选即可，不用换算 tier。价格以美国区为准，其余 174 个 storefront 由 Apple 自动换算，本 App 首期只上美国区。
@@ -36,34 +36,38 @@
 
 **不建商品**：Ember（`aurea.object.ember`）——免费引流款，`objects.json` 中 `sku: null`，`unlockType: free`。给它建内购会导致付费墙逻辑与文案不一致。
 
+**ASC 建档状态（2026-12-17）**：7 个商品已通过 ASC API 全部创建成功（app id `6848506109`），类型 `NON_CONSUMABLE`，均已写入 en-US 名称/描述、美元价格点（2.99/3.99/4.99/5.99）、全 175 区域可用性。当前状态 `MISSING_METADATA`，只差**审核截图**（见 §3）。各商品 ASC 资源 ID 见 §7。
+
 **创建路径**：App Store Connect → Aurelight → **In-App Purchases** → `+` → 选 **Non-consumable** → 逐项填 Product ID 与 Display Name → 保存后进入每个商品的 **App Store Localization** 填描述与审核截图 → 最后 **Pricing** 选美元价格点。
 
 ---
 
 ## 2. 商品描述（逐项照抄 · en-US）
 
-每条两句：第一句来自 `objects.json` 已过审的视觉描述，第二句固定为"永久收藏的外观解锁"定位。全部避开 luck / fortune / will / predict / heal 等禁用词，不含任何功效暗示。
+**实测约束（2026-12-17）**：ASC 内购本地化 `description` 字段**硬上限 55 字符**（API 返回 `ENTITY_ERROR.ATTRIBUTE.INVALID.TOO_LONG`，上限 55）。早先的 150+ 字符长文案无法上架，已改用 ≤55 字符的短描述（`tools/asc_products.json` 的 `description`；长文案保留在 `descriptionLong` 仅备查）。
 
-### 1. aurea.object.tide — Tide — $2.99
-> A liquid sphere that never quite settles. Unlock Tide as a permanent addition to your collection - a new animated look for the daily ritual.
+每条第一句来自 `objects.json` 已过审的视觉描述，后半句为"永久解锁"定位；全部避开 luck / fortune / will / predict / heal 等禁用词，不含任何功效暗示。
 
-### 2. aurea.object.orbit — Orbit — $2.99
-> Concentric rings and a few small lights in motion. Unlock Orbit as a permanent addition to your collection - a new animated look for the daily ritual.
+### 1. aurea.object.tide — Tide — $2.99（55 字符）
+> A liquid sphere that never settles. Unlock it for good.
 
-### 3. aurea.object.prism — Prism — $3.99
-> A faceted prism that splits the light it is given. Unlock Prism as a permanent addition to your collection - a new animated look for the daily ritual.
+### 2. aurea.object.orbit — Orbit — $2.99（55 字符）
+> Concentric rings and moving lights. Unlock it for good.
 
-### 4. aurea.object.bloom — Bloom — $3.99
-> Geometric petals that open and close with your breath. Unlock Bloom as a permanent addition to your collection - a new animated look for the daily ritual.
+### 3. aurea.object.prism — Prism — $3.99（54 字符）
+> A faceted prism that splits light. Unlock it for good.
 
-### 5. aurea.object.monolith — Monolith — $4.99
-> A dark slab with light only at the edges. Unlock Monolith as a permanent addition to your collection - a new animated look for the daily ritual.
+### 4. aurea.object.bloom — Bloom — $3.99（54 字符）
+> Petals that open with your breath. Unlock it for good.
 
-### 6. aurea.object.lattice — Lattice — $4.99
-> A cubic lattice with light moving through it. Unlock Lattice as a permanent addition to your collection - a new animated look for the daily ritual.
+### 5. aurea.object.monolith — Monolith — $4.99（54 字符）
+> A dark slab lit only at the edges. Unlock it for good.
 
-### 7. aurea.object.halo — Halo — $5.99
-> A ring of light and the dust inside it. Unlock Halo as a permanent addition to your collection - a new animated look for the daily ritual.
+### 6. aurea.object.lattice — Lattice — $4.99（53 字符）
+> A cubic lattice with light moving through. Unlock it.
+
+### 7. aurea.object.halo — Halo — $5.99（54 字符）
+> A ring of light and the dust inside it. Yours to keep.
 
 **中文释义（仅备查，不提交）**：见 `aurea/tools/asc_products.json` 的 `descriptionZh` 字段。美国区 en-US 本地化只提交上面英文。
 
@@ -98,12 +102,13 @@
 
 ## 5. 录入后核对清单（每建完一个勾一个）
 
-- [ ] Product ID 与总表逐字符一致（建议从本表复制，不要手打）
-- [ ] 类型选 Non-consumable（不是消耗型、不是订阅）
-- [ ] Display Name 与总表一致
-- [ ] en-US 描述粘贴自第 2 节，无中文字符
-- [ ] 价格点选对美元金额
-- [ ] 审核截图 ≥1 张，规格与红线符合第 3 节
+- [x] Product ID 与总表逐字符一致（2026-12-17 ASC API 建档，productId 原样写入）
+- [x] 类型选 Non-consumable（`inAppPurchaseType: NON_CONSUMABLE`）
+- [x] Display Name 与总表一致
+- [x] en-US 描述已写入（≤55 字符短描述，无中文字符）
+- [x] 价格点选对美元金额（baseTerritory=USA，2.99 / 3.99 / 4.99 / 5.99）
+- [x] 可用性：175 个区域全部勾选，`availableInNewTerritories: true`
+- [ ] 审核截图 ≥1 张，规格与红线符合第 3 节（唯一缺失项 → 当前 `MISSING_METADATA`）
 - [ ] Reviewed 状态为 Ready to Submit（ASC 内购状态）
 - [ ] 沙盒账号实测：购买成功 → 取消静默 → 已购恢复 → Ask to Buy 待批准
 - [ ] 重装后 Restore 能恢复；退款后本地权益被移除（对应 `removeEntitlement`）
@@ -130,9 +135,21 @@ python3 tools/copy_authoring/precheck.py        # 全部规则通过
 | 项 | 状态 |
 |---|---|
 | 商品配置清单与描述 | ✅ 完成（本文 + `tools/asc_products.json`） |
-| 禁用词与 SKU 一致性自检 | ✅ 见 `tools/check_asc_products.py` |
+| 禁用词、SKU 一致性与 ≤55 字符自检 | ✅ 见 `tools/check_asc_products.py`（含超长负向测试） |
 | Bundle ID `com.mingzheyang.aurea` | ✅ 已建（ASC `3U95YBBN9A`，已带 In-App Purchase 能力） |
-| ASC App 记录 | ⬜ 需网页手工新建（ASC API 不支持 CREATE apps） |
-| ASC 手工建 7 个商品 | ⬜ 待新建 App 记录后操作 |
-| 审核截图 | ⬜ 待真机在线后截取 |
-| 沙盒四路径 | ⬜ 待商品配置完成后验证 |
+| ASC App 记录 | ✅ 已建：**Auremira**，App id `6848506109`，SKU `aurea-ios-001` |
+| ASC 7 个内购商品 | ✅ 已通过 API 建档（下表），状态 `MISSING_METADATA` |
+| 审核截图 | ⬜ 待真机截图后上传（每个 SKU ≥1 张） |
+| 沙盒四路径 | ⬜ 商品转 Ready to Submit 后验证 |
+
+**ASC 内购资源 ID（2026-12-17）**
+
+| Product ID | 显示名 | 价格 | ASC IAP ID |
+|---|---|---|---|
+| `aurea.object.tide` | Tide | $2.99 | `6848507950` |
+| `aurea.object.orbit` | Orbit | $2.99 | `6848508230` |
+| `aurea.object.prism` | Prism | $3.99 | `6848508345` |
+| `aurea.object.bloom` | Bloom | $3.99 | `6848508347` |
+| `aurea.object.monolith` | Monolith | $4.99 | `6848508091` |
+| `aurea.object.lattice` | Lattice | $4.99 | `6848508332` |
+| `aurea.object.halo` | Halo | $5.99 | `6848508356` |

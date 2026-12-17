@@ -44,7 +44,7 @@ class FakeShareActions implements ShareActions {
 const String kAppStoreUrl = 'https://apps.apple.com/app/id0000000000';
 
 /// 分享面板附带的文本：只有一句自我定位 + 链接，**不做任何承诺/占卜暗示**。
-const String kShareCaption = 'A quiet moment, from Aurelight.\n$kAppStoreUrl';
+const String kShareCaption = 'A quiet moment, from Auremira.\n$kAppStoreUrl';
 
 class DeviceShareActions implements ShareActions {
   const DeviceShareActions();
