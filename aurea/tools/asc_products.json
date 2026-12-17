@@ -1,0 +1,79 @@
+{
+  "note": "App Store Connect 内购商品单一事实来源。7 款付费灵物，全部 Non-consumable（非消耗型，可恢复）。Product ID 必须与 objects.json / sku_manifest.json 一致；改动此文件须同步 ASC 并重新核对。价格用美元 price point（Apple 2023 起已取消数字 tier）。描述只讲视觉与内容，不含功效暗示，已过 tools/wordlists 全部禁用词检查。",
+  "version": 1,
+  "updatedAt": "2026-12-17",
+  "storefront": "en-US",
+  "productType": "non-consumable",
+  "displayNameSource": "objects.json.name",
+  "screenshotSpec": {
+    "required": "每个 SKU 至少 1 张，建议 2 张（付费墙 + 解锁后舞台）",
+    "size": "1320x2868 或 1290x2796（6.9-inch iPhone 竖屏）",
+    "format": "PNG 或 JPEG，sRGB，无 alpha / 透明通道",
+    "content": "展示该灵物的付费墙与解锁后的动画外观；不得出现功效暗示、倒计时、'仅此一次' 等诱导性文案"
+  },
+  "products": [
+    {
+      "productId": "aurea.object.tide",
+      "objectId": "tide",
+      "displayName": "Tide",
+      "priceUSD": "2.99",
+      "description": "A liquid sphere that never quite settles. Unlock Tide as a permanent addition to your collection - a new animated look for the daily ritual.",
+      "descriptionZh": "一颗始终不肯完全静止的液态球体。解锁 Tide，作为收藏中永久保留的一件作品——为每日仪式增添一种全新动态外观。（中文仅作参考；en-US 上架只提交英文）",
+      "sortOrder": 2
+    },
+    {
+      "productId": "aurea.object.orbit",
+      "objectId": "orbit",
+      "displayName": "Orbit",
+      "priceUSD": "2.99",
+      "description": "Concentric rings and a few small lights in motion. Unlock Orbit as a permanent addition to your collection - a new animated look for the daily ritual.",
+      "descriptionZh": "同心环与几点缓缓移动的光。解锁 Orbit，作为收藏中永久保留的一件作品——为每日仪式增添一种全新动态外观。（中文仅作参考）",
+      "sortOrder": 3
+    },
+    {
+      "productId": "aurea.object.prism",
+      "objectId": "prism",
+      "displayName": "Prism",
+      "priceUSD": "3.99",
+      "description": "A faceted prism that splits the light it is given. Unlock Prism as a permanent addition to your collection - a new animated look for the daily ritual.",
+      "descriptionZh": "一枚切割棱镜，将照进来的光分开。解锁 Prism，作为收藏中永久保留的一件作品——为每日仪式增添一种全新动态外观。（中文仅作参考）",
+      "sortOrder": 4
+    },
+    {
+      "productId": "aurea.object.bloom",
+      "objectId": "bloom",
+      "displayName": "Bloom",
+      "priceUSD": "3.99",
+      "description": "Geometric petals that open and close with your breath. Unlock Bloom as a permanent addition to your collection - a new animated look for the daily ritual.",
+      "descriptionZh": "随呼吸般开合的几何花瓣。解锁 Bloom，作为收藏中永久保留的一件作品——为每日仪式增添一种全新动态外观。（中文仅作参考）",
+      "sortOrder": 5
+    },
+    {
+      "productId": "aurea.object.monolith",
+      "objectId": "monolith",
+      "displayName": "Monolith",
+      "priceUSD": "4.99",
+      "description": "A dark slab with light only at the edges. Unlock Monolith as a permanent addition to your collection - a new animated look for the daily ritual.",
+      "descriptionZh": "一块只在边缘透光的深色石板。解锁 Monolith，作为收藏中永久保留的一件作品——为每日仪式增添一种全新动态外观。（中文仅作参考）",
+      "sortOrder": 6
+    },
+    {
+      "productId": "aurea.object.lattice",
+      "objectId": "lattice",
+      "displayName": "Lattice",
+      "priceUSD": "4.99",
+      "description": "A cubic lattice with light moving through it. Unlock Lattice as a permanent addition to your collection - a new animated look for the daily ritual.",
+      "descriptionZh": "光在其中流动的立方晶格。解锁 Lattice，作为收藏中永久保留的一件作品——为每日仪式增添一种全新动态外观。（中文仅作参考）",
+      "sortOrder": 7
+    },
+    {
+      "productId": "aurea.object.halo",
+      "objectId": "halo",
+      "displayName": "Halo",
+      "priceUSD": "5.99",
+      "description": "A ring of light and the dust inside it. Unlock Halo as a permanent addition to your collection - a new animated look for the daily ritual.",
+      "descriptionZh": "一圈光，与光里的尘埃。解锁 Halo，作为收藏中永久保留的一件作品——为每日仪式增添一种全新动态外观。（中文仅作参考）",
+      "sortOrder": 8
+    }
+  ]
+}

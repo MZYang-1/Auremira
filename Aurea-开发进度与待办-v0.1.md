@@ -1,4 +1,4 @@
-# Aurea 开发进度与待完成清单 v0.7
+# Aurea 开发进度与待完成清单 v0.8
 
 **日期**：2026-12-17
 **范围**：`aurea/` Flutter 工程 + 配套文档 + 素材入包状态
@@ -9,6 +9,7 @@
 **v0.5**：修复审校重放脚本的版本号幂等性与 dry-run 写盘瑕疵。
 **v0.6**：StoreKit 2 自写通道接入（购买/验签/落库/恢复/对账/撤销），iOS 构建通过；测试 175→192。
 **v0.7**：决策 8 款灵物全部上架（1 免费 + 7 付费，SKU 清单不变）；git 仓库初始化并完成首次提交。
+**v0.8**：7 个 ASC 内购商品配置与英文描述出稿（照抄清单 + 机器可读 JSON + 自检脚本，含禁用词负向测试）。
 
 ---
 
@@ -36,6 +37,7 @@
 | 本地通知 | ✅ 完成 | Swift `NotificationsChannel`（UNUserNotificationCenter）+ Dart 抽象 + 设置页排程 |
 | 埋点 | ⚠️ 契约完成 / 无后台 | `NoopAnalytics` 打日志 + `RecordingAnalytics` 供测试；购买链路已埋 `purchase_started/completed/failed`、`restore_started`；TelemetryDeck 属 M2 |
 | 内购（StoreKit 2） | ✅ 完成 | 自写 MethodChannel/EventChannel；商品查询、购买、恢复、权威对账、退款/撤销；`flutter build ios` 通过 |
+| 内购商品上架配置 | ✅ 已备好 / 待人工录入 | `Aurea-ASC商品上架清单-v1.md` + `tools/asc_products.json` + `tools/check_asc_products.py`（自检 + 负向测试通过） |
 | 文案内容 | ✅ 完成 | 288 条 active（272 条新稿 + 16 条样稿）已人工审校通过；13 处修订；contentVersion 3；`--strict` 0 blocking / 0 warnings |
 | 牌面素材 | ✅ 完成 | 48 Upright + 48 Shadow WebP 全在包内；`Card.artPathFor(orientation)` 按朝向选图，阅读页两种朝向各显其图 |
 | 灵物视频素材 | ✅ 完成 | 8 款 × 3 态 = 24/24 条 HEVC `hvc1` 竖屏无音轨全部入包（新 15 条 12.8MB） |
@@ -76,7 +78,7 @@
 | ~~**P0**~~ | ~~R11 规则与品牌冲突~~ | **v0.4 已关闭**：按 §4 第二人称硬约束豁免 `you`，其余开头词仍去重；`--strict` exit 0 | 已解决 |
 | ~~**P0**~~ | ~~Shadow 牌面未接进代码~~ | **v0.3 已关闭**：`Card.artPathFor()` 按朝向选图，48 张一一对应 | 已解决 |
 | ~~**P0**~~ | ~~StoreKit 2 未接~~ | **v0.6 已关闭**：自写通道 + 本地验签 + 先落库后 finish + 恢复/对账/撤销；`flutter build ios` 通过 | 已解决 |
-| **P1** | ASC 商品与沙盒未配置 | `tools/sku_manifest.json` 的 7 个 SKU 尚未在 App Store Connect 建为非消耗型商品，也无沙盒账号 | 未配置前购买返回 `PRODUCT_NOT_FOUND`，四条支付路径无法验证 |
+| **P1** | ASC 商品与沙盒未配置 | 7 个 SKU 配置与描述已备好（`Aurea-ASC商品上架清单-v1.md`），尚未在 ASC 手工建商品，也无沙盒账号 | 未配置前购买返回 `PRODUCT_NOT_FOUND`，四条支付路径无法验证 |
 | ~~**P1**~~ | ~~5 款灵物无三态视频~~ | **v0.2 已关闭**：15 条转码入包，24/24 全齐 | 已解决 |
 | **P1** | 真机观感未验证 | 视频三态切换、HEVC 硬解、字体渲染、触觉渐强、通知实际送达 | 最后一批视频部署时设备掉线，未跑完 |
 | **P2** | 埋点无后台 | 只有 debugPrint | 分享率这条唯一标准目前**采不到数据** |
@@ -121,12 +123,14 @@
 5. ~~**补 5 款灵物 × 3 态 = 15 条视频**~~ — **v0.2 已完成**（12.8MB 转码入包，24/24 齐）
    - 8 款源素材除 Ember 外全是 1:1 方形，靠四边淡出扩成竖屏；后续若再补素材，建议美术直接出 9:16 省一道处理
 
-6. **在 App Store Connect 配置 7 个非消耗型商品并跑沙盒四路径**
-   - 商品 ID 严格照 `tools/sku_manifest.json`（tide / orbit / prism / bloom / monolith / lattice / halo）
-   - 每款提交审核截图与本地化描述（只讲视觉与内容，不写功效）
+6. **在 App Store Connect 配置 7 个非消耗型商品并跑沙盒四路径**（配置已备好，待人工录入）
+   - 照抄清单：`Aurea-ASC商品上架清单-v1.md`（含 7 个 Product ID、类型、美元 price point、显示名、英文描述、审核截图规格）
+   - 机器可读源：`tools/asc_products.json`；自检：`python3 tools/check_asc_products.py`（三方 SKU 一致 + 描述禁用词，已做负向测试）
+   - 商品 ID 严格照 `tools/sku_manifest.json`（tide / orbit / prism / bloom / monolith / lattice / halo）；**Ember 不建商品**（免费款）
    - 沙盒账号验证：购买成功 / 取消静默 / 已购恢复 / Ask to Buy 待批准
    - 追加验收：重装后 restore 恢复、退款后本地权益被移除
    - 配置前购买会返回 `PRODUCT_NOT_FOUND`，这是预期，不是代码缺陷
+   - 前置：需账号持有人接受 Paid Apps Agreement + 税务银行审核通过；工程无 ASC API 凭证，无法代建
 
 7. **跑完真机验证清单**
    - 三态切换有无黑帧/卡顿（dormant→lit→bloom→lit）

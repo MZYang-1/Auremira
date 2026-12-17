@@ -338,7 +338,7 @@ fortune / luck / predict / destiny / tarot / horoscope / astrology / psychic / z
 | 反思树分支文案（P1） | 150–250 条 | 未开始 |
 | App Store 元数据 | 1 套 | 草案完成 |
 | 推送通知文案 | 约 30 条 | 未开始 |
-| 内购商品描述 | 约 20 条 | 未开始 |
+| 内购商品描述 | 7 条（P0 上架） | **已出稿**：7 款付费灵物英文描述，只讲视觉与内容、过全部禁用词检查；见 `Aurea-ASC商品上架清单-v1.md` §2 与 `aurea/tools/asc_products.json` |
 | **合计** | **约 1,700 条** | **完成约 35%** |
 
 ### 2026-12-14 批量出稿记录
