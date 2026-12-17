@@ -1,0 +1,203 @@
+{
+  "category": "relation",
+  "cards": {
+    "anchor": {
+      "tension": "你是所有人的地面——没有人问过地面累不累。",
+      "actions": [
+        "Ask someone to check on you this week.",
+        "Say that you are tired, without adding a reason.",
+        "Let one person help you with something small."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Their ground, and you cannot move anymore.",
+          "bright": "Let someone hold you today. Ask for it, do not wait.",
+          "hushed": "So good at holding on that nobody has learned to hold you. That is a cost, and it is invisible from the outside."
+        },
+        "upright": {
+          "blunt": "The steady one, and nobody asks how you are.",
+          "bright": "Even the steady ones need holding. Ask for some today.",
+          "hushed": "Holding the room together is a real gift. It is also a very lonely place to stand."
+        }
+      }
+    },
+    "boundary": {
+      "tension": "没有界限不叫善良——叫没人知道你在哪。",
+      "actions": [
+        "Say no to one thing without giving a reason.",
+        "Write down the limit you have not said out loud.",
+        "Notice who you move your limits for."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Line drawn, then moved for them.",
+          "bright": "State the limit once, in plain words, then keep it.",
+          "hushed": "Polite limits are invisible limits. A line has to be visible to do its job."
+        },
+        "upright": {
+          "blunt": "No limit, and you call it being a good friend.",
+          "bright": "Say no today, kindly, and do not explain it twice.",
+          "hushed": "A limit is not a punishment. It is how the people who love you know where you are."
+        }
+      }
+    },
+    "bridge": {
+      "tension": "总是你先跨过去——直到你发现没人也在往你这边走。",
+      "actions": [
+        "Contact the person you have been meaning to contact.",
+        "Ask them to meet you halfway, out loud.",
+        "Notice who has not crossed in a while."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Bridges built for people who never cross them.",
+          "bright": "Reach out once. If nothing comes back, stop building.",
+          "hushed": "Repairing everything is a role you learned early. One day you may notice that nobody repairs anything with you."
+        },
+        "upright": {
+          "blunt": "All the reaching in this one, and none from them.",
+          "bright": "Send the first message today. Be the bridge.",
+          "hushed": "Someone has to cross first. It is usually you, and it is not always fair. It is still worth doing."
+        }
+      }
+    },
+    "debt": {
+      "tension": "账本只有你在记，利息全由你付。",
+      "actions": [
+        "Name one thing you feel owed, out loud.",
+        "Pay back one small thing you have been putting off.",
+        "Notice who keeps the ledger in your relationships."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Accounts kept with people who never asked you to.",
+          "bright": "Name what you are owed, once, and let the answer come.",
+          "hushed": "Ledgers kept alone are expensive. The interest has been paid by you, every month."
+        },
+        "upright": {
+          "blunt": "Still paying for something you did not break.",
+          "bright": "Settle one old account today, even a small one.",
+          "hushed": "Some debts are real, and some you invented to keep someone close. You know which kind this is."
+        }
+      }
+    },
+    "distance": {
+      "tension": "距离可以是保护，也可以是慢慢变成习惯的消失。",
+      "actions": [
+        "Tell someone you need space, and for how long.",
+        "Write down what the distance is protecting.",
+        "Contact one person you have been avoiding."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Space, or months without letting anyone in.",
+          "bright": "Write to someone you have drifted from. One message.",
+          "hushed": "Distance started as protection and became a habit. Now you are not sure how to return from it."
+        },
+        "upright": {
+          "blunt": "Closer to them than to yourself.",
+          "bright": "Take the space you need. Say it out loud so nobody has to guess.",
+          "hushed": "A little space is not abandonment. Sometimes it is the only way two people stay in the same room."
+        }
+      }
+    },
+    "echo": {
+      "tension": "同一段对话换了不同的人反复出现——结尾从来没变过。",
+      "actions": [
+        "Write down the sentence you keep hearing from yourself.",
+        "Do one thing differently than you did last time.",
+        "Notice whose voice you are quoting."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Repeating a story you did not write.",
+          "bright": "Change one sentence in the pattern and see what happens.",
+          "hushed": "Same conversation, different people, for years. The words change. The ending does not."
+        },
+        "upright": {
+          "blunt": "Heard this before, and you are the one saying it again.",
+          "bright": "Notice the pattern today. Naming it is half the work.",
+          "hushed": "The same sentence keeps coming back to you. Maybe it is not a memory. Maybe it is something you are still trying to hear."
+        }
+      }
+    },
+    "mirror": {
+      "tension": "你在他们身上受不了的那部分，正是你一直没给过自己位置的那部分。",
+      "actions": [
+        "Say the thing without the sarcasm.",
+        "Ask what they meant before you decide what they meant.",
+        "Notice what you judge in them, and ask where you learned it."
+      ],
+      "texts": {
+        "shadow": {
+          "bright": "Stop measuring yourself against them. Their ruler is not yours.",
+          "hushed": "Their side of the argument ended years ago. You are still rehearsing yours."
+        },
+        "upright": {
+          "bright": "Watch who you judge today. Then ask what they are carrying.",
+          "hushed": "Annoyance is a mirror with bad lighting. The part you hate in them never got room in you."
+        }
+      }
+    },
+    "room": {
+      "tension": "你给所有人留了位置——留给自己的那个角正在变小。",
+      "actions": [
+        "Block one hour for yourself and defend it.",
+        "Say no to one request this week.",
+        "Notice what you do when you finally get time."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Easier to love when you are useful.",
+          "bright": "Take the hour. You do not have to justify it.",
+          "hushed": "So good at making room that you have forgotten you are allowed to take up some space."
+        },
+        "upright": {
+          "blunt": "Everyone gets room. You keep none.",
+          "bright": "Clear one hour today and put your name on it.",
+          "hushed": "Space has been made for everyone in your life. The corner you left for yourself is getting smaller."
+        }
+      }
+    },
+    "signal": {
+      "tension": "信号早就清楚了——你只是希望它是噪声，因为噪声更好原谅。",
+      "actions": [
+        "Write down what the people around you keep saying.",
+        "Act on one piece of feedback you have been ignoring.",
+        "Ask one person what they actually mean."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Proof has already been shown, and you keep asking for more.",
+          "bright": "Believe the pattern, not the hope. Then act on it.",
+          "hushed": "Messages keep arriving from everyone, and the only person not convinced is you."
+        },
+        "upright": {
+          "blunt": "Told twice already. You are waiting for a third.",
+          "bright": "Trust your first impression of the room today.",
+          "hushed": "The signal has been clear for a while. You have been hoping it was noise, because noise is easier to forgive."
+        }
+      }
+    },
+    "tether": {
+      "tension": "连着和被抱着不是一回事——你已经混淆了很久。",
+      "actions": [
+        "Make one decision without asking anyone.",
+        "Write down what you want, separate from them.",
+        "Spend one evening doing what you like, alone."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "No line between where they end and you begin.",
+          "bright": "Do one thing today without checking for their reaction.",
+          "hushed": "Cords stay attached long after the other person stops pulling. You are still holding yours."
+        },
+        "upright": {
+          "blunt": "Tied to someone who does not want to be tied.",
+          "bright": "Keep the people who pull you forward. Loosen the rest.",
+          "hushed": "Being connected is not the same as being held, though the two feel identical from the inside."
+        }
+      }
+    }
+  }
+}

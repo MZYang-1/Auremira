@@ -1,0 +1,203 @@
+{
+  "category": "shift",
+  "cards": {
+    "break": {
+      "tension": "碎掉可以是释放，也可以是你先动手砸的——两者感觉一样。",
+      "actions": [
+        "Decide whether it should end or just change.",
+        "Repair one small thing today.",
+        "Write down what broke, and what it made room for."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Broken on purpose, and called honesty.",
+          "bright": "Before you break it, ask whether you want it gone or just changed.",
+          "hushed": "Breaking things is one way to avoid the weight of keeping them."
+        },
+        "upright": {
+          "blunt": "It broke, and you are still standing. That is the whole story.",
+          "bright": "Pieces are enough to start with. Broken is not finished.",
+          "hushed": "Some things have to break to let the air in. It hurts, and it is not the end of the story."
+        }
+      }
+    },
+    "crossing": {
+      "tension": "你已经过去了，却还留一只脚在旧的那边。",
+      "actions": [
+        "Do one thing that belongs to your new life.",
+        "Stop keeping the old option open.",
+        "Tell someone which side you are on now."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "One foot still on the old side, just in case.",
+          "bright": "Both feet on this side. The other side is not going anywhere.",
+          "hushed": "Standing at the border so long that you have started to think the border is your home."
+        },
+        "upright": {
+          "blunt": "Far side, and still behaving like a visitor.",
+          "bright": "Made it across. Stand up straight.",
+          "hushed": "Crossed already, and the ground here is unfamiliar. It takes a while to learn the feel of new ground."
+        }
+      }
+    },
+    "eclipse": {
+      "tension": "被挡住的光还是你的光——只是你开始相信它没了。",
+      "actions": [
+        "Keep one small routine going, whatever happens today.",
+        "Write down what you are letting cover you.",
+        "Ask someone to remind you of something good."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Dimness has started to feel permanent.",
+          "bright": "A covering, not a loss. Keep the small routines going.",
+          "hushed": "Living in the shadow of something for so long that the light stopped feeling like yours."
+        },
+        "upright": {
+          "blunt": "Something is covering your light. It is not your light that is gone.",
+          "bright": "Dim days end. Do the small things until the light comes back.",
+          "hushed": "The light is still there, behind something large and passing. You do not have to push it away. It is moving on its own."
+        }
+      }
+    },
+    "fade": {
+      "tension": "淡出不等于消失——但你把它当成了消失。",
+      "actions": [
+        "Say one thing you have been holding back.",
+        "Write down what you have outgrown.",
+        "Notice where you have been making yourself smaller."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Smaller every month, so nobody notices you are gone.",
+          "bright": "Take up the space again. Start with your own voice.",
+          "hushed": "Making yourself smaller for so long that the smallness feels like who you are. It is not."
+        },
+        "upright": {
+          "blunt": "Fading, and you are grieving it early.",
+          "bright": "Let it fade. You are allowed to outgrow things.",
+          "hushed": "Not everything that fades is lost. Some things quiet down because they have finished what they came to do."
+        }
+      }
+    },
+    "mend": {
+      "tension": "补好和假装没事之间，差的是你愿不愿意看那道缝。",
+      "actions": [
+        "Repair one thing you have been ignoring.",
+        "Ask for help with the part you cannot fix.",
+        "Look at what keeps tearing in the same place."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Patching the same hole every month.",
+          "bright": "If it keeps tearing, look at what keeps causing it, not just the tear.",
+          "hushed": "Something keeps tearing where you mended it. Maybe the tear is telling you something."
+        },
+        "upright": {
+          "blunt": "Mending, not erasing. The seam stays.",
+          "bright": "Small stitches count. Repair one thing today.",
+          "hushed": "Repair takes longer than breaking, and it leaves a mark. The mark is proof of care, not of failure."
+        }
+      }
+    },
+    "return": {
+      "tension": "回去可以是回来，也可以是躲回一个更容易的旧版本。",
+      "actions": [
+        "Return to one thing you stopped doing.",
+        "Write down what you learned while you were away.",
+        "Notice whether you are going back or hiding."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Hiding in the past, and calling it a return.",
+          "bright": "Visit the old place, then leave. Do not move back in.",
+          "hushed": "Going back to a version of yourself that was easier. Easier is not the same as better."
+        },
+        "upright": {
+          "blunt": "Coming back to something you abandoned. It is still here.",
+          "bright": "Go back to the thing you dropped. It is still yours.",
+          "hushed": "Some things wait for you. The thing you left is still there, and it has not judged you for the time away."
+        }
+      }
+    },
+    "season": {
+      "tension": "季节不是问题，跟季节较劲才是。",
+      "actions": [
+        "Do less today than you think you should.",
+        "Write down what this season is asking for.",
+        "Stop comparing today to a different season."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Harvesting in a season for planting.",
+          "bright": "Stop forcing summer. Plant what grows now.",
+          "hushed": "Fighting the season you are in. The season is not the problem. The fighting is."
+        },
+        "upright": {
+          "blunt": "A season, not your whole life.",
+          "bright": "Different season today. Dress for the weather you are in.",
+          "hushed": "Seasons move, and this one is asking for less. You are allowed to give it less."
+        }
+      }
+    },
+    "threshold": {
+      "tension": "你早就走过去了——还在用旧的名字介绍自己。",
+      "actions": [
+        "Tell someone about the change you have made.",
+        "Stop apologizing for a version of you that no longer exists.",
+        "Do one thing today as the person you are becoming."
+      ],
+      "texts": {
+        "shadow": {
+          "bright": "Leave it closed. The room has not changed.",
+          "hushed": "Walking back to check that the door is still closed. It is, though you keep testing it."
+        },
+        "upright": {
+          "bright": "Introduce yourself as the person you are now.",
+          "hushed": "Already through the door. The only thing still in the old room is your way of describing yourself."
+        }
+      }
+    },
+    "turn": {
+      "tension": "转身和原地打转的差别，在于你有没有真的换方向。",
+      "actions": [
+        "Change one small part of your routine today.",
+        "Write down the direction you actually want.",
+        "Stop looking back at the old view."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Three changes of direction this year, and nothing moved.",
+          "bright": "Turn toward the thing, not away from it.",
+          "hushed": "Turning, and the same view keeps arriving. Maybe the direction is not the problem. Maybe the vehicle is."
+        },
+        "upright": {
+          "blunt": "Corner turned. Stop checking behind you.",
+          "bright": "Change direction today, even slightly. The road is still a road.",
+          "hushed": "A turn does not have to be dramatic. It can be a small change of direction, taken quietly, today."
+        }
+      }
+    },
+    "unfold": {
+      "tension": "展开需要时间——而你一直在等一个许可。",
+      "actions": [
+        "Do one thing you have been waiting for permission to do.",
+        "Write down who you are becoming.",
+        "Let one thing take longer than you want."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Waiting for permission to become yourself.",
+          "bright": "Stop asking. Start changing.",
+          "hushed": "Asking everyone whether you are allowed to change. Nobody can answer that but you."
+        },
+        "upright": {
+          "blunt": "Not behind. Just still unfolding.",
+          "bright": "Let it open. You do not have to force it.",
+          "hushed": "Nothing is late. Things open at the pace they can hold, and you have been holding a lot."
+        }
+      }
+    }
+  }
+}

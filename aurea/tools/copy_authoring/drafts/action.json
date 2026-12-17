@@ -1,0 +1,239 @@
+{
+  "category": "action",
+  "cards": {
+    "ask": {
+      "tension": "求助不是示弱——但你一直在等一个不用开口就给你的人。",
+      "actions": [
+        "Tell one person exactly what you need from them.",
+        "Ask for what you want, not for what seems reasonable.",
+        "Say thank you without adding a request."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Help is needed, and you have not asked. That is not independence.",
+          "bright": "Go to the person who can say yes.",
+          "hushed": "Everyone has been asked except the person who could actually say yes. That is a choice, not an accident."
+        },
+        "upright": {
+          "blunt": "Independence is not the same as doing it alone.",
+          "bright": "Ask for one specific thing from one specific person.",
+          "hushed": "Asking costs you a little pride. Carrying it alone has been costing you more, quietly, for weeks."
+        }
+      }
+    },
+    "begin": {
+      "tension": "你在等一个干净的开始，而开始从来都是脏的。",
+      "actions": [
+        "Start the thing for ten minutes, then stop if you want.",
+        "Tell someone the date you are starting.",
+        "Remove one thing that stands between you and the start."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "One week away from starting, for a year now.",
+          "bright": "Begin with the smallest version. Ten minutes counts.",
+          "hushed": "A clean start does not exist. There is only the start you are given, and it is always a little late."
+        },
+        "upright": {
+          "blunt": "Not late. Just still standing at the start line.",
+          "bright": "Start today, badly. You can fix it once it exists.",
+          "hushed": "Every beginning is a little clumsy. The clumsiness is not proof you are doing it wrong."
+        }
+      }
+    },
+    "build": {
+      "tension": "盖房子可以是一种很优雅的拖延——只要不完工，就不用面对它成不成立。",
+      "actions": [
+        "Add one small piece to the thing you are making.",
+        "Do not redesign anything today.",
+        "Show the unfinished version to one person."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Rebuilding is easier than keeping. That is why the wall keeps coming down.",
+          "bright": "Finish the thing you are building before you start improving it.",
+          "hushed": "Building can be a very elegant delay. You are constructing so you do not have to find out whether it works."
+        },
+        "upright": {
+          "blunt": "It is a first draft. Stop treating it like a finished thing.",
+          "bright": "Add one brick today. Do not check the whole wall.",
+          "hushed": "Small pieces, laid one at a time, in the same direction. It is slow, but it is the only way anything stands."
+        }
+      }
+    },
+    "choose": {
+      "tension": "不选不是谨慎，是不想承担“选错”这两个字。",
+      "actions": [
+        "Write the two options down, then cross one out.",
+        "Decide before noon, even if the information is incomplete.",
+        "Stop asking people who cannot see your situation."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Keeping every option open is a way of never being wrong.",
+          "bright": "Close one door today. See which room you are actually in.",
+          "hushed": "Two doors, and you have stood between them so long that both rooms have changed. Neither is what you were waiting for."
+        },
+        "upright": {
+          "blunt": "Not undecided. Just keeping the door open for a better offer.",
+          "bright": "Pick one. The other option was never perfect either.",
+          "hushed": "Choosing means losing the other thing. You have been trying to keep both, and it has been costing you the present."
+        }
+      }
+    },
+    "cut": {
+      "tension": "砍掉东西可以是清醒，也可以是先发制人的断联。",
+      "actions": [
+        "Remove one thing from your week.",
+        "Have the conversation you have been postponing.",
+        "Decide what you are keeping, and write it down."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Cutting people off before they can leave is not strength.",
+          "bright": "Cut the small stuff, not the hard conversation.",
+          "hushed": "Trimming everything around the real problem leaves you with less, and the problem is still there."
+        },
+        "upright": {
+          "blunt": "Kept because it is familiar, not because it is good.",
+          "bright": "Remove one thing today. The list gets lighter immediately.",
+          "hushed": "Some things end better by decision than by drift. You are allowed to make that decision."
+        }
+      }
+    },
+    "forgive": {
+      "tension": "原谅和让对方回到房间里，是两个决定——你一直把它们当成一个。",
+      "actions": [
+        "Write down what you are still holding against someone.",
+        "Say one kind sentence to yourself, out loud.",
+        "Decide whether you want them back in the room."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Forgiven on schedule, and it still comes up when you are tired.",
+          "bright": "Start with yourself. You are the one you have been hardest on.",
+          "hushed": "Scheduled forgiveness has not taken hold. Maybe the wound wants attention, not forgiveness."
+        },
+        "upright": {
+          "blunt": "Forgiving does not mean letting them back in.",
+          "bright": "Set the grudge down. It has been heavy for long enough.",
+          "hushed": "Letting someone off the hook is not the same as letting them back into the room. Those are two decisions."
+        }
+      }
+    },
+    "hold": {
+      "tension": "抓得紧是爱，也是怕——而且手会忘记自己本来能松开。",
+      "actions": [
+        "Keep one thing and let one thing go today.",
+        "Write down what you are afraid of losing.",
+        "Ask the person if they want to be held, or if they want space."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Holding on because letting go means admitting it is over.",
+          "bright": "Loosen your grip by one notch today and see what happens.",
+          "hushed": "Gripping so tightly that your hands have forgotten they can open. Nothing is lost by opening them."
+        },
+        "upright": {
+          "blunt": "Held on to something that has already left.",
+          "bright": "Keep the thing that is worth keeping. Let the rest go slack.",
+          "hushed": "Love and fear hold the same shape. Only you know which one is holding you."
+        }
+      }
+    },
+    "reach": {
+      "tension": "你想要的是被选中，而不是开口——这两件事之间隔着你全部的恐惧。",
+      "actions": [
+        "Send the message you have been drafting.",
+        "Say your number out loud, once, and do not walk it back.",
+        "Ask one person for one specific thing today."
+      ],
+      "texts": {
+        "shadow": {
+          "bright": "Send the message. Then put the phone down and go do something.",
+          "hushed": "Being chosen without having to ask is a nice idea. Nobody can do that for you, however much they care."
+        },
+        "upright": {
+          "bright": "Worth the ask today. A sentence costs less than another week of wondering.",
+          "hushed": "Asking is not a confession of weakness. It is the only way the people who care can find the door."
+        }
+      }
+    },
+    "release": {
+      "tension": "放下和表演放下长得很像——区别是你还会不会回头查。",
+      "actions": [
+        "Delete the draft you keep rereading.",
+        "Stop explaining yourself to people who decided already.",
+        "Write the whole thing down. Then do not send it."
+      ],
+      "texts": {
+        "shadow": {
+          "bright": "Stop explaining it to people who decided long ago. Save the words.",
+          "hushed": "Saying you have moved on does not stop the checking. That is not failure. It is a habit with a long tail."
+        },
+        "upright": {
+          "bright": "Let one thing go today. It has been in your hands long enough.",
+          "hushed": "Putting down what was never yours does not make you careless. It makes you honest."
+        }
+      }
+    },
+    "rest": {
+      "tension": "休息不是奖励，也不是逃避——但从里面看，这两件事很难分。",
+      "actions": [
+        "Rest for twenty minutes without a screen.",
+        "Stop working an hour earlier than you planned.",
+        "Write down what you are avoiding by resting."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Resting so you do not have to decide anything.",
+          "bright": "Twenty minutes, nothing in your hands. That is the whole instruction.",
+          "hushed": "The body is still and the mind is still running the list. That is not rest, and you know it."
+        },
+        "upright": {
+          "blunt": "Not resting. Recovering from being needed.",
+          "bright": "Take the break. The work is still there in an hour, and so are you.",
+          "hushed": "Rest is not a reward for finishing. It is part of the work, and you have been skipping it."
+        }
+      }
+    },
+    "speak": {
+      "tension": "你一直在那句话的周围打转——因为那句话是真的。",
+      "actions": [
+        "Say the plain version of the sentence, once.",
+        "Ask before you explain.",
+        "Write the thing you keep not saying."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Talking around the thing because the thing is the truth.",
+          "bright": "Say the short version. Then stop talking.",
+          "hushed": "Easy parts get said out loud. The rest waits for later, and later is doing a lot of work."
+        },
+        "upright": {
+          "blunt": "Three different ways, and still not said.",
+          "bright": "Plain words today. They travel further than the careful ones.",
+          "hushed": "Simple sentence, made complicated. The plain version would have cost you something, and that is why you avoided it."
+        }
+      }
+    },
+    "wait": {
+      "tension": "等待和不敢动之间只差一个日期——没有日期的等待叫恐惧。",
+      "actions": [
+        "Write the date down, where you can see it.",
+        "Do one thing today that makes the waiting unnecessary.",
+        "Tell one person what you are actually waiting for."
+      ],
+      "texts": {
+        "shadow": {
+          "bright": "If nothing has moved by Friday, move yourself. Pick the day.",
+          "hushed": "Patience does not feel like this. This feels like a held breath, and you have been holding it for months."
+        },
+        "upright": {
+          "bright": "Waiting is fine if it has a date. Put one on the calendar.",
+          "hushed": "A real answer, not a rejection. Give the waiting a shape, and give it an end."
+        }
+      }
+    }
+  }
+}

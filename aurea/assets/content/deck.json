@@ -1,0 +1,533 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "stillness",
+      "name": "Stillness",
+      "category": "state",
+      "art": "assets/card_art/stillness.webp",
+      "tags": [
+        "state",
+        "stillness-a",
+        "stillness-b"
+      ]
+    },
+    {
+      "id": "drift",
+      "name": "Drift",
+      "category": "state",
+      "art": "assets/card_art/drift.webp",
+      "tags": [
+        "state",
+        "drift-a",
+        "drift-b"
+      ]
+    },
+    {
+      "id": "surge",
+      "name": "Surge",
+      "category": "state",
+      "art": "assets/card_art/surge.webp",
+      "tags": [
+        "state",
+        "surge-a",
+        "surge-b"
+      ]
+    },
+    {
+      "id": "settle",
+      "name": "Settle",
+      "category": "state",
+      "art": "assets/card_art/settle.webp",
+      "tags": [
+        "state",
+        "settle-a",
+        "settle-b"
+      ]
+    },
+    {
+      "id": "hush",
+      "name": "Hush",
+      "category": "state",
+      "art": "assets/card_art/hush.webp",
+      "tags": [
+        "state",
+        "hush-a",
+        "hush-b"
+      ]
+    },
+    {
+      "id": "friction",
+      "name": "Friction",
+      "category": "state",
+      "art": "assets/card_art/friction.webp",
+      "tags": [
+        "state",
+        "friction-a",
+        "friction-b"
+      ]
+    },
+    {
+      "id": "clarity",
+      "name": "Clarity",
+      "category": "state",
+      "art": "assets/card_art/clarity.webp",
+      "tags": [
+        "state",
+        "clarity-a",
+        "clarity-b"
+      ]
+    },
+    {
+      "id": "weight",
+      "name": "Weight",
+      "category": "state",
+      "art": "assets/card_art/weight.webp",
+      "tags": [
+        "state",
+        "weight-a",
+        "weight-b"
+      ]
+    },
+    {
+      "id": "spark",
+      "name": "Spark",
+      "category": "state",
+      "art": "assets/card_art/spark.webp",
+      "tags": [
+        "state",
+        "spark-a",
+        "spark-b"
+      ]
+    },
+    {
+      "id": "fog",
+      "name": "Fog",
+      "category": "state",
+      "art": "assets/card_art/fog.webp",
+      "tags": [
+        "state",
+        "fog-a",
+        "fog-b"
+      ]
+    },
+    {
+      "id": "overflow",
+      "name": "Overflow",
+      "category": "state",
+      "art": "assets/card_art/overflow.webp",
+      "tags": [
+        "state",
+        "overflow-a",
+        "overflow-b"
+      ]
+    },
+    {
+      "id": "ease",
+      "name": "Ease",
+      "category": "state",
+      "art": "assets/card_art/ease.webp",
+      "tags": [
+        "state",
+        "ease-a",
+        "ease-b"
+      ]
+    },
+    {
+      "id": "tension",
+      "name": "Tension",
+      "category": "state",
+      "art": "assets/card_art/tension.webp",
+      "tags": [
+        "state",
+        "tension-a",
+        "tension-b"
+      ]
+    },
+    {
+      "id": "glow",
+      "name": "Glow",
+      "category": "state",
+      "art": "assets/card_art/glow.webp",
+      "tags": [
+        "state",
+        "glow-a",
+        "glow-b"
+      ]
+    },
+    {
+      "id": "hollow",
+      "name": "Hollow",
+      "category": "state",
+      "art": "assets/card_art/hollow.webp",
+      "tags": [
+        "state",
+        "hollow-a",
+        "hollow-b"
+      ]
+    },
+    {
+      "id": "ground",
+      "name": "Ground",
+      "category": "state",
+      "art": "assets/card_art/ground.webp",
+      "tags": [
+        "state",
+        "ground-a",
+        "ground-b"
+      ]
+    },
+    {
+      "id": "release",
+      "name": "Release",
+      "category": "action",
+      "art": "assets/card_art/release.webp",
+      "tags": [
+        "action",
+        "release-a",
+        "release-b"
+      ]
+    },
+    {
+      "id": "reach",
+      "name": "Reach",
+      "category": "action",
+      "art": "assets/card_art/reach.webp",
+      "tags": [
+        "action",
+        "reach-a",
+        "reach-b"
+      ]
+    },
+    {
+      "id": "wait",
+      "name": "Wait",
+      "category": "action",
+      "art": "assets/card_art/wait.webp",
+      "tags": [
+        "action",
+        "wait-a",
+        "wait-b"
+      ]
+    },
+    {
+      "id": "hold",
+      "name": "Hold",
+      "category": "action",
+      "art": "assets/card_art/hold.webp",
+      "tags": [
+        "action",
+        "hold-a",
+        "hold-b"
+      ]
+    },
+    {
+      "id": "speak",
+      "name": "Speak",
+      "category": "action",
+      "art": "assets/card_art/speak.webp",
+      "tags": [
+        "action",
+        "speak-a",
+        "speak-b"
+      ]
+    },
+    {
+      "id": "rest",
+      "name": "Rest",
+      "category": "action",
+      "art": "assets/card_art/rest.webp",
+      "tags": [
+        "action",
+        "rest-a",
+        "rest-b"
+      ]
+    },
+    {
+      "id": "cut",
+      "name": "Cut",
+      "category": "action",
+      "art": "assets/card_art/cut.webp",
+      "tags": [
+        "action",
+        "cut-a",
+        "cut-b"
+      ]
+    },
+    {
+      "id": "build",
+      "name": "Build",
+      "category": "action",
+      "art": "assets/card_art/build.webp",
+      "tags": [
+        "action",
+        "build-a",
+        "build-b"
+      ]
+    },
+    {
+      "id": "ask",
+      "name": "Ask",
+      "category": "action",
+      "art": "assets/card_art/ask.webp",
+      "tags": [
+        "action",
+        "ask-a",
+        "ask-b"
+      ]
+    },
+    {
+      "id": "forgive",
+      "name": "Forgive",
+      "category": "action",
+      "art": "assets/card_art/forgive.webp",
+      "tags": [
+        "action",
+        "forgive-a",
+        "forgive-b"
+      ]
+    },
+    {
+      "id": "choose",
+      "name": "Choose",
+      "category": "action",
+      "art": "assets/card_art/choose.webp",
+      "tags": [
+        "action",
+        "choose-a",
+        "choose-b"
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Begin",
+      "category": "action",
+      "art": "assets/card_art/begin.webp",
+      "tags": [
+        "action",
+        "begin-a",
+        "begin-b"
+      ]
+    },
+    {
+      "id": "mirror",
+      "name": "Mirror",
+      "category": "relation",
+      "art": "assets/card_art/mirror.webp",
+      "tags": [
+        "relation",
+        "mirror-a",
+        "mirror-b"
+      ]
+    },
+    {
+      "id": "boundary",
+      "name": "Boundary",
+      "category": "relation",
+      "art": "assets/card_art/boundary.webp",
+      "tags": [
+        "relation",
+        "boundary-a",
+        "boundary-b"
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge",
+      "category": "relation",
+      "art": "assets/card_art/bridge.webp",
+      "tags": [
+        "relation",
+        "bridge-a",
+        "bridge-b"
+      ]
+    },
+    {
+      "id": "distance",
+      "name": "Distance",
+      "category": "relation",
+      "art": "assets/card_art/distance.webp",
+      "tags": [
+        "relation",
+        "distance-a",
+        "distance-b"
+      ]
+    },
+    {
+      "id": "anchor",
+      "name": "Anchor",
+      "category": "relation",
+      "art": "assets/card_art/anchor.webp",
+      "tags": [
+        "relation",
+        "anchor-a",
+        "anchor-b"
+      ]
+    },
+    {
+      "id": "echo",
+      "name": "Echo",
+      "category": "relation",
+      "art": "assets/card_art/echo.webp",
+      "tags": [
+        "relation",
+        "echo-a",
+        "echo-b"
+      ]
+    },
+    {
+      "id": "tether",
+      "name": "Tether",
+      "category": "relation",
+      "art": "assets/card_art/tether.webp",
+      "tags": [
+        "relation",
+        "tether-a",
+        "tether-b"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "category": "relation",
+      "art": "assets/card_art/room.webp",
+      "tags": [
+        "relation",
+        "room-a",
+        "room-b"
+      ]
+    },
+    {
+      "id": "signal",
+      "name": "Signal",
+      "category": "relation",
+      "art": "assets/card_art/signal.webp",
+      "tags": [
+        "relation",
+        "signal-a",
+        "signal-b"
+      ]
+    },
+    {
+      "id": "debt",
+      "name": "Debt",
+      "category": "relation",
+      "art": "assets/card_art/debt.webp",
+      "tags": [
+        "relation",
+        "debt-a",
+        "debt-b"
+      ]
+    },
+    {
+      "id": "threshold",
+      "name": "Threshold",
+      "category": "shift",
+      "art": "assets/card_art/threshold.webp",
+      "tags": [
+        "shift",
+        "threshold-a",
+        "threshold-b"
+      ]
+    },
+    {
+      "id": "eclipse",
+      "name": "Eclipse",
+      "category": "shift",
+      "art": "assets/card_art/eclipse.webp",
+      "tags": [
+        "shift",
+        "eclipse-a",
+        "eclipse-b"
+      ]
+    },
+    {
+      "id": "return",
+      "name": "Return",
+      "category": "shift",
+      "art": "assets/card_art/return.webp",
+      "tags": [
+        "shift",
+        "return-a",
+        "return-b"
+      ]
+    },
+    {
+      "id": "turn",
+      "name": "Turn",
+      "category": "shift",
+      "art": "assets/card_art/turn.webp",
+      "tags": [
+        "shift",
+        "turn-a",
+        "turn-b"
+      ]
+    },
+    {
+      "id": "crossing",
+      "name": "Crossing",
+      "category": "shift",
+      "art": "assets/card_art/crossing.webp",
+      "tags": [
+        "shift",
+        "crossing-a",
+        "crossing-b"
+      ]
+    },
+    {
+      "id": "fade",
+      "name": "Fade",
+      "category": "shift",
+      "art": "assets/card_art/fade.webp",
+      "tags": [
+        "shift",
+        "fade-a",
+        "fade-b"
+      ]
+    },
+    {
+      "id": "unfold",
+      "name": "Unfold",
+      "category": "shift",
+      "art": "assets/card_art/unfold.webp",
+      "tags": [
+        "shift",
+        "unfold-a",
+        "unfold-b"
+      ]
+    },
+    {
+      "id": "break",
+      "name": "Break",
+      "category": "shift",
+      "art": "assets/card_art/break.webp",
+      "tags": [
+        "shift",
+        "break-a",
+        "break-b"
+      ]
+    },
+    {
+      "id": "mend",
+      "name": "Mend",
+      "category": "shift",
+      "art": "assets/card_art/mend.webp",
+      "tags": [
+        "shift",
+        "mend-a",
+        "mend-b"
+      ]
+    },
+    {
+      "id": "season",
+      "name": "Season",
+      "category": "shift",
+      "art": "assets/card_art/season.webp",
+      "tags": [
+        "shift",
+        "season-a",
+        "season-b"
+      ]
+    }
+  ]
+}

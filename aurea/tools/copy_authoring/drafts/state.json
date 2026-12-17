@@ -1,0 +1,319 @@
+{
+  "category": "state",
+  "cards": {
+    "clarity": {
+      "tension": "看清之后，借口就没了——所以你宁可说自己还没想清楚。",
+      "actions": [
+        "Write the decision in one sentence, without qualifiers.",
+        "Stop asking people who already agree with you.",
+        "Do the first step before you feel sure about it."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Clarity did not make it easier. It just removed your excuses.",
+          "bright": "Pick the smallest version of what you already know, and start there.",
+          "hushed": "Seeing it clearly has not made you move. That is not confusion. It is a choice you have not admitted."
+        },
+        "upright": {
+          "blunt": "The answer is already yours. You are just shopping for a second opinion.",
+          "bright": "Clear head today. Use it on the decision you have been calling complicated.",
+          "hushed": "Doubt has been decorating an answer that arrived a while ago. The answer asks something of you, and that is why you hesitate."
+        }
+      }
+    },
+    "drift": {
+      "tension": "悬在中间不是迷路，是你在等一个叫作“准备好”的感觉。",
+      "actions": [
+        "Pick the smallest unfinished thing and close it before noon.",
+        "Write down the three things you have been avoiding. Just the list.",
+        "Stop asking for advice from people who have never done it."
+      ],
+      "texts": {
+        "shadow": {
+          "bright": "Stop waiting for the right mood. Choose one thing, start badly, and let the mood catch up.",
+          "hushed": "Readiness has not arrived because it was never a feeling. It was always a door you walk through."
+        },
+        "upright": {
+          "bright": "No map today. Move one small thing an inch and call that direction.",
+          "hushed": "Between is a real place, and you are allowed to be in it. The middle does not have to be fast."
+        }
+      }
+    },
+    "ease": {
+      "tension": "事情顺的时候你反而不安——你把轻松当成了一笔没还的债。",
+      "actions": [
+        "Do one thing slowly, on purpose.",
+        "Notice what you are doing to make this harder than it is.",
+        "Leave the day as it is, without improving it."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Anything that costs you nothing makes you suspicious.",
+          "bright": "Let it be easy. You have already paid for this day.",
+          "hushed": "Guilt has started to follow you into the calm, as if rest were a debt you are not paying."
+        },
+        "upright": {
+          "blunt": "Things are easy today, and you keep waiting for the catch.",
+          "bright": "Easy day. Do not turn it into a problem to solve.",
+          "hushed": "Nothing is wrong, and nothing needs fixing. You are allowed to enjoy a day that asks nothing of you."
+        }
+      }
+    },
+    "fog": {
+      "tension": "看不清不是想不明白，是你不想看那件一看就清楚的事。",
+      "actions": [
+        "Write the question you have been avoiding in one line.",
+        "Ask one person for one fact, not for advice.",
+        "Walk for ten minutes without your phone."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Fog is a decision you have not made yet.",
+          "bright": "Skip the whole plan. One honest answer is enough for today.",
+          "hushed": "Confusion is not a failure of thinking. It is what happens when you refuse to look at what would clear it."
+        },
+        "upright": {
+          "blunt": "Not confused. Just avoiding the question you already answered.",
+          "bright": "Low visibility today. Move slowly and trust the next few feet.",
+          "hushed": "Soft edges today. You do not have to see the whole path, only the next step."
+        }
+      }
+    },
+    "friction": {
+      "tension": "卡住的地方不是障碍，是唯一在跟你说实话的部分。",
+      "actions": [
+        "Name the one part of today that you are avoiding.",
+        "Do the task in a smaller size than you think it needs.",
+        "Ask what the resistance is protecting, and write the answer."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "A door that opens the other way does not need more pushing.",
+          "bright": "If it keeps snagging, stop pulling. Change the angle, or change the plan.",
+          "hushed": "Pushing harder has not moved it. Something in you already knows the cost. Listen before you force it."
+        },
+        "upright": {
+          "blunt": "Friction is not the problem. It is the only part telling you the truth.",
+          "bright": "Resistance is information. Thank it, then decide if you still want the thing.",
+          "hushed": "Something is rubbing where it should not. You can force it, or you can ask what it is protecting."
+        }
+      }
+    },
+    "glow": {
+      "tension": "被看见这件事——是温暖，还是一场持续在演的“没事”。",
+      "actions": [
+        "Tell someone one true thing about your week.",
+        "Do something well today that nobody sees.",
+        "Notice whose approval you were working for."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Performing fine so nobody asks a follow-up question.",
+          "bright": "Try honesty today. Looking fine is a lot of work.",
+          "hushed": "Looking well has become a skill. It is also a hiding place, and you have been living in it."
+        },
+        "upright": {
+          "blunt": "Doing well, and waiting for someone to notice.",
+          "bright": "Good energy today. Let somebody see it.",
+          "hushed": "Quiet work is still work, and it counts even if nobody ever sees it."
+        }
+      }
+    },
+    "ground": {
+      "tension": "站稳和卡住是两件事，但站在原地太久了会长得很像。",
+      "actions": [
+        "Do one thing that is slightly outside your routine.",
+        "Write down what you have been protecting by not moving.",
+        "Stand outside for five minutes, without your phone."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Stability, or a year without moving. Hard to tell from the inside.",
+          "bright": "Roots are good. Take one step anyway.",
+          "hushed": "Familiar ground is good, and you have been using it as a reason not to move. Both things are true at once."
+        },
+        "upright": {
+          "blunt": "Steady, because you stopped asking whether you belong here.",
+          "bright": "Solid day. Build something on it, even something small.",
+          "hushed": "Standing in one place for a while has started to hold you. That is not the same as being stuck."
+        }
+      }
+    },
+    "hollow": {
+      "tension": "空不是坏掉了——是油不对，或者有东西很久没补了。",
+      "actions": [
+        "Eat something before you decide anything.",
+        "Call one person you have not spoken to in a while.",
+        "Write down one thing that used to matter to you."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Noise all day, to keep the silence underneath from surfacing.",
+          "bright": "Do one thing today that you used to enjoy, even badly.",
+          "hushed": "Emptiness is not a verdict on your life. It is a message that something has been missing."
+        },
+        "upright": {
+          "blunt": "Not sad. Just running on the wrong fuel.",
+          "bright": "Empty tank today. Refill before you make any big plans.",
+          "hushed": "There is a quiet space in you that has not been filled in a while. It is not broken. It is waiting."
+        }
+      }
+    },
+    "hush": {
+      "tension": "沉默可以保护你，也可以替你挡住那句话——两者的成本不同。",
+      "actions": [
+        "Say the sentence you have been rehearsing, out loud, once.",
+        "Ask someone what they noticed, and do not correct them.",
+        "Write the thing down instead of saying it."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Quiet in a room full of people who would have listened.",
+          "bright": "Say one true sentence today. Just one. Then go back to being quiet.",
+          "hushed": "Silence is standing in for a sentence you have not said. It is doing its job, and it is still costing you."
+        },
+        "upright": {
+          "blunt": "Unsaid, because saying it out loud would make it true.",
+          "bright": "Keep the quiet if you chose it. Drop it if you did not.",
+          "hushed": "Some things stay safer unspoken. But you have held this one a long time, and it has grown heavier."
+        }
+      }
+    },
+    "overflow": {
+      "tension": "装不下可以是丰盛，也可以是你用“忙”盖住某个问题。",
+      "actions": [
+        "Cancel one commitment this week, and do not replace it.",
+        "Write down everything on your plate, then cross out one item.",
+        "Leave your phone in another room for an hour."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Yes comes out fast so you do not have to feel the no.",
+          "bright": "Refuse one thing today. The rest of the list can survive it.",
+          "hushed": "Every hour fills itself so there is no room left to notice what you are avoiding."
+        },
+        "upright": {
+          "blunt": "More than one day can hold. That is not ambition. That is arithmetic.",
+          "bright": "Full plate, full head. Pick three things and let the rest wait.",
+          "hushed": "Nothing has to be sorted today. Let some of it wait. It is not going anywhere."
+        }
+      }
+    },
+    "settle": {
+      "tension": "落地和麻木长得很像——区别在于你有没有真的回来。",
+      "actions": [
+        "Put one thing down and leave it down until tomorrow.",
+        "Drink water before you make any decision today.",
+        "Name the feeling you have been calling tiredness."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Calm on the outside. Afraid of the next thing on the inside.",
+          "bright": "Flat days happen. Do one small thing that used to matter and see if it still does.",
+          "hushed": "Numbness looks a lot like calm from the inside. Give it a day. If nothing comes back, look for what you buried."
+        },
+        "upright": {
+          "blunt": "Not calmer. Just tired enough to stop arguing with yourself.",
+          "bright": "Good time to put things down. The floor is not going anywhere.",
+          "hushed": "The day is asking you to land. You do not have to land softly. You only have to stop climbing."
+        }
+      }
+    },
+    "spark": {
+      "tension": "点火从来不是你的问题——火灭在同一个地方才是。",
+      "actions": [
+        "Give the idea twenty minutes before you judge it.",
+        "Finish the thing you started last week.",
+        "Tell one person what you are making."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Four starts on the same thing. Nothing changes on the fifth.",
+          "bright": "Finish one thing before you start the next. Just one, badly if needed.",
+          "hushed": "Sparks die in the same place every time. It is where the work stops being exciting."
+        },
+        "upright": {
+          "blunt": "Starting was never your problem. Finishing is.",
+          "bright": "Something is lit. Give it twenty minutes before you judge it.",
+          "hushed": "Warm idea, held lightly. It does not need to become a plan today. It needs to stay alive."
+        }
+      }
+    },
+    "stillness": {
+      "tension": "安静既可能是休息，也可能是躲避——只有你自己知道是哪一种。",
+      "actions": [
+        "Leave one thing unfinished today, on purpose.",
+        "Say no to the next invitation, without explaining why.",
+        "Sit with the discomfort for five minutes without trying to fix it."
+      ],
+      "texts": {
+        "shadow": {
+          "bright": "If the calm is a hiding place, you can walk out of it. Nothing is keeping you there.",
+          "hushed": "Stillness has been your address for a long time. Rest and hiding look the same to everyone else. You know which one this is."
+        },
+        "upright": {
+          "bright": "Slow day. That is allowed. You do not have to earn the calm.",
+          "hushed": "The quiet is not asking you to fix anything. It is asking you to stay a little longer."
+        }
+      }
+    },
+    "surge": {
+      "tension": "能量多的时候，你把它摊在五件事上——还是拿它挡住某种感觉。",
+      "actions": [
+        "Start the hard thing before noon.",
+        "Cut one commitment from this week. Any one.",
+        "Name what you are running from, out loud, once."
+      ],
+      "texts": {
+        "shadow": {
+          "bright": "Busy is a good disguise. Take ten minutes with nothing to do and see what surfaces.",
+          "hushed": "Fast is a way of not hearing. The quiet has something to say, and it can wait until you slow down."
+        },
+        "upright": {
+          "bright": "Fuel today. Spend it on the one thing you keep postponing.",
+          "hushed": "There is more in you than you have room for. Choose one place for it and let the rest wait."
+        }
+      }
+    },
+    "tension": {
+      "tension": "绷紧让你专注，也让你易碎——而且绷太久会忘记手是可以松的。",
+      "actions": [
+        "Unclench your jaw and your hands before the next task.",
+        "Write down what you are bracing for, in one line.",
+        "Take a break before you think you have earned one."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Every hour treated like a test you are already failing.",
+          "bright": "Drop your shoulders. Nothing breaks if you loosen your grip a little.",
+          "hushed": "Tightness is not keeping you safe. It is keeping you from the rest you have been asking for."
+        },
+        "upright": {
+          "blunt": "Held so tight that nothing gets in, including help.",
+          "bright": "Tight today. Stretch your shoulders before you decide anything.",
+          "hushed": "Braced for a long time now. The thing you are braced against may have already passed."
+        }
+      }
+    },
+    "weight": {
+      "tension": "你背着的东西里，有一部分从来不是你的——但没人来取。",
+      "actions": [
+        "Hand one task to someone else today, without apologizing.",
+        "Ask what you are carrying that is not yours.",
+        "Sit down for ten minutes with nothing in your hands."
+      ],
+      "texts": {
+        "shadow": {
+          "blunt": "Being useful has become the price of your own rest.",
+          "bright": "Heavy day. You are allowed to ask for help before you drop anything.",
+          "hushed": "Heaviness is not the problem. You have started to believe rest has to be earned by carrying something."
+        },
+        "upright": {
+          "blunt": "Two people's load, and you are calling it responsibility.",
+          "bright": "Put one thing down today. Someone else can carry it, or it can wait.",
+          "hushed": "Some of this was never yours. You picked it up because someone had to, and nobody came to take it back."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4616 @@
+{
+  "contentVersion": 2,
+  "locale": "en",
+  "deckVersion": 1,
+  "generatedAt": "2026-12-14",
+  "copies": [
+    {
+      "id": "stillness.upright.blunt",
+      "cardId": "stillness",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Nothing is wrong. You are just early. Stop treating the quiet like a warning.",
+      "actions": [
+        "Leave one thing unfinished today, on purpose.",
+        "Say no to the next invitation, without explaining why.",
+        "Sit with the discomfort for five minutes without trying to fix it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "stillness.upright.hushed",
+      "cardId": "stillness",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "The quiet is not asking you to fix anything. It is asking you to stay a little longer.",
+      "actions": [
+        "Leave one thing unfinished today, on purpose.",
+        "Say no to the next invitation, without explaining why.",
+        "Sit with the discomfort for five minutes without trying to fix it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "stillness.upright.bright",
+      "cardId": "stillness",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Slow day. That is allowed. You do not have to earn the calm.",
+      "actions": [
+        "Leave one thing unfinished today, on purpose.",
+        "Say no to the next invitation, without explaining why.",
+        "Sit with the discomfort for five minutes without trying to fix it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "stillness.shadow.blunt",
+      "cardId": "stillness",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "You have been calling it peace. It is actually avoidance, and you have known for a while.",
+      "actions": [
+        "Leave one thing unfinished today, on purpose.",
+        "Say no to the next invitation, without explaining why.",
+        "Sit with the discomfort for five minutes without trying to fix it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "stillness.shadow.hushed",
+      "cardId": "stillness",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Stillness has been your address for a long time. Rest and hiding look the same to everyone else. You know which one this is.",
+      "actions": [
+        "Leave one thing unfinished today, on purpose.",
+        "Say no to the next invitation, without explaining why.",
+        "Sit with the discomfort for five minutes without trying to fix it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "stillness.shadow.bright",
+      "cardId": "stillness",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "If the calm is a hiding place, you can walk out of it. Nothing is keeping you there.",
+      "actions": [
+        "Leave one thing unfinished today, on purpose.",
+        "Say no to the next invitation, without explaining why.",
+        "Sit with the discomfort for five minutes without trying to fix it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "drift.upright.blunt",
+      "cardId": "drift",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "You are not lost. You are between. A map would not have helped you today anyway.",
+      "actions": [
+        "Pick the smallest unfinished thing and close it before noon.",
+        "Write down the three things you have been avoiding. Just the list.",
+        "Stop asking for advice from people who have never done it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "drift.upright.hushed",
+      "cardId": "drift",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Between is a real place, and you are allowed to be in it. The middle does not have to be fast.",
+      "actions": [
+        "Pick the smallest unfinished thing and close it before noon.",
+        "Write down the three things you have been avoiding. Just the list.",
+        "Stop asking for advice from people who have never done it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "drift.upright.bright",
+      "cardId": "drift",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "No map today. Move one small thing an inch and call that direction.",
+      "actions": [
+        "Pick the smallest unfinished thing and close it before noon.",
+        "Write down the three things you have been avoiding. Just the list.",
+        "Stop asking for advice from people who have never done it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "drift.shadow.blunt",
+      "cardId": "drift",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "You keep waiting to feel ready. Readiness was never a feeling. It was always a decision.",
+      "actions": [
+        "Pick the smallest unfinished thing and close it before noon.",
+        "Write down the three things you have been avoiding. Just the list.",
+        "Stop asking for advice from people who have never done it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "drift.shadow.hushed",
+      "cardId": "drift",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Readiness has not arrived because it was never a feeling. It was always a door you walk through.",
+      "actions": [
+        "Pick the smallest unfinished thing and close it before noon.",
+        "Write down the three things you have been avoiding. Just the list.",
+        "Stop asking for advice from people who have never done it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "drift.shadow.bright",
+      "cardId": "drift",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Stop waiting for the right mood. Choose one thing, start badly, and let the mood catch up.",
+      "actions": [
+        "Pick the smallest unfinished thing and close it before noon.",
+        "Write down the three things you have been avoiding. Just the list.",
+        "Stop asking for advice from people who have never done it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "surge.upright.blunt",
+      "cardId": "surge",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "You have more in you than you think. Point it at one thing, not five.",
+      "actions": [
+        "Start the hard thing before noon.",
+        "Cut one commitment from this week. Any one.",
+        "Name what you are running from, out loud, once."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "surge.upright.hushed",
+      "cardId": "surge",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "There is more in you than you have room for. Choose one place for it and let the rest wait.",
+      "actions": [
+        "Start the hard thing before noon.",
+        "Cut one commitment from this week. Any one.",
+        "Name what you are running from, out loud, once."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "surge.upright.bright",
+      "cardId": "surge",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Fuel today. Spend it on the one thing you keep postponing.",
+      "actions": [
+        "Start the hard thing before noon.",
+        "Cut one commitment from this week. Any one.",
+        "Name what you are running from, out loud, once."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "surge.shadow.blunt",
+      "cardId": "surge",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "You are moving fast because you do not want to feel what you would feel if you stopped.",
+      "actions": [
+        "Start the hard thing before noon.",
+        "Cut one commitment from this week. Any one.",
+        "Name what you are running from, out loud, once."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "surge.shadow.hushed",
+      "cardId": "surge",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Fast is a way of not hearing. The quiet has something to say, and it can wait until you slow down.",
+      "actions": [
+        "Start the hard thing before noon.",
+        "Cut one commitment from this week. Any one.",
+        "Name what you are running from, out loud, once."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "surge.shadow.bright",
+      "cardId": "surge",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Busy is a good disguise. Take ten minutes with nothing to do and see what surfaces.",
+      "actions": [
+        "Start the hard thing before noon.",
+        "Cut one commitment from this week. Any one.",
+        "Name what you are running from, out loud, once."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "settle.upright.blunt",
+      "cardId": "settle",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Not calmer. Just tired enough to stop arguing with yourself.",
+      "actions": [
+        "Put one thing down and leave it down until tomorrow.",
+        "Drink water before you make any decision today.",
+        "Name the feeling you have been calling tiredness."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "settle.upright.hushed",
+      "cardId": "settle",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "The day is asking you to land. You do not have to land softly. You only have to stop climbing.",
+      "actions": [
+        "Put one thing down and leave it down until tomorrow.",
+        "Drink water before you make any decision today.",
+        "Name the feeling you have been calling tiredness."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "settle.upright.bright",
+      "cardId": "settle",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Good time to put things down. The floor is not going anywhere.",
+      "actions": [
+        "Put one thing down and leave it down until tomorrow.",
+        "Drink water before you make any decision today.",
+        "Name the feeling you have been calling tiredness."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "settle.shadow.blunt",
+      "cardId": "settle",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Calm on the outside. Afraid of the next thing on the inside.",
+      "actions": [
+        "Put one thing down and leave it down until tomorrow.",
+        "Drink water before you make any decision today.",
+        "Name the feeling you have been calling tiredness."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "settle.shadow.hushed",
+      "cardId": "settle",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Numbness looks a lot like calm from the inside. Give it a day. If nothing comes back, look for what you buried.",
+      "actions": [
+        "Put one thing down and leave it down until tomorrow.",
+        "Drink water before you make any decision today.",
+        "Name the feeling you have been calling tiredness."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "settle.shadow.bright",
+      "cardId": "settle",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Flat days happen. Do one small thing that used to matter and see if it still does.",
+      "actions": [
+        "Put one thing down and leave it down until tomorrow.",
+        "Drink water before you make any decision today.",
+        "Name the feeling you have been calling tiredness."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "hush.upright.blunt",
+      "cardId": "hush",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Unsaid, because saying it out loud would make it true.",
+      "actions": [
+        "Say the sentence you have been rehearsing, out loud, once.",
+        "Ask someone what they noticed, and do not correct them.",
+        "Write the thing down instead of saying it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "hush.upright.hushed",
+      "cardId": "hush",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Some things stay safer unspoken. But you have held this one a long time, and it has grown heavier.",
+      "actions": [
+        "Say the sentence you have been rehearsing, out loud, once.",
+        "Ask someone what they noticed, and do not correct them.",
+        "Write the thing down instead of saying it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "hush.upright.bright",
+      "cardId": "hush",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Keep the quiet if you chose it. Drop it if you did not.",
+      "actions": [
+        "Say the sentence you have been rehearsing, out loud, once.",
+        "Ask someone what they noticed, and do not correct them.",
+        "Write the thing down instead of saying it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "hush.shadow.blunt",
+      "cardId": "hush",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Quiet in a room full of people who would have listened.",
+      "actions": [
+        "Say the sentence you have been rehearsing, out loud, once.",
+        "Ask someone what they noticed, and do not correct them.",
+        "Write the thing down instead of saying it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "hush.shadow.hushed",
+      "cardId": "hush",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Silence is standing in for a sentence you have not said. It is doing its job, and it is still costing you.",
+      "actions": [
+        "Say the sentence you have been rehearsing, out loud, once.",
+        "Ask someone what they noticed, and do not correct them.",
+        "Write the thing down instead of saying it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "hush.shadow.bright",
+      "cardId": "hush",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Say one true sentence today. Just one. Then go back to being quiet.",
+      "actions": [
+        "Say the sentence you have been rehearsing, out loud, once.",
+        "Ask someone what they noticed, and do not correct them.",
+        "Write the thing down instead of saying it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "friction.upright.blunt",
+      "cardId": "friction",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Friction is not the problem. It is the only part telling you the truth.",
+      "actions": [
+        "Name the one part of today that you are avoiding.",
+        "Do the task in a smaller size than you think it needs.",
+        "Ask what the resistance is protecting, and write the answer."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "friction.upright.hushed",
+      "cardId": "friction",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Something is rubbing where it should not. You can force it, or you can ask what it is protecting.",
+      "actions": [
+        "Name the one part of today that you are avoiding.",
+        "Do the task in a smaller size than you think it needs.",
+        "Ask what the resistance is protecting, and write the answer."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "friction.upright.bright",
+      "cardId": "friction",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Resistance is information. Thank it, then decide if you still want the thing.",
+      "actions": [
+        "Name the one part of today that you are avoiding.",
+        "Do the task in a smaller size than you think it needs.",
+        "Ask what the resistance is protecting, and write the answer."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "friction.shadow.blunt",
+      "cardId": "friction",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "A door that opens the other way does not need more pushing.",
+      "actions": [
+        "Name the one part of today that you are avoiding.",
+        "Do the task in a smaller size than you think it needs.",
+        "Ask what the resistance is protecting, and write the answer."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "friction.shadow.hushed",
+      "cardId": "friction",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Pushing harder has not moved it. Something in you already knows the cost. Listen before you force it.",
+      "actions": [
+        "Name the one part of today that you are avoiding.",
+        "Do the task in a smaller size than you think it needs.",
+        "Ask what the resistance is protecting, and write the answer."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "friction.shadow.bright",
+      "cardId": "friction",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "If it keeps snagging, stop pulling. Change the angle, or change the plan.",
+      "actions": [
+        "Name the one part of today that you are avoiding.",
+        "Do the task in a smaller size than you think it needs.",
+        "Ask what the resistance is protecting, and write the answer."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "clarity.upright.blunt",
+      "cardId": "clarity",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "The answer is already yours. You are just shopping for a second opinion.",
+      "actions": [
+        "Write the decision in one sentence, without qualifiers.",
+        "Stop asking people who already agree with you.",
+        "Do the first step before you feel sure about it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "clarity.upright.hushed",
+      "cardId": "clarity",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Doubt has been decorating an answer that arrived a while ago. It asks something of you, and that is why you hesitate.",
+      "actions": [
+        "Write the decision in one sentence, without qualifiers.",
+        "Stop asking people who already agree with you.",
+        "Do the first step before you feel sure about it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "clarity.upright.bright",
+      "cardId": "clarity",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Clear head today. Use it on the decision you have been calling complicated.",
+      "actions": [
+        "Write the decision in one sentence, without qualifiers.",
+        "Stop asking people who already agree with you.",
+        "Do the first step before you feel sure about it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "clarity.shadow.blunt",
+      "cardId": "clarity",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Clarity did not make it easier. It just removed your excuses.",
+      "actions": [
+        "Write the decision in one sentence, without qualifiers.",
+        "Stop asking people who already agree with you.",
+        "Do the first step before you feel sure about it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "clarity.shadow.hushed",
+      "cardId": "clarity",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Seeing it clearly has not made you move. That is not confusion. It is a choice you have not admitted.",
+      "actions": [
+        "Write the decision in one sentence, without qualifiers.",
+        "Stop asking people who already agree with you.",
+        "Do the first step before you feel sure about it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "clarity.shadow.bright",
+      "cardId": "clarity",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Pick the smallest version of what you already know, and start there.",
+      "actions": [
+        "Write the decision in one sentence, without qualifiers.",
+        "Stop asking people who already agree with you.",
+        "Do the first step before you feel sure about it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "weight.upright.blunt",
+      "cardId": "weight",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Two people's load, and you are calling it responsibility.",
+      "actions": [
+        "Hand one task to someone else today, without apologizing.",
+        "Ask what you are carrying that is not yours.",
+        "Sit down for ten minutes with nothing in your hands."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "weight.upright.hushed",
+      "cardId": "weight",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Some of this was never yours. You picked it up because someone had to, and nobody came to take it back.",
+      "actions": [
+        "Hand one task to someone else today, without apologizing.",
+        "Ask what you are carrying that is not yours.",
+        "Sit down for ten minutes with nothing in your hands."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "weight.upright.bright",
+      "cardId": "weight",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Put one thing down today. Someone else can carry it, or it can wait.",
+      "actions": [
+        "Hand one task to someone else today, without apologizing.",
+        "Ask what you are carrying that is not yours.",
+        "Sit down for ten minutes with nothing in your hands."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "weight.shadow.blunt",
+      "cardId": "weight",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Being useful has become the price of your own rest.",
+      "actions": [
+        "Hand one task to someone else today, without apologizing.",
+        "Ask what you are carrying that is not yours.",
+        "Sit down for ten minutes with nothing in your hands."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "weight.shadow.hushed",
+      "cardId": "weight",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Heaviness is not the problem. You have started to believe rest has to be earned by carrying something.",
+      "actions": [
+        "Hand one task to someone else today, without apologizing.",
+        "Ask what you are carrying that is not yours.",
+        "Sit down for ten minutes with nothing in your hands."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "weight.shadow.bright",
+      "cardId": "weight",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Heavy day. You are allowed to ask for help before you drop anything.",
+      "actions": [
+        "Hand one task to someone else today, without apologizing.",
+        "Ask what you are carrying that is not yours.",
+        "Sit down for ten minutes with nothing in your hands."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "spark.upright.blunt",
+      "cardId": "spark",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Starting was never your problem. Finishing is.",
+      "actions": [
+        "Give the idea twenty minutes before you judge it.",
+        "Finish the thing you started last week.",
+        "Tell one person what you are making."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "spark.upright.hushed",
+      "cardId": "spark",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Warm idea, held lightly. It does not need to become a plan today. It needs to stay alive.",
+      "actions": [
+        "Give the idea twenty minutes before you judge it.",
+        "Finish the thing you started last week.",
+        "Tell one person what you are making."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "spark.upright.bright",
+      "cardId": "spark",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Something is lit. Give it twenty minutes before you judge it.",
+      "actions": [
+        "Give the idea twenty minutes before you judge it.",
+        "Finish the thing you started last week.",
+        "Tell one person what you are making."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "spark.shadow.blunt",
+      "cardId": "spark",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Four starts on the same thing. Nothing changes on the fifth.",
+      "actions": [
+        "Give the idea twenty minutes before you judge it.",
+        "Finish the thing you started last week.",
+        "Tell one person what you are making."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "spark.shadow.hushed",
+      "cardId": "spark",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Sparks die in the same place every time. It is where the work stops being exciting.",
+      "actions": [
+        "Give the idea twenty minutes before you judge it.",
+        "Finish the thing you started last week.",
+        "Tell one person what you are making."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "spark.shadow.bright",
+      "cardId": "spark",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Finish one thing before you start the next. Just one, badly if needed.",
+      "actions": [
+        "Give the idea twenty minutes before you judge it.",
+        "Finish the thing you started last week.",
+        "Tell one person what you are making."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "fog.upright.blunt",
+      "cardId": "fog",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Not confused. Just avoiding the question you already answered.",
+      "actions": [
+        "Write the question you have been avoiding in one line.",
+        "Ask one person for one fact, not for advice.",
+        "Walk for ten minutes without your phone."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "fog.upright.hushed",
+      "cardId": "fog",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Soft edges today. You do not have to see the whole path, only the next step.",
+      "actions": [
+        "Write the question you have been avoiding in one line.",
+        "Ask one person for one fact, not for advice.",
+        "Walk for ten minutes without your phone."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "fog.upright.bright",
+      "cardId": "fog",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Low visibility today. Move slowly and trust the next few feet.",
+      "actions": [
+        "Write the question you have been avoiding in one line.",
+        "Ask one person for one fact, not for advice.",
+        "Walk for ten minutes without your phone."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "fog.shadow.blunt",
+      "cardId": "fog",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Fog is a decision you have not made yet.",
+      "actions": [
+        "Write the question you have been avoiding in one line.",
+        "Ask one person for one fact, not for advice.",
+        "Walk for ten minutes without your phone."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "fog.shadow.hushed",
+      "cardId": "fog",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Confusion is not a failure of thinking. It is what happens when you refuse to look at what would clear it.",
+      "actions": [
+        "Write the question you have been avoiding in one line.",
+        "Ask one person for one fact, not for advice.",
+        "Walk for ten minutes without your phone."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "fog.shadow.bright",
+      "cardId": "fog",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Skip the whole plan. One honest answer is enough for today.",
+      "actions": [
+        "Write the question you have been avoiding in one line.",
+        "Ask one person for one fact, not for advice.",
+        "Walk for ten minutes without your phone."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "overflow.upright.blunt",
+      "cardId": "overflow",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "More than one day can hold. That is not ambition. That is arithmetic.",
+      "actions": [
+        "Cancel one commitment this week, and do not replace it.",
+        "Write down everything on your plate, then cross out one item.",
+        "Leave your phone in another room for an hour."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "overflow.upright.hushed",
+      "cardId": "overflow",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Nothing has to be sorted today. Let some of it wait. It is not going anywhere.",
+      "actions": [
+        "Cancel one commitment this week, and do not replace it.",
+        "Write down everything on your plate, then cross out one item.",
+        "Leave your phone in another room for an hour."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "overflow.upright.bright",
+      "cardId": "overflow",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Full plate, full head. Pick three things and let the rest wait.",
+      "actions": [
+        "Cancel one commitment this week, and do not replace it.",
+        "Write down everything on your plate, then cross out one item.",
+        "Leave your phone in another room for an hour."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "overflow.shadow.blunt",
+      "cardId": "overflow",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Yes comes out fast so you do not have to feel the no.",
+      "actions": [
+        "Cancel one commitment this week, and do not replace it.",
+        "Write down everything on your plate, then cross out one item.",
+        "Leave your phone in another room for an hour."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "overflow.shadow.hushed",
+      "cardId": "overflow",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Every hour fills itself so there is no room left to notice what you are avoiding.",
+      "actions": [
+        "Cancel one commitment this week, and do not replace it.",
+        "Write down everything on your plate, then cross out one item.",
+        "Leave your phone in another room for an hour."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "overflow.shadow.bright",
+      "cardId": "overflow",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Refuse one thing today. The rest of the list can survive it.",
+      "actions": [
+        "Cancel one commitment this week, and do not replace it.",
+        "Write down everything on your plate, then cross out one item.",
+        "Leave your phone in another room for an hour."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "ease.upright.blunt",
+      "cardId": "ease",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Things are easy today, and you keep waiting for the catch.",
+      "actions": [
+        "Do one thing slowly, on purpose.",
+        "Notice what you are doing to make this harder than it is.",
+        "Leave the day as it is, without improving it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "ease.upright.hushed",
+      "cardId": "ease",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Nothing is wrong, and nothing needs fixing. You are allowed to enjoy a day that asks nothing of you.",
+      "actions": [
+        "Do one thing slowly, on purpose.",
+        "Notice what you are doing to make this harder than it is.",
+        "Leave the day as it is, without improving it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "ease.upright.bright",
+      "cardId": "ease",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Easy day. Do not turn it into a problem to solve.",
+      "actions": [
+        "Do one thing slowly, on purpose.",
+        "Notice what you are doing to make this harder than it is.",
+        "Leave the day as it is, without improving it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "ease.shadow.blunt",
+      "cardId": "ease",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Anything that costs you nothing makes you suspicious.",
+      "actions": [
+        "Do one thing slowly, on purpose.",
+        "Notice what you are doing to make this harder than it is.",
+        "Leave the day as it is, without improving it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "ease.shadow.hushed",
+      "cardId": "ease",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Guilt has started to follow you into the calm, as if rest were a debt you are not paying.",
+      "actions": [
+        "Do one thing slowly, on purpose.",
+        "Notice what you are doing to make this harder than it is.",
+        "Leave the day as it is, without improving it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "ease.shadow.bright",
+      "cardId": "ease",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Let it be easy. You have already paid for this day.",
+      "actions": [
+        "Do one thing slowly, on purpose.",
+        "Notice what you are doing to make this harder than it is.",
+        "Leave the day as it is, without improving it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "tension.upright.blunt",
+      "cardId": "tension",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Held so tight that nothing gets in, including help.",
+      "actions": [
+        "Unclench your jaw and your hands before the next task.",
+        "Write down what you are bracing for, in one line.",
+        "Take a break before you think you have earned one."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "tension.upright.hushed",
+      "cardId": "tension",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Braced for a long time now. The thing you are braced against may have already passed.",
+      "actions": [
+        "Unclench your jaw and your hands before the next task.",
+        "Write down what you are bracing for, in one line.",
+        "Take a break before you think you have earned one."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "tension.upright.bright",
+      "cardId": "tension",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Tight today. Stretch your shoulders before you decide anything.",
+      "actions": [
+        "Unclench your jaw and your hands before the next task.",
+        "Write down what you are bracing for, in one line.",
+        "Take a break before you think you have earned one."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "tension.shadow.blunt",
+      "cardId": "tension",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Every hour treated like a test you are already failing.",
+      "actions": [
+        "Unclench your jaw and your hands before the next task.",
+        "Write down what you are bracing for, in one line.",
+        "Take a break before you think you have earned one."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "tension.shadow.hushed",
+      "cardId": "tension",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Tightness is not keeping you safe. It is keeping you from the rest you have been asking for.",
+      "actions": [
+        "Unclench your jaw and your hands before the next task.",
+        "Write down what you are bracing for, in one line.",
+        "Take a break before you think you have earned one."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "tension.shadow.bright",
+      "cardId": "tension",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Drop your shoulders. Nothing breaks if you loosen your grip a little.",
+      "actions": [
+        "Unclench your jaw and your hands before the next task.",
+        "Write down what you are bracing for, in one line.",
+        "Take a break before you think you have earned one."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "glow.upright.blunt",
+      "cardId": "glow",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Doing well, and waiting for someone to notice.",
+      "actions": [
+        "Tell someone one true thing about your week.",
+        "Do something well today that nobody sees.",
+        "Notice whose approval you were working for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "glow.upright.hushed",
+      "cardId": "glow",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Quiet work is still work, and it counts even if nobody ever sees it.",
+      "actions": [
+        "Tell someone one true thing about your week.",
+        "Do something well today that nobody sees.",
+        "Notice whose approval you were working for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "glow.upright.bright",
+      "cardId": "glow",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Good energy today. Let somebody see it.",
+      "actions": [
+        "Tell someone one true thing about your week.",
+        "Do something well today that nobody sees.",
+        "Notice whose approval you were working for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "glow.shadow.blunt",
+      "cardId": "glow",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Performing fine so nobody asks a follow-up question.",
+      "actions": [
+        "Tell someone one true thing about your week.",
+        "Do something well today that nobody sees.",
+        "Notice whose approval you were working for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "glow.shadow.hushed",
+      "cardId": "glow",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Looking well has become a skill. It is also a hiding place, and you have been living in it.",
+      "actions": [
+        "Tell someone one true thing about your week.",
+        "Do something well today that nobody sees.",
+        "Notice whose approval you were working for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "glow.shadow.bright",
+      "cardId": "glow",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Try honesty today. Looking fine is a lot of work.",
+      "actions": [
+        "Tell someone one true thing about your week.",
+        "Do something well today that nobody sees.",
+        "Notice whose approval you were working for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "hollow.upright.blunt",
+      "cardId": "hollow",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Not sad. Just running on the wrong fuel.",
+      "actions": [
+        "Eat something before you decide anything.",
+        "Call one person you have not spoken to in a while.",
+        "Write down one thing that used to matter to you."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "hollow.upright.hushed",
+      "cardId": "hollow",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "There is a quiet space in you that has not been filled in a while. It is not broken. It is waiting.",
+      "actions": [
+        "Eat something before you decide anything.",
+        "Call one person you have not spoken to in a while.",
+        "Write down one thing that used to matter to you."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "hollow.upright.bright",
+      "cardId": "hollow",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Empty tank today. Refill before you make any big plans.",
+      "actions": [
+        "Eat something before you decide anything.",
+        "Call one person you have not spoken to in a while.",
+        "Write down one thing that used to matter to you."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "hollow.shadow.blunt",
+      "cardId": "hollow",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Noise all day, to keep the silence underneath from surfacing.",
+      "actions": [
+        "Eat something before you decide anything.",
+        "Call one person you have not spoken to in a while.",
+        "Write down one thing that used to matter to you."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "hollow.shadow.hushed",
+      "cardId": "hollow",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Emptiness is not a verdict on your life. It is a message that something has been missing.",
+      "actions": [
+        "Eat something before you decide anything.",
+        "Call one person you have not spoken to in a while.",
+        "Write down one thing that used to matter to you."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "hollow.shadow.bright",
+      "cardId": "hollow",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Do one thing today that you used to enjoy, even badly.",
+      "actions": [
+        "Eat something before you decide anything.",
+        "Call one person you have not spoken to in a while.",
+        "Write down one thing that used to matter to you."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "ground.upright.blunt",
+      "cardId": "ground",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Steady, because you stopped asking whether you belong here.",
+      "actions": [
+        "Do one thing that is slightly outside your routine.",
+        "Write down what you have been protecting by not moving.",
+        "Stand outside for five minutes, without your phone."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "ground.upright.hushed",
+      "cardId": "ground",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Standing in one place for a while has started to hold you. That is not the same as being stuck.",
+      "actions": [
+        "Do one thing that is slightly outside your routine.",
+        "Write down what you have been protecting by not moving.",
+        "Stand outside for five minutes, without your phone."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "ground.upright.bright",
+      "cardId": "ground",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Solid day. Build something on it, even something small.",
+      "actions": [
+        "Do one thing that is slightly outside your routine.",
+        "Write down what you have been protecting by not moving.",
+        "Stand outside for five minutes, without your phone."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "ground.shadow.blunt",
+      "cardId": "ground",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Stability, or a year without moving. Hard to tell from inside.",
+      "actions": [
+        "Do one thing that is slightly outside your routine.",
+        "Write down what you have been protecting by not moving.",
+        "Stand outside for five minutes, without your phone."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "ground.shadow.hushed",
+      "cardId": "ground",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Familiar ground is good, and you have been using it as a reason not to move. Both things are true at once.",
+      "actions": [
+        "Do one thing that is slightly outside your routine.",
+        "Write down what you have been protecting by not moving.",
+        "Stand outside for five minutes, without your phone."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "ground.shadow.bright",
+      "cardId": "ground",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Roots are good. Take one step anyway.",
+      "actions": [
+        "Do one thing that is slightly outside your routine.",
+        "Write down what you have been protecting by not moving.",
+        "Stand outside for five minutes, without your phone."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "release.upright.blunt",
+      "cardId": "release",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "You are allowed to stop carrying what was never yours to carry.",
+      "actions": [
+        "Delete the draft you keep rereading.",
+        "Stop explaining yourself to people who decided already.",
+        "Write the whole thing down. Then do not send it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "release.upright.hushed",
+      "cardId": "release",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Putting down what was never yours does not make you careless. It makes you honest.",
+      "actions": [
+        "Delete the draft you keep rereading.",
+        "Stop explaining yourself to people who decided already.",
+        "Write the whole thing down. Then do not send it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "release.upright.bright",
+      "cardId": "release",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Let one thing go today. It has been in your hands long enough.",
+      "actions": [
+        "Delete the draft you keep rereading.",
+        "Stop explaining yourself to people who decided already.",
+        "Write the whole thing down. Then do not send it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "release.shadow.blunt",
+      "cardId": "release",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "You say you have let it go. You still bring it up every time you are tired.",
+      "actions": [
+        "Delete the draft you keep rereading.",
+        "Stop explaining yourself to people who decided already.",
+        "Write the whole thing down. Then do not send it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "release.shadow.hushed",
+      "cardId": "release",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Moving on is claimed, and the checking continues. That is not failure. It is a habit with a long tail.",
+      "actions": [
+        "Delete the draft you keep rereading.",
+        "Stop explaining yourself to people who decided already.",
+        "Write the whole thing down. Then do not send it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "release.shadow.bright",
+      "cardId": "release",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Stop explaining it to people who decided long ago. Save the words.",
+      "actions": [
+        "Delete the draft you keep rereading.",
+        "Stop explaining yourself to people who decided already.",
+        "Write the whole thing down. Then do not send it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "reach.upright.blunt",
+      "cardId": "reach",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Ask. The worst answer is a sentence you have already survived once.",
+      "actions": [
+        "Send the message you have been drafting.",
+        "Say your number out loud, once, and do not walk it back.",
+        "Ask one person for one specific thing today."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "reach.upright.hushed",
+      "cardId": "reach",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Asking is not a confession of weakness. It is the only way the people who care can find the door.",
+      "actions": [
+        "Send the message you have been drafting.",
+        "Say your number out loud, once, and do not walk it back.",
+        "Ask one person for one specific thing today."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "reach.upright.bright",
+      "cardId": "reach",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Worth the ask today. A sentence costs less than another week of wondering.",
+      "actions": [
+        "Send the message you have been drafting.",
+        "Say your number out loud, once, and do not walk it back.",
+        "Ask one person for one specific thing today."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "reach.shadow.blunt",
+      "cardId": "reach",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "You want the thing, but you want to be chosen without asking. That is not how this works.",
+      "actions": [
+        "Send the message you have been drafting.",
+        "Say your number out loud, once, and do not walk it back.",
+        "Ask one person for one specific thing today."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "reach.shadow.hushed",
+      "cardId": "reach",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Being chosen without having to ask is a nice idea. Nobody can do that for you, however much they care.",
+      "actions": [
+        "Send the message you have been drafting.",
+        "Say your number out loud, once, and do not walk it back.",
+        "Ask one person for one specific thing today."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "reach.shadow.bright",
+      "cardId": "reach",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Send the message. Then put the phone down and go do something.",
+      "actions": [
+        "Send the message you have been drafting.",
+        "Say your number out loud, once, and do not walk it back.",
+        "Ask one person for one specific thing today."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "wait.upright.blunt",
+      "cardId": "wait",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Not yet is not no. It is only not yet.",
+      "actions": [
+        "Give it a date. If nothing has moved by then, move yourself.",
+        "Do one thing today that makes the waiting unnecessary.",
+        "Tell one person what you are actually waiting for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "wait.upright.hushed",
+      "cardId": "wait",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "A real answer, not a rejection. Give the waiting a shape, and give it an end.",
+      "actions": [
+        "Give it a date. If nothing has moved by then, move yourself.",
+        "Do one thing today that makes the waiting unnecessary.",
+        "Tell one person what you are actually waiting for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "wait.upright.bright",
+      "cardId": "wait",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Waiting is fine if it has a date. Put one on the calendar.",
+      "actions": [
+        "Give it a date. If nothing has moved by then, move yourself.",
+        "Do one thing today that makes the waiting unnecessary.",
+        "Tell one person what you are actually waiting for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "wait.shadow.blunt",
+      "cardId": "wait",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "You are calling it patience. It is fear with better branding.",
+      "actions": [
+        "Give it a date. If nothing has moved by then, move yourself.",
+        "Do one thing today that makes the waiting unnecessary.",
+        "Tell one person what you are actually waiting for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "wait.shadow.hushed",
+      "cardId": "wait",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Patience does not feel like this. This feels like a held breath, and you have been holding it for months.",
+      "actions": [
+        "Give it a date. If nothing has moved by then, move yourself.",
+        "Do one thing today that makes the waiting unnecessary.",
+        "Tell one person what you are actually waiting for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "wait.shadow.bright",
+      "cardId": "wait",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "If nothing has moved by Friday, move yourself. Pick the day.",
+      "actions": [
+        "Give it a date. If nothing has moved by then, move yourself.",
+        "Do one thing today that makes the waiting unnecessary.",
+        "Tell one person what you are actually waiting for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "hold.upright.blunt",
+      "cardId": "hold",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Held on to something that has already left.",
+      "actions": [
+        "Keep one thing and let one thing go today.",
+        "Write down what you are afraid of losing.",
+        "Ask the person if they want to be held, or if they want space."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "hold.upright.hushed",
+      "cardId": "hold",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Love and fear hold the same shape. Only you know which one is holding you.",
+      "actions": [
+        "Keep one thing and let one thing go today.",
+        "Write down what you are afraid of losing.",
+        "Ask the person if they want to be held, or if they want space."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "hold.upright.bright",
+      "cardId": "hold",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Keep the thing that is worth keeping. Let the rest go slack.",
+      "actions": [
+        "Keep one thing and let one thing go today.",
+        "Write down what you are afraid of losing.",
+        "Ask the person if they want to be held, or if they want space."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "hold.shadow.blunt",
+      "cardId": "hold",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Holding on because letting go means admitting it is over.",
+      "actions": [
+        "Keep one thing and let one thing go today.",
+        "Write down what you are afraid of losing.",
+        "Ask the person if they want to be held, or if they want space."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "hold.shadow.hushed",
+      "cardId": "hold",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Gripping so tightly that your hands have forgotten they can open. Nothing is lost by opening them.",
+      "actions": [
+        "Keep one thing and let one thing go today.",
+        "Write down what you are afraid of losing.",
+        "Ask the person if they want to be held, or if they want space."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "hold.shadow.bright",
+      "cardId": "hold",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Loosen your grip by one notch today and see what happens.",
+      "actions": [
+        "Keep one thing and let one thing go today.",
+        "Write down what you are afraid of losing.",
+        "Ask the person if they want to be held, or if they want space."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "speak.upright.blunt",
+      "cardId": "speak",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Three different ways, and still not said.",
+      "actions": [
+        "Say the plain version of the sentence, once.",
+        "Ask before you explain.",
+        "Write the thing you keep not saying."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "speak.upright.hushed",
+      "cardId": "speak",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Simple sentence, made complicated. Simple would have cost you something, and that is why.",
+      "actions": [
+        "Say the plain version of the sentence, once.",
+        "Ask before you explain.",
+        "Write the thing you keep not saying."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "speak.upright.bright",
+      "cardId": "speak",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Plain words today. They travel further than the careful ones.",
+      "actions": [
+        "Say the plain version of the sentence, once.",
+        "Ask before you explain.",
+        "Write the thing you keep not saying."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "speak.shadow.blunt",
+      "cardId": "speak",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Talking around the thing because the thing is the truth.",
+      "actions": [
+        "Say the plain version of the sentence, once.",
+        "Ask before you explain.",
+        "Write the thing you keep not saying."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "speak.shadow.hushed",
+      "cardId": "speak",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Easy parts get said out loud. The rest waits for later, and later is doing a lot of work.",
+      "actions": [
+        "Say the plain version of the sentence, once.",
+        "Ask before you explain.",
+        "Write the thing you keep not saying."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "speak.shadow.bright",
+      "cardId": "speak",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Say the short version. Then stop talking.",
+      "actions": [
+        "Say the plain version of the sentence, once.",
+        "Ask before you explain.",
+        "Write the thing you keep not saying."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "rest.upright.blunt",
+      "cardId": "rest",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Not resting. Recovering from being needed.",
+      "actions": [
+        "Rest for twenty minutes without a screen.",
+        "Stop working an hour earlier than you planned.",
+        "Write down what you are avoiding by resting."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "rest.upright.hushed",
+      "cardId": "rest",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Rest is not a reward for finishing. It is part of the work, and you have been skipping it.",
+      "actions": [
+        "Rest for twenty minutes without a screen.",
+        "Stop working an hour earlier than you planned.",
+        "Write down what you are avoiding by resting."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "rest.upright.bright",
+      "cardId": "rest",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Take the break. The work is still there in an hour, and so are you.",
+      "actions": [
+        "Rest for twenty minutes without a screen.",
+        "Stop working an hour earlier than you planned.",
+        "Write down what you are avoiding by resting."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "rest.shadow.blunt",
+      "cardId": "rest",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Resting so you do not have to decide anything.",
+      "actions": [
+        "Rest for twenty minutes without a screen.",
+        "Stop working an hour earlier than you planned.",
+        "Write down what you are avoiding by resting."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "rest.shadow.hushed",
+      "cardId": "rest",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "The body is still and the mind is still running the list. That is not rest, and you know it.",
+      "actions": [
+        "Rest for twenty minutes without a screen.",
+        "Stop working an hour earlier than you planned.",
+        "Write down what you are avoiding by resting."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "rest.shadow.bright",
+      "cardId": "rest",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Twenty minutes, nothing in your hands. That is the whole instruction.",
+      "actions": [
+        "Rest for twenty minutes without a screen.",
+        "Stop working an hour earlier than you planned.",
+        "Write down what you are avoiding by resting."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "cut.upright.blunt",
+      "cardId": "cut",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Kept because it is familiar, not because it is good.",
+      "actions": [
+        "Remove one thing from your week.",
+        "Have the conversation you have been postponing.",
+        "Decide what you are keeping, and write it down."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "cut.upright.hushed",
+      "cardId": "cut",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Some things end better by decision than by drift. You are allowed to make that decision.",
+      "actions": [
+        "Remove one thing from your week.",
+        "Have the conversation you have been postponing.",
+        "Decide what you are keeping, and write it down."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "cut.upright.bright",
+      "cardId": "cut",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Remove one thing today. The list gets lighter immediately.",
+      "actions": [
+        "Remove one thing from your week.",
+        "Have the conversation you have been postponing.",
+        "Decide what you are keeping, and write it down."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "cut.shadow.blunt",
+      "cardId": "cut",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Cutting people off before they can leave is not strength.",
+      "actions": [
+        "Remove one thing from your week.",
+        "Have the conversation you have been postponing.",
+        "Decide what you are keeping, and write it down."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "cut.shadow.hushed",
+      "cardId": "cut",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Trimming everything around the real problem leaves you with less, and the problem is still there.",
+      "actions": [
+        "Remove one thing from your week.",
+        "Have the conversation you have been postponing.",
+        "Decide what you are keeping, and write it down."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "cut.shadow.bright",
+      "cardId": "cut",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Cut the small stuff, not the hard conversation.",
+      "actions": [
+        "Remove one thing from your week.",
+        "Have the conversation you have been postponing.",
+        "Decide what you are keeping, and write it down."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "build.upright.blunt",
+      "cardId": "build",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "It is a first draft. Stop treating it like a finished thing.",
+      "actions": [
+        "Add one small piece to the thing you are making.",
+        "Do not redesign anything today.",
+        "Show the unfinished version to one person."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "build.upright.hushed",
+      "cardId": "build",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Small pieces, laid one at a time, in the same direction. It is slow, but it is the only way anything stands.",
+      "actions": [
+        "Add one small piece to the thing you are making.",
+        "Do not redesign anything today.",
+        "Show the unfinished version to one person."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "build.upright.bright",
+      "cardId": "build",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Add one brick today. Do not check the whole wall.",
+      "actions": [
+        "Add one small piece to the thing you are making.",
+        "Do not redesign anything today.",
+        "Show the unfinished version to one person."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "build.shadow.blunt",
+      "cardId": "build",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Rebuilding is easier than keeping. That is why the wall keeps coming down.",
+      "actions": [
+        "Add one small piece to the thing you are making.",
+        "Do not redesign anything today.",
+        "Show the unfinished version to one person."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "build.shadow.hushed",
+      "cardId": "build",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Building can be a very elegant delay. You are constructing so you do not have to find out whether it works.",
+      "actions": [
+        "Add one small piece to the thing you are making.",
+        "Do not redesign anything today.",
+        "Show the unfinished version to one person."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "build.shadow.bright",
+      "cardId": "build",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Finish the thing you are building before you start improving it.",
+      "actions": [
+        "Add one small piece to the thing you are making.",
+        "Do not redesign anything today.",
+        "Show the unfinished version to one person."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "ask.upright.blunt",
+      "cardId": "ask",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Independence is not the same as doing it alone.",
+      "actions": [
+        "Ask one person for one specific thing.",
+        "Ask for what you want, not for what seems reasonable.",
+        "Say thank you without adding a request."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "ask.upright.hushed",
+      "cardId": "ask",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Asking costs you a little pride. Carrying it alone has been costing you more, quietly, for weeks.",
+      "actions": [
+        "Ask one person for one specific thing.",
+        "Ask for what you want, not for what seems reasonable.",
+        "Say thank you without adding a request."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "ask.upright.bright",
+      "cardId": "ask",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Ask for one specific thing from one specific person.",
+      "actions": [
+        "Ask one person for one specific thing.",
+        "Ask for what you want, not for what seems reasonable.",
+        "Say thank you without adding a request."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "ask.shadow.blunt",
+      "cardId": "ask",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Help is needed, and you have not asked. That is not independence.",
+      "actions": [
+        "Ask one person for one specific thing.",
+        "Ask for what you want, not for what seems reasonable.",
+        "Say thank you without adding a request."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "ask.shadow.hushed",
+      "cardId": "ask",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Everyone has been asked except the person who could actually say yes. That is a choice, not an accident.",
+      "actions": [
+        "Ask one person for one specific thing.",
+        "Ask for what you want, not for what seems reasonable.",
+        "Say thank you without adding a request."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "ask.shadow.bright",
+      "cardId": "ask",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Go to the person who can say yes.",
+      "actions": [
+        "Ask one person for one specific thing.",
+        "Ask for what you want, not for what seems reasonable.",
+        "Say thank you without adding a request."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "forgive.upright.blunt",
+      "cardId": "forgive",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Forgiving does not mean letting them back in.",
+      "actions": [
+        "Write down what you are still holding against someone.",
+        "Say one kind sentence to yourself, out loud.",
+        "Decide whether you want them back in the room."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "forgive.upright.hushed",
+      "cardId": "forgive",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Letting someone off the hook is not the same as letting them back into the room. Those are two decisions.",
+      "actions": [
+        "Write down what you are still holding against someone.",
+        "Say one kind sentence to yourself, out loud.",
+        "Decide whether you want them back in the room."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "forgive.upright.bright",
+      "cardId": "forgive",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Set the grudge down. It has been heavy for long enough.",
+      "actions": [
+        "Write down what you are still holding against someone.",
+        "Say one kind sentence to yourself, out loud.",
+        "Decide whether you want them back in the room."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "forgive.shadow.blunt",
+      "cardId": "forgive",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Forgiven on schedule, and it still comes up when you are tired.",
+      "actions": [
+        "Write down what you are still holding against someone.",
+        "Say one kind sentence to yourself, out loud.",
+        "Decide whether you want them back in the room."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "forgive.shadow.hushed",
+      "cardId": "forgive",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Scheduled forgiveness has not taken. Maybe the wound wants attention, not forgiveness.",
+      "actions": [
+        "Write down what you are still holding against someone.",
+        "Say one kind sentence to yourself, out loud.",
+        "Decide whether you want them back in the room."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "forgive.shadow.bright",
+      "cardId": "forgive",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Start with yourself. You are the one you have been hardest on.",
+      "actions": [
+        "Write down what you are still holding against someone.",
+        "Say one kind sentence to yourself, out loud.",
+        "Decide whether you want them back in the room."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "choose.upright.blunt",
+      "cardId": "choose",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Not undecided. Just keeping the door open for a better offer.",
+      "actions": [
+        "Write the two options down, then cross one out.",
+        "Decide before noon, even if the information is incomplete.",
+        "Stop asking people who cannot see your situation."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "choose.upright.hushed",
+      "cardId": "choose",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Choosing means losing the other thing. You have been trying to keep both, and it has been costing you the present.",
+      "actions": [
+        "Write the two options down, then cross one out.",
+        "Decide before noon, even if the information is incomplete.",
+        "Stop asking people who cannot see your situation."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "choose.upright.bright",
+      "cardId": "choose",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Pick one. The other option was never perfect either.",
+      "actions": [
+        "Write the two options down, then cross one out.",
+        "Decide before noon, even if the information is incomplete.",
+        "Stop asking people who cannot see your situation."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "choose.shadow.blunt",
+      "cardId": "choose",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Keeping every option open is a way of never being wrong.",
+      "actions": [
+        "Write the two options down, then cross one out.",
+        "Decide before noon, even if the information is incomplete.",
+        "Stop asking people who cannot see your situation."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "choose.shadow.hushed",
+      "cardId": "choose",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Two doors, and you have stood between them so long that both rooms have changed. Neither is what you were waiting for.",
+      "actions": [
+        "Write the two options down, then cross one out.",
+        "Decide before noon, even if the information is incomplete.",
+        "Stop asking people who cannot see your situation."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "choose.shadow.bright",
+      "cardId": "choose",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Close one door today. See which room you are actually in.",
+      "actions": [
+        "Write the two options down, then cross one out.",
+        "Decide before noon, even if the information is incomplete.",
+        "Stop asking people who cannot see your situation."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "begin.upright.blunt",
+      "cardId": "begin",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Not late. Just still standing at the start line.",
+      "actions": [
+        "Start the thing for ten minutes, then stop if you want.",
+        "Tell someone the date you are starting.",
+        "Remove one thing that stands between you and the start."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "begin.upright.hushed",
+      "cardId": "begin",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Every beginning is a little clumsy. The clumsiness is not proof you are doing it wrong.",
+      "actions": [
+        "Start the thing for ten minutes, then stop if you want.",
+        "Tell someone the date you are starting.",
+        "Remove one thing that stands between you and the start."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "begin.upright.bright",
+      "cardId": "begin",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Start today, badly. You can fix it once it exists.",
+      "actions": [
+        "Start the thing for ten minutes, then stop if you want.",
+        "Tell someone the date you are starting.",
+        "Remove one thing that stands between you and the start."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "begin.shadow.blunt",
+      "cardId": "begin",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "One week away from starting, for a year now.",
+      "actions": [
+        "Start the thing for ten minutes, then stop if you want.",
+        "Tell someone the date you are starting.",
+        "Remove one thing that stands between you and the start."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "begin.shadow.hushed",
+      "cardId": "begin",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "A clean start does not exist. There is only the start you are given, and it is always a little late.",
+      "actions": [
+        "Start the thing for ten minutes, then stop if you want.",
+        "Tell someone the date you are starting.",
+        "Remove one thing that stands between you and the start."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "begin.shadow.bright",
+      "cardId": "begin",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Begin with the smallest version. Ten minutes counts.",
+      "actions": [
+        "Start the thing for ten minutes, then stop if you want.",
+        "Tell someone the date you are starting.",
+        "Remove one thing that stands between you and the start."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "mirror.upright.blunt",
+      "cardId": "mirror",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "What annoys you in them is the part of you that has never been given room.",
+      "actions": [
+        "Say the thing without the sarcasm.",
+        "Ask what they meant before you decide what they meant.",
+        "Notice whose approval you were actually chasing."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "mirror.upright.hushed",
+      "cardId": "mirror",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Annoyance is a mirror with bad lighting. The part you hate in them never got room in you.",
+      "actions": [
+        "Say the thing without the sarcasm.",
+        "Ask what they meant before you decide what they meant.",
+        "Notice whose approval you were actually chasing."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "mirror.upright.bright",
+      "cardId": "mirror",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Watch who you judge today. Then ask what they are carrying.",
+      "actions": [
+        "Say the thing without the sarcasm.",
+        "Ask what they meant before you decide what they meant.",
+        "Notice whose approval you were actually chasing."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "mirror.shadow.blunt",
+      "cardId": "mirror",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "You are keeping score in a game the other person stopped playing a long time ago.",
+      "actions": [
+        "Say the thing without the sarcasm.",
+        "Ask what they meant before you decide what they meant.",
+        "Notice whose approval you were actually chasing."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "mirror.shadow.hushed",
+      "cardId": "mirror",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Their side of the argument ended years ago. You are still rehearsing yours.",
+      "actions": [
+        "Say the thing without the sarcasm.",
+        "Ask what they meant before you decide what they meant.",
+        "Notice whose approval you were actually chasing."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "mirror.shadow.bright",
+      "cardId": "mirror",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Stop measuring yourself against them. Their ruler is not yours.",
+      "actions": [
+        "Say the thing without the sarcasm.",
+        "Ask what they meant before you decide what they meant.",
+        "Notice whose approval you were actually chasing."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "boundary.upright.blunt",
+      "cardId": "boundary",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "No limit, and you call it being a good friend.",
+      "actions": [
+        "Say no to one thing without giving a reason.",
+        "Write down the limit you have not said out loud.",
+        "Notice who you move your limits for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "boundary.upright.hushed",
+      "cardId": "boundary",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "A limit is not a punishment. It is how the people who love you know where you are.",
+      "actions": [
+        "Say no to one thing without giving a reason.",
+        "Write down the limit you have not said out loud.",
+        "Notice who you move your limits for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "boundary.upright.bright",
+      "cardId": "boundary",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Say no today, kindly, and do not explain it twice.",
+      "actions": [
+        "Say no to one thing without giving a reason.",
+        "Write down the limit you have not said out loud.",
+        "Notice who you move your limits for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "boundary.shadow.blunt",
+      "cardId": "boundary",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Line drawn, then moved for them.",
+      "actions": [
+        "Say no to one thing without giving a reason.",
+        "Write down the limit you have not said out loud.",
+        "Notice who you move your limits for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "boundary.shadow.hushed",
+      "cardId": "boundary",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Polite limits are invisible limits. A line has to be visible to do its job.",
+      "actions": [
+        "Say no to one thing without giving a reason.",
+        "Write down the limit you have not said out loud.",
+        "Notice who you move your limits for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "boundary.shadow.bright",
+      "cardId": "boundary",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "State the limit once, in plain words, then keep it.",
+      "actions": [
+        "Say no to one thing without giving a reason.",
+        "Write down the limit you have not said out loud.",
+        "Notice who you move your limits for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "bridge.upright.blunt",
+      "cardId": "bridge",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "All the reaching in this one, and none from them.",
+      "actions": [
+        "Contact the person you have been meaning to contact.",
+        "Ask them to meet you halfway, out loud.",
+        "Notice who has not crossed in a while."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "bridge.upright.hushed",
+      "cardId": "bridge",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Someone has to cross first. It is usually you, and it is not always fair. It is still worth doing.",
+      "actions": [
+        "Contact the person you have been meaning to contact.",
+        "Ask them to meet you halfway, out loud.",
+        "Notice who has not crossed in a while."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "bridge.upright.bright",
+      "cardId": "bridge",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Send the first message today. Be the bridge.",
+      "actions": [
+        "Contact the person you have been meaning to contact.",
+        "Ask them to meet you halfway, out loud.",
+        "Notice who has not crossed in a while."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "bridge.shadow.blunt",
+      "cardId": "bridge",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Bridges built for people who never cross them.",
+      "actions": [
+        "Contact the person you have been meaning to contact.",
+        "Ask them to meet you halfway, out loud.",
+        "Notice who has not crossed in a while."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "bridge.shadow.hushed",
+      "cardId": "bridge",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Repairing everything is a role you learned early. One day you may notice that nobody repairs anything with you.",
+      "actions": [
+        "Contact the person you have been meaning to contact.",
+        "Ask them to meet you halfway, out loud.",
+        "Notice who has not crossed in a while."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "bridge.shadow.bright",
+      "cardId": "bridge",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Reach out once. If nothing comes back, stop building.",
+      "actions": [
+        "Contact the person you have been meaning to contact.",
+        "Ask them to meet you halfway, out loud.",
+        "Notice who has not crossed in a while."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "distance.upright.blunt",
+      "cardId": "distance",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Closer to them than to yourself.",
+      "actions": [
+        "Tell someone you need space, and for how long.",
+        "Write down what the distance is protecting.",
+        "Contact one person you have been avoiding."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "distance.upright.hushed",
+      "cardId": "distance",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "A little space is not abandonment. Sometimes it is the only way two people stay in the same room.",
+      "actions": [
+        "Tell someone you need space, and for how long.",
+        "Write down what the distance is protecting.",
+        "Contact one person you have been avoiding."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "distance.upright.bright",
+      "cardId": "distance",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Take the space you need. Say it out loud so nobody has to guess.",
+      "actions": [
+        "Tell someone you need space, and for how long.",
+        "Write down what the distance is protecting.",
+        "Contact one person you have been avoiding."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "distance.shadow.blunt",
+      "cardId": "distance",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Space, or months without letting anyone in.",
+      "actions": [
+        "Tell someone you need space, and for how long.",
+        "Write down what the distance is protecting.",
+        "Contact one person you have been avoiding."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "distance.shadow.hushed",
+      "cardId": "distance",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Distance started as protection and became a habit. Now you are not sure how to return from it.",
+      "actions": [
+        "Tell someone you need space, and for how long.",
+        "Write down what the distance is protecting.",
+        "Contact one person you have been avoiding."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "distance.shadow.bright",
+      "cardId": "distance",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Write to someone you have drifted from. One message.",
+      "actions": [
+        "Tell someone you need space, and for how long.",
+        "Write down what the distance is protecting.",
+        "Contact one person you have been avoiding."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "anchor.upright.blunt",
+      "cardId": "anchor",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Steady one, and nobody asks how you are.",
+      "actions": [
+        "Ask someone to check on you this week.",
+        "Say that you are tired, without adding a reason.",
+        "Let one person help you with something small."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "anchor.upright.hushed",
+      "cardId": "anchor",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Holding the room together is a real gift. It is also a very lonely place to stand.",
+      "actions": [
+        "Ask someone to check on you this week.",
+        "Say that you are tired, without adding a reason.",
+        "Let one person help you with something small."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "anchor.upright.bright",
+      "cardId": "anchor",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Even the steady ones need holding. Ask for some today.",
+      "actions": [
+        "Ask someone to check on you this week.",
+        "Say that you are tired, without adding a reason.",
+        "Let one person help you with something small."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "anchor.shadow.blunt",
+      "cardId": "anchor",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Their ground, and you cannot move anymore.",
+      "actions": [
+        "Ask someone to check on you this week.",
+        "Say that you are tired, without adding a reason.",
+        "Let one person help you with something small."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "anchor.shadow.hushed",
+      "cardId": "anchor",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "So good at holding on that nobody has learned to hold you. That is a cost, and it is invisible from outside.",
+      "actions": [
+        "Ask someone to check on you this week.",
+        "Say that you are tired, without adding a reason.",
+        "Let one person help you with something small."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "anchor.shadow.bright",
+      "cardId": "anchor",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Let someone hold you today. Ask for it, do not wait.",
+      "actions": [
+        "Ask someone to check on you this week.",
+        "Say that you are tired, without adding a reason.",
+        "Let one person help you with something small."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "echo.upright.blunt",
+      "cardId": "echo",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Heard this before, and you are the one saying it again.",
+      "actions": [
+        "Write down the sentence you keep hearing from yourself.",
+        "Do one thing differently than you did last time.",
+        "Notice whose voice you are quoting."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "echo.upright.hushed",
+      "cardId": "echo",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "The same sentence keeps coming back to you. Maybe it is not a memory. Maybe it is something you are still trying to hear.",
+      "actions": [
+        "Write down the sentence you keep hearing from yourself.",
+        "Do one thing differently than you did last time.",
+        "Notice whose voice you are quoting."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "echo.upright.bright",
+      "cardId": "echo",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Notice the pattern today. Naming it is half the work.",
+      "actions": [
+        "Write down the sentence you keep hearing from yourself.",
+        "Do one thing differently than you did last time.",
+        "Notice whose voice you are quoting."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "echo.shadow.blunt",
+      "cardId": "echo",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Repeating a story you did not write.",
+      "actions": [
+        "Write down the sentence you keep hearing from yourself.",
+        "Do one thing differently than you did last time.",
+        "Notice whose voice you are quoting."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "echo.shadow.hushed",
+      "cardId": "echo",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Same conversation, different people, for years. The words change. The ending does not.",
+      "actions": [
+        "Write down the sentence you keep hearing from yourself.",
+        "Do one thing differently than you did last time.",
+        "Notice whose voice you are quoting."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "echo.shadow.bright",
+      "cardId": "echo",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Change one sentence in the pattern and see what happens.",
+      "actions": [
+        "Write down the sentence you keep hearing from yourself.",
+        "Do one thing differently than you did last time.",
+        "Notice whose voice you are quoting."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "tether.upright.blunt",
+      "cardId": "tether",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Tied to someone who does not want to be tied.",
+      "actions": [
+        "Make one decision without asking anyone.",
+        "Write down what you want, separate from them.",
+        "Spend one evening doing what you like, alone."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "tether.upright.hushed",
+      "cardId": "tether",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Being connected is not the same as being held, though the two feel identical from inside.",
+      "actions": [
+        "Make one decision without asking anyone.",
+        "Write down what you want, separate from them.",
+        "Spend one evening doing what you like, alone."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "tether.upright.bright",
+      "cardId": "tether",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Keep the people who pull you forward. Loosen the rest.",
+      "actions": [
+        "Make one decision without asking anyone.",
+        "Write down what you want, separate from them.",
+        "Spend one evening doing what you like, alone."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "tether.shadow.blunt",
+      "cardId": "tether",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "No line between where they end and you begin.",
+      "actions": [
+        "Make one decision without asking anyone.",
+        "Write down what you want, separate from them.",
+        "Spend one evening doing what you like, alone."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "tether.shadow.hushed",
+      "cardId": "tether",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Cords stay attached long after the other person stops pulling. You are still holding yours.",
+      "actions": [
+        "Make one decision without asking anyone.",
+        "Write down what you want, separate from them.",
+        "Spend one evening doing what you like, alone."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "tether.shadow.bright",
+      "cardId": "tether",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Do one thing today without checking for their reaction.",
+      "actions": [
+        "Make one decision without asking anyone.",
+        "Write down what you want, separate from them.",
+        "Spend one evening doing what you like, alone."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "room.upright.blunt",
+      "cardId": "room",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Everyone gets room. You keep none.",
+      "actions": [
+        "Block one hour for yourself and defend it.",
+        "Say no to one request this week.",
+        "Notice what you do when you finally get time."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "room.upright.hushed",
+      "cardId": "room",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Space has been made for everyone in your life. The corner you left for yourself is getting smaller.",
+      "actions": [
+        "Block one hour for yourself and defend it.",
+        "Say no to one request this week.",
+        "Notice what you do when you finally get time."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "room.upright.bright",
+      "cardId": "room",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Clear one hour today and put your name on it.",
+      "actions": [
+        "Block one hour for yourself and defend it.",
+        "Say no to one request this week.",
+        "Notice what you do when you finally get time."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "room.shadow.blunt",
+      "cardId": "room",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Easier to love when you are useful.",
+      "actions": [
+        "Block one hour for yourself and defend it.",
+        "Say no to one request this week.",
+        "Notice what you do when you finally get time."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "room.shadow.hushed",
+      "cardId": "room",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "So good at making room that you have forgotten you are allowed to take up some.",
+      "actions": [
+        "Block one hour for yourself and defend it.",
+        "Say no to one request this week.",
+        "Notice what you do when you finally get time."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "room.shadow.bright",
+      "cardId": "room",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Take the hour. You do not have to justify it.",
+      "actions": [
+        "Block one hour for yourself and defend it.",
+        "Say no to one request this week.",
+        "Notice what you do when you finally get time."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "signal.upright.blunt",
+      "cardId": "signal",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Told twice already. You are waiting for a third.",
+      "actions": [
+        "Write down what the people around you keep saying.",
+        "Act on one piece of feedback you have been ignoring.",
+        "Ask one person what they actually mean."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "signal.upright.hushed",
+      "cardId": "signal",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "The signal has been clear for a while. You have been hoping it was noise, because noise is easier to forgive.",
+      "actions": [
+        "Write down what the people around you keep saying.",
+        "Act on one piece of feedback you have been ignoring.",
+        "Ask one person what they actually mean."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "signal.upright.bright",
+      "cardId": "signal",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Trust your first impression of the room today.",
+      "actions": [
+        "Write down what the people around you keep saying.",
+        "Act on one piece of feedback you have been ignoring.",
+        "Ask one person what they actually mean."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "signal.shadow.blunt",
+      "cardId": "signal",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Proof has already been shown, and you keep asking for more.",
+      "actions": [
+        "Write down what the people around you keep saying.",
+        "Act on one piece of feedback you have been ignoring.",
+        "Ask one person what they actually mean."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "signal.shadow.hushed",
+      "cardId": "signal",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Messages keep arriving from everyone, and the only person not convinced is you.",
+      "actions": [
+        "Write down what the people around you keep saying.",
+        "Act on one piece of feedback you have been ignoring.",
+        "Ask one person what they actually mean."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "signal.shadow.bright",
+      "cardId": "signal",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Believe the pattern, not the hope. Then act on it.",
+      "actions": [
+        "Write down what the people around you keep saying.",
+        "Act on one piece of feedback you have been ignoring.",
+        "Ask one person what they actually mean."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "debt.upright.blunt",
+      "cardId": "debt",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Still paying for something you did not break.",
+      "actions": [
+        "Name one thing you feel owed, out loud.",
+        "Pay back one small thing you have been putting off.",
+        "Notice who keeps the ledger in your relationships."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "debt.upright.hushed",
+      "cardId": "debt",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Some debts are real, and some you invented to keep someone close. You know which kind this is.",
+      "actions": [
+        "Name one thing you feel owed, out loud.",
+        "Pay back one small thing you have been putting off.",
+        "Notice who keeps the ledger in your relationships."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "debt.upright.bright",
+      "cardId": "debt",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Settle one old account today, even a small one.",
+      "actions": [
+        "Name one thing you feel owed, out loud.",
+        "Pay back one small thing you have been putting off.",
+        "Notice who keeps the ledger in your relationships."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "debt.shadow.blunt",
+      "cardId": "debt",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Accounts kept with people who never asked you to.",
+      "actions": [
+        "Name one thing you feel owed, out loud.",
+        "Pay back one small thing you have been putting off.",
+        "Notice who keeps the ledger in your relationships."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "debt.shadow.hushed",
+      "cardId": "debt",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Ledgers kept alone are expensive. The interest has been paid by you, every month.",
+      "actions": [
+        "Name one thing you feel owed, out loud.",
+        "Pay back one small thing you have been putting off.",
+        "Notice who keeps the ledger in your relationships."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "debt.shadow.bright",
+      "cardId": "debt",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Name what you are owed, once, and let the answer come.",
+      "actions": [
+        "Name one thing you feel owed, out loud.",
+        "Pay back one small thing you have been putting off.",
+        "Notice who keeps the ledger in your relationships."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "threshold.upright.blunt",
+      "cardId": "threshold",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "You are already on the other side. You are just still introducing yourself as the old you.",
+      "actions": [
+        "Tell someone about the change you have made.",
+        "Stop apologizing for a version of you that no longer exists.",
+        "Do one thing today as the person you are becoming."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "threshold.upright.hushed",
+      "cardId": "threshold",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Already through the door. The only thing still in the old room is your way of describing yourself.",
+      "actions": [
+        "Tell someone about the change you have made.",
+        "Stop apologizing for a version of you that no longer exists.",
+        "Do one thing today as the person you are becoming."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "threshold.upright.bright",
+      "cardId": "threshold",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Introduce yourself as the person you are now.",
+      "actions": [
+        "Tell someone about the change you have made.",
+        "Stop apologizing for a version of you that no longer exists.",
+        "Do one thing today as the person you are becoming."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "threshold.shadow.blunt",
+      "cardId": "threshold",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "You keep reopening a door you already walked through.",
+      "actions": [
+        "Tell someone about the change you have made.",
+        "Stop apologizing for a version of you that no longer exists.",
+        "Do one thing today as the person you are becoming."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "threshold.shadow.hushed",
+      "cardId": "threshold",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Walking back to check that the door is still closed. It is, though you keep testing it.",
+      "actions": [
+        "Tell someone about the change you have made.",
+        "Stop apologizing for a version of you that no longer exists.",
+        "Do one thing today as the person you are becoming."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "threshold.shadow.bright",
+      "cardId": "threshold",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Leave it closed. The room has not changed.",
+      "actions": [
+        "Tell someone about the change you have made.",
+        "Stop apologizing for a version of you that no longer exists.",
+        "Do one thing today as the person you are becoming."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "eclipse.upright.blunt",
+      "cardId": "eclipse",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Something is covering your light. It is not your light that is gone.",
+      "actions": [
+        "Keep one small routine going, whatever happens today.",
+        "Write down what you are letting cover you.",
+        "Ask someone to remind you of something good."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "eclipse.upright.hushed",
+      "cardId": "eclipse",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "The light is still there, behind something large and passing. You do not have to push it away. It is moving on its own.",
+      "actions": [
+        "Keep one small routine going, whatever happens today.",
+        "Write down what you are letting cover you.",
+        "Ask someone to remind you of something good."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "eclipse.upright.bright",
+      "cardId": "eclipse",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Dim days end. Do the small things until the light comes back.",
+      "actions": [
+        "Keep one small routine going, whatever happens today.",
+        "Write down what you are letting cover you.",
+        "Ask someone to remind you of something good."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "eclipse.shadow.blunt",
+      "cardId": "eclipse",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Dimness has started to feel permanent.",
+      "actions": [
+        "Keep one small routine going, whatever happens today.",
+        "Write down what you are letting cover you.",
+        "Ask someone to remind you of something good."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "eclipse.shadow.hushed",
+      "cardId": "eclipse",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Living in the shadow of something for so long that the light stopped feeling like yours.",
+      "actions": [
+        "Keep one small routine going, whatever happens today.",
+        "Write down what you are letting cover you.",
+        "Ask someone to remind you of something good."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "eclipse.shadow.bright",
+      "cardId": "eclipse",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "A covering, not a loss. Keep the small routines going.",
+      "actions": [
+        "Keep one small routine going, whatever happens today.",
+        "Write down what you are letting cover you.",
+        "Ask someone to remind you of something good."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "return.upright.blunt",
+      "cardId": "return",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Coming back to something you abandoned. It is still here.",
+      "actions": [
+        "Return to one thing you stopped doing.",
+        "Write down what you learned while you were away.",
+        "Notice whether you are going back or hiding."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "return.upright.hushed",
+      "cardId": "return",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Some things wait for you. The thing you left is still there, and it has not judged you for the time away.",
+      "actions": [
+        "Return to one thing you stopped doing.",
+        "Write down what you learned while you were away.",
+        "Notice whether you are going back or hiding."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "return.upright.bright",
+      "cardId": "return",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Go back to the thing you dropped. It is still yours.",
+      "actions": [
+        "Return to one thing you stopped doing.",
+        "Write down what you learned while you were away.",
+        "Notice whether you are going back or hiding."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "return.shadow.blunt",
+      "cardId": "return",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Hiding in the past, and calling it a return.",
+      "actions": [
+        "Return to one thing you stopped doing.",
+        "Write down what you learned while you were away.",
+        "Notice whether you are going back or hiding."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "return.shadow.hushed",
+      "cardId": "return",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Going back to a version of yourself that was easier. Easier is not the same as better.",
+      "actions": [
+        "Return to one thing you stopped doing.",
+        "Write down what you learned while you were away.",
+        "Notice whether you are going back or hiding."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "return.shadow.bright",
+      "cardId": "return",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Visit the old place, then leave. Do not move back in.",
+      "actions": [
+        "Return to one thing you stopped doing.",
+        "Write down what you learned while you were away.",
+        "Notice whether you are going back or hiding."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "turn.upright.blunt",
+      "cardId": "turn",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Corner turned. Stop checking behind you.",
+      "actions": [
+        "Change one small part of your routine today.",
+        "Write down the direction you actually want.",
+        "Stop looking back at the old view."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "turn.upright.hushed",
+      "cardId": "turn",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "A turn does not have to be dramatic. It can be a small change of direction, taken quietly, today.",
+      "actions": [
+        "Change one small part of your routine today.",
+        "Write down the direction you actually want.",
+        "Stop looking back at the old view."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "turn.upright.bright",
+      "cardId": "turn",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Change direction today, even slightly. The road is still a road.",
+      "actions": [
+        "Change one small part of your routine today.",
+        "Write down the direction you actually want.",
+        "Stop looking back at the old view."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "turn.shadow.blunt",
+      "cardId": "turn",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Three changes of direction this year, and nothing moved.",
+      "actions": [
+        "Change one small part of your routine today.",
+        "Write down the direction you actually want.",
+        "Stop looking back at the old view."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "turn.shadow.hushed",
+      "cardId": "turn",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Turning, and the same view keeps arriving. Maybe the direction is not the problem. Maybe the vehicle is.",
+      "actions": [
+        "Change one small part of your routine today.",
+        "Write down the direction you actually want.",
+        "Stop looking back at the old view."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "turn.shadow.bright",
+      "cardId": "turn",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Turn toward the thing, not away from it.",
+      "actions": [
+        "Change one small part of your routine today.",
+        "Write down the direction you actually want.",
+        "Stop looking back at the old view."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "crossing.upright.blunt",
+      "cardId": "crossing",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Far side, and still behaving like a visitor.",
+      "actions": [
+        "Do one thing that belongs to your new life.",
+        "Stop keeping the old option open.",
+        "Tell someone which side you are on now."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "crossing.upright.hushed",
+      "cardId": "crossing",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Crossed already, and the ground here is unfamiliar. It takes a while to learn the feel of new ground.",
+      "actions": [
+        "Do one thing that belongs to your new life.",
+        "Stop keeping the old option open.",
+        "Tell someone which side you are on now."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "crossing.upright.bright",
+      "cardId": "crossing",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Made it across. Stand up straight.",
+      "actions": [
+        "Do one thing that belongs to your new life.",
+        "Stop keeping the old option open.",
+        "Tell someone which side you are on now."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "crossing.shadow.blunt",
+      "cardId": "crossing",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "One foot still on the old side, just in case.",
+      "actions": [
+        "Do one thing that belongs to your new life.",
+        "Stop keeping the old option open.",
+        "Tell someone which side you are on now."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "crossing.shadow.hushed",
+      "cardId": "crossing",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Standing at the border so long that you have started to think the border is your home.",
+      "actions": [
+        "Do one thing that belongs to your new life.",
+        "Stop keeping the old option open.",
+        "Tell someone which side you are on now."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "crossing.shadow.bright",
+      "cardId": "crossing",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Both feet on this side. The other side is not going anywhere.",
+      "actions": [
+        "Do one thing that belongs to your new life.",
+        "Stop keeping the old option open.",
+        "Tell someone which side you are on now."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "fade.upright.blunt",
+      "cardId": "fade",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Fading, and you are grieving it early.",
+      "actions": [
+        "Say one thing you have been holding back.",
+        "Write down what you have outgrown.",
+        "Notice where you have been making yourself smaller."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "fade.upright.hushed",
+      "cardId": "fade",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Not everything that fades is lost. Some things quiet down because they have finished what they came to do.",
+      "actions": [
+        "Say one thing you have been holding back.",
+        "Write down what you have outgrown.",
+        "Notice where you have been making yourself smaller."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "fade.upright.bright",
+      "cardId": "fade",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Let it fade. You are allowed to outgrow things.",
+      "actions": [
+        "Say one thing you have been holding back.",
+        "Write down what you have outgrown.",
+        "Notice where you have been making yourself smaller."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "fade.shadow.blunt",
+      "cardId": "fade",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Smaller every month, so nobody notices you are gone.",
+      "actions": [
+        "Say one thing you have been holding back.",
+        "Write down what you have outgrown.",
+        "Notice where you have been making yourself smaller."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "fade.shadow.hushed",
+      "cardId": "fade",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Making yourself smaller for so long that the smallness feels like who you are. It is not.",
+      "actions": [
+        "Say one thing you have been holding back.",
+        "Write down what you have outgrown.",
+        "Notice where you have been making yourself smaller."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "fade.shadow.bright",
+      "cardId": "fade",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Take up the space again. Start with your own voice.",
+      "actions": [
+        "Say one thing you have been holding back.",
+        "Write down what you have outgrown.",
+        "Notice where you have been making yourself smaller."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "unfold.upright.blunt",
+      "cardId": "unfold",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Not behind. Just still unfolding.",
+      "actions": [
+        "Do one thing you have been waiting for permission to do.",
+        "Write down who you are becoming.",
+        "Let one thing take longer than you want."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "unfold.upright.hushed",
+      "cardId": "unfold",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Nothing is late. Things open at the pace they can hold, and you have been holding a lot.",
+      "actions": [
+        "Do one thing you have been waiting for permission to do.",
+        "Write down who you are becoming.",
+        "Let one thing take longer than you want."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "unfold.upright.bright",
+      "cardId": "unfold",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Let it open. You do not have to force it.",
+      "actions": [
+        "Do one thing you have been waiting for permission to do.",
+        "Write down who you are becoming.",
+        "Let one thing take longer than you want."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "unfold.shadow.blunt",
+      "cardId": "unfold",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Waiting for permission to become yourself.",
+      "actions": [
+        "Do one thing you have been waiting for permission to do.",
+        "Write down who you are becoming.",
+        "Let one thing take longer than you want."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "unfold.shadow.hushed",
+      "cardId": "unfold",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Asking everyone whether you are allowed to change. Nobody can answer that but you.",
+      "actions": [
+        "Do one thing you have been waiting for permission to do.",
+        "Write down who you are becoming.",
+        "Let one thing take longer than you want."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "unfold.shadow.bright",
+      "cardId": "unfold",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Stop asking. Start changing.",
+      "actions": [
+        "Do one thing you have been waiting for permission to do.",
+        "Write down who you are becoming.",
+        "Let one thing take longer than you want."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "break.upright.blunt",
+      "cardId": "break",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "It broke, and you are still standing. That is the whole news.",
+      "actions": [
+        "Decide whether it should end or just change.",
+        "Repair one small thing today.",
+        "Write down what broke, and what it made room for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "break.upright.hushed",
+      "cardId": "break",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Some things have to break to let the air in. It hurts, and it is not the end of the story.",
+      "actions": [
+        "Decide whether it should end or just change.",
+        "Repair one small thing today.",
+        "Write down what broke, and what it made room for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "break.upright.bright",
+      "cardId": "break",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Pieces are enough to start with. Broken is not finished.",
+      "actions": [
+        "Decide whether it should end or just change.",
+        "Repair one small thing today.",
+        "Write down what broke, and what it made room for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "break.shadow.blunt",
+      "cardId": "break",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Broken on purpose, and called honesty.",
+      "actions": [
+        "Decide whether it should end or just change.",
+        "Repair one small thing today.",
+        "Write down what broke, and what it made room for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "break.shadow.hushed",
+      "cardId": "break",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Breaking things is one way to avoid the weight of keeping them.",
+      "actions": [
+        "Decide whether it should end or just change.",
+        "Repair one small thing today.",
+        "Write down what broke, and what it made room for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "break.shadow.bright",
+      "cardId": "break",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Before you break it, ask whether you want it gone or just changed.",
+      "actions": [
+        "Decide whether it should end or just change.",
+        "Repair one small thing today.",
+        "Write down what broke, and what it made room for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "mend.upright.blunt",
+      "cardId": "mend",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Mending, not erasing. The seam stays.",
+      "actions": [
+        "Repair one thing you have been ignoring.",
+        "Ask for help with the part you cannot fix.",
+        "Look at what keeps tearing in the same place."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "mend.upright.hushed",
+      "cardId": "mend",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Repair takes longer than breaking, and it leaves a mark. The mark is proof of care, not of failure.",
+      "actions": [
+        "Repair one thing you have been ignoring.",
+        "Ask for help with the part you cannot fix.",
+        "Look at what keeps tearing in the same place."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "mend.upright.bright",
+      "cardId": "mend",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Small stitches count. Repair one thing today.",
+      "actions": [
+        "Repair one thing you have been ignoring.",
+        "Ask for help with the part you cannot fix.",
+        "Look at what keeps tearing in the same place."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "mend.shadow.blunt",
+      "cardId": "mend",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Patching the same hole every month.",
+      "actions": [
+        "Repair one thing you have been ignoring.",
+        "Ask for help with the part you cannot fix.",
+        "Look at what keeps tearing in the same place."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "mend.shadow.hushed",
+      "cardId": "mend",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Something keeps tearing where you mended it. Maybe the tear is telling you something.",
+      "actions": [
+        "Repair one thing you have been ignoring.",
+        "Ask for help with the part you cannot fix.",
+        "Look at what keeps tearing in the same place."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "mend.shadow.bright",
+      "cardId": "mend",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "If it keeps tearing, look at what keeps causing it, not just the tear.",
+      "actions": [
+        "Repair one thing you have been ignoring.",
+        "Ask for help with the part you cannot fix.",
+        "Look at what keeps tearing in the same place."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "season.upright.blunt",
+      "cardId": "season",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "A season, not your whole life.",
+      "actions": [
+        "Do less today than you think you should.",
+        "Write down what this season is asking for.",
+        "Stop comparing today to a different season."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "season.upright.hushed",
+      "cardId": "season",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Seasons move, and this one is asking for less. You are allowed to give it less.",
+      "actions": [
+        "Do less today than you think you should.",
+        "Write down what this season is asking for.",
+        "Stop comparing today to a different season."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "season.upright.bright",
+      "cardId": "season",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Different season today. Dress for the weather you are in.",
+      "actions": [
+        "Do less today than you think you should.",
+        "Write down what this season is asking for.",
+        "Stop comparing today to a different season."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "season.shadow.blunt",
+      "cardId": "season",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Harvesting in a season for planting.",
+      "actions": [
+        "Do less today than you think you should.",
+        "Write down what this season is asking for.",
+        "Stop comparing today to a different season."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "season.shadow.hushed",
+      "cardId": "season",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Fighting the season you are in. The season is not the problem. The fighting is.",
+      "actions": [
+        "Do less today than you think you should.",
+        "Write down what this season is asking for.",
+        "Stop comparing today to a different season."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    },
+    {
+      "id": "season.shadow.bright",
+      "cardId": "season",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Stop forcing summer. Plant what grows now.",
+      "actions": [
+        "Do less today than you think you should.",
+        "Write down what this season is asking for.",
+        "Stop comparing today to a different season."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "AI 英文出稿 v1（2026-12-14）· 待人工审校"
+    }
+  ]
+}

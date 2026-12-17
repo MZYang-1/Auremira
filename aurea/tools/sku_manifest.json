@@ -1,0 +1,12 @@
+{
+  "note": "与 App Store Connect 已配置商品保持一致。check_content 的 R22 比对此文件：付费灵物的 sku 必须在此清单中，免费灵物的 sku 必须为 null。改动此文件等于改动上架商品，须同步 ASC。2026-12-17 决策：8 款灵物全部上架——ember 为免费引流款（sku=null，不建 ASC 商品），其余 7 款为非消耗型付费商品。",
+  "skus": [
+    "aurea.object.tide",
+    "aurea.object.orbit",
+    "aurea.object.prism",
+    "aurea.object.bloom",
+    "aurea.object.monolith",
+    "aurea.object.lattice",
+    "aurea.object.halo"
+  ]
+}

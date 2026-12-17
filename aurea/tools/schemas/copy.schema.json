@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aurea.app/schemas/copy.schema.json",
+  "title": "Aurea copy_en.json",
+  "type": "object",
+  "required": ["contentVersion", "locale", "deckVersion", "generatedAt", "copies"],
+  "additionalProperties": false,
+  "properties": {
+    "contentVersion": { "type": "integer", "minimum": 1 },
+    "locale": { "const": "en" },
+    "deckVersion": { "type": "integer", "minimum": 1 },
+    "generatedAt": { "type": "string", "format": "date" },
+    "copies": {
+      "type": "array",
+      "minItems": 288,
+      "maxItems": 420,
+      "items": { "$ref": "#/$defs/copy" }
+    }
+  },
+  "$defs": {
+    "copy": {
+      "type": "object",
+      "required": ["id", "cardId", "orientation", "register", "text",
+                   "actions", "revision", "status", "firstPublishedAt"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z]+\\.(upright|shadow)\\.(blunt|hushed|bright)(\\.[a-z0-9]+)?$"
+        },
+        "cardId": { "type": "string", "pattern": "^[a-z]+$" },
+        "orientation": { "enum": ["upright", "shadow"] },
+        "register": { "enum": ["blunt", "hushed", "bright"] },
+        "text": {
+          "type": "string",
+          "minLength": 20,
+          "maxLength": 140,
+          "pattern": "^[^\\n\\r!]+$"
+        },
+        "actions": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 90,
+            "pattern": "^[^\\n\\r!]+$"
+          }
+        },
+        "revision": { "type": "integer", "minimum": 1 },
+        "status": { "enum": ["active", "retired"] },
+        "retiredAt": { "type": "string", "format": "date" },
+        "retiredReason": { "type": "string", "maxLength": 64 },
+        "supersededBy": { "type": ["string", "null"] },
+        "firstPublishedAt": { "type": "string", "format": "date" },
+        "notes": { "type": "string", "maxLength": 200 }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "status": { "const": "retired" } } },
+          "then": { "required": ["retiredAt", "retiredReason"] }
+        }
+      ]
+    }
+  }
+}

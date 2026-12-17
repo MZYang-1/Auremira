@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "disclaimer": "Aurea is a tool for reflection. It does not predict the future and is not a substitute for professional advice.",
+  "privacyPolicy": "Aurea keeps your data on your device. Your birthday is used only to generate a local seed; it is never uploaded and never included in analytics. We do not run a server, ask for an account, or collect your contacts, location, or advertising identifier. Your draw history, settings, and purchases stay in this app's local storage and move with an encrypted device backup if you use one. Purchases are processed by Apple. Deleting the app removes local data; purchases can be restored from your Apple account.",
+  "terms": "Aurea offers prompts for personal reflection. It is not medical, psychological, financial, or spiritual advice, and it makes no claims about outcomes. You are responsible for the choices you make. The app is provided as is. Do not use it as a substitute for professional help."
+}

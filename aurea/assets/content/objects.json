@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "objects": [
+    {
+      "id": "ember",
+      "name": "Ember",
+      "sku": null,
+      "unlockType": "free",
+      "priceTier": "Free",
+      "sortOrder": 1,
+      "description": "A cluster of slow-burning crystal. Warm light, long exhale.",
+      "assets": {
+        "preview": "assets/objects/ember_preview.webp",
+        "dormant": "assets/video/ember_dormant.mp4",
+        "lit": "assets/video/ember_lit.mp4",
+        "bloom": "assets/video/ember_bloom.mp4"
+      }
+    },
+    {
+      "id": "tide",
+      "name": "Tide",
+      "sku": "aurea.object.tide",
+      "unlockType": "paid",
+      "priceTier": "$2.99",
+      "sortOrder": 2,
+      "description": "A liquid sphere that never quite settles.",
+      "assets": {
+        "preview": "assets/objects/tide_preview.webp",
+        "dormant": "assets/video/tide_dormant.mp4",
+        "lit": "assets/video/tide_lit.mp4",
+        "bloom": "assets/video/tide_bloom.mp4"
+      }
+    },
+    {
+      "id": "orbit",
+      "name": "Orbit",
+      "sku": "aurea.object.orbit",
+      "unlockType": "paid",
+      "priceTier": "$2.99",
+      "sortOrder": 3,
+      "description": "Concentric rings and a few small lights in motion.",
+      "assets": {
+        "preview": "assets/objects/orbit_preview.webp",
+        "dormant": "assets/video/orbit_dormant.mp4",
+        "lit": "assets/video/orbit_lit.mp4",
+        "bloom": "assets/video/orbit_bloom.mp4"
+      }
+    },
+    {
+      "id": "prism",
+      "name": "Prism",
+      "sku": "aurea.object.prism",
+      "unlockType": "paid",
+      "priceTier": "$3.99",
+      "sortOrder": 4,
+      "description": "A faceted prism that splits the light it is given.",
+      "assets": {
+        "preview": "assets/objects/prism_preview.webp",
+        "dormant": "assets/video/prism_dormant.mp4",
+        "lit": "assets/video/prism_lit.mp4",
+        "bloom": "assets/video/prism_bloom.mp4"
+      }
+    },
+    {
+      "id": "bloom",
+      "name": "Bloom",
+      "sku": "aurea.object.bloom",
+      "unlockType": "paid",
+      "priceTier": "$3.99",
+      "sortOrder": 5,
+      "description": "Geometric petals that open and close with your breath.",
+      "assets": {
+        "preview": "assets/objects/bloom_preview.webp",
+        "dormant": "assets/video/bloom_dormant.mp4",
+        "lit": "assets/video/bloom_lit.mp4",
+        "bloom": "assets/video/bloom_bloom.mp4"
+      }
+    },
+    {
+      "id": "monolith",
+      "name": "Monolith",
+      "sku": "aurea.object.monolith",
+      "unlockType": "paid",
+      "priceTier": "$4.99",
+      "sortOrder": 6,
+      "description": "A dark slab with light only at the edges.",
+      "assets": {
+        "preview": "assets/objects/monolith_preview.webp",
+        "dormant": "assets/video/monolith_dormant.mp4",
+        "lit": "assets/video/monolith_lit.mp4",
+        "bloom": "assets/video/monolith_bloom.mp4"
+      }
+    },
+    {
+      "id": "lattice",
+      "name": "Lattice",
+      "sku": "aurea.object.lattice",
+      "unlockType": "paid",
+      "priceTier": "$4.99",
+      "sortOrder": 7,
+      "description": "A cubic lattice with light moving through it.",
+      "assets": {
+        "preview": "assets/objects/lattice_preview.webp",
+        "dormant": "assets/video/lattice_dormant.mp4",
+        "lit": "assets/video/lattice_lit.mp4",
+        "bloom": "assets/video/lattice_bloom.mp4"
+      }
+    },
+    {
+      "id": "halo",
+      "name": "Halo",
+      "sku": "aurea.object.halo",
+      "unlockType": "paid",
+      "priceTier": "$5.99",
+      "sortOrder": 8,
+      "description": "A ring of light and the dust inside it.",
+      "assets": {
+        "preview": "assets/objects/halo_preview.webp",
+        "dormant": "assets/video/halo_dormant.mp4",
+        "lit": "assets/video/halo_lit.mp4",
+        "bloom": "assets/video/halo_bloom.mp4"
+      }
+    }
+  ]
+}

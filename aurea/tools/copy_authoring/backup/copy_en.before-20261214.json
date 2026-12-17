@@ -1,0 +1,4616 @@
+{
+  "contentVersion": 1,
+  "locale": "en",
+  "deckVersion": 1,
+  "generatedAt": "2026-12-08",
+  "copies": [
+    {
+      "id": "stillness.upright.blunt",
+      "cardId": "stillness",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Nothing is wrong. You are just early. Stop treating the quiet like a warning.",
+      "actions": [
+        "Leave one thing unfinished today, on purpose.",
+        "Say no to the next invitation, without explaining why.",
+        "Sit with the discomfort for five minutes without trying to fix it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "stillness.upright.hushed",
+      "cardId": "stillness",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Stillness in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Stillness.",
+        "Placeholder action two for Stillness.",
+        "Placeholder action three for Stillness."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "stillness.upright.bright",
+      "cardId": "stillness",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Stillness in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Stillness.",
+        "Placeholder action two for Stillness.",
+        "Placeholder action three for Stillness."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "stillness.shadow.blunt",
+      "cardId": "stillness",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "You have been calling it peace. It is actually avoidance, and you have known for a while.",
+      "actions": [
+        "Leave one thing unfinished today, on purpose.",
+        "Say no to the next invitation, without explaining why.",
+        "Sit with the discomfort for five minutes without trying to fix it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "stillness.shadow.hushed",
+      "cardId": "stillness",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Stillness in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Stillness.",
+        "Placeholder action two for Stillness.",
+        "Placeholder action three for Stillness."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "stillness.shadow.bright",
+      "cardId": "stillness",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Stillness in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Stillness.",
+        "Placeholder action two for Stillness.",
+        "Placeholder action three for Stillness."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "drift.upright.blunt",
+      "cardId": "drift",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "You are not lost. You are between. A map would not have helped you today anyway.",
+      "actions": [
+        "Pick the smallest unfinished thing and close it before noon.",
+        "Write down the three things you have been avoiding. Just the list.",
+        "Stop asking for advice from people who have never done it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "drift.upright.hushed",
+      "cardId": "drift",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Drift in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Drift.",
+        "Placeholder action two for Drift.",
+        "Placeholder action three for Drift."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "drift.upright.bright",
+      "cardId": "drift",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Drift in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Drift.",
+        "Placeholder action two for Drift.",
+        "Placeholder action three for Drift."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "drift.shadow.blunt",
+      "cardId": "drift",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "You keep waiting to feel ready. Readiness was never a feeling. It was always a decision.",
+      "actions": [
+        "Pick the smallest unfinished thing and close it before noon.",
+        "Write down the three things you have been avoiding. Just the list.",
+        "Stop asking for advice from people who have never done it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "drift.shadow.hushed",
+      "cardId": "drift",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Drift in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Drift.",
+        "Placeholder action two for Drift.",
+        "Placeholder action three for Drift."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "drift.shadow.bright",
+      "cardId": "drift",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Drift in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Drift.",
+        "Placeholder action two for Drift.",
+        "Placeholder action three for Drift."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "surge.upright.blunt",
+      "cardId": "surge",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "You have more in you than you think. Point it at one thing, not five.",
+      "actions": [
+        "Start the hard thing before noon.",
+        "Cut one commitment from this week. Any one.",
+        "Name what you are running from, out loud, once."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "surge.upright.hushed",
+      "cardId": "surge",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Surge in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Surge.",
+        "Placeholder action two for Surge.",
+        "Placeholder action three for Surge."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "surge.upright.bright",
+      "cardId": "surge",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Surge in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Surge.",
+        "Placeholder action two for Surge.",
+        "Placeholder action three for Surge."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "surge.shadow.blunt",
+      "cardId": "surge",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "You are moving fast because you do not want to feel what you would feel if you stopped.",
+      "actions": [
+        "Start the hard thing before noon.",
+        "Cut one commitment from this week. Any one.",
+        "Name what you are running from, out loud, once."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "surge.shadow.hushed",
+      "cardId": "surge",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Surge in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Surge.",
+        "Placeholder action two for Surge.",
+        "Placeholder action three for Surge."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "surge.shadow.bright",
+      "cardId": "surge",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Surge in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Surge.",
+        "Placeholder action two for Surge.",
+        "Placeholder action three for Surge."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "settle.upright.blunt",
+      "cardId": "settle",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Settle in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Settle.",
+        "Placeholder action two for Settle.",
+        "Placeholder action three for Settle."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "settle.upright.hushed",
+      "cardId": "settle",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Settle in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Settle.",
+        "Placeholder action two for Settle.",
+        "Placeholder action three for Settle."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "settle.upright.bright",
+      "cardId": "settle",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Settle in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Settle.",
+        "Placeholder action two for Settle.",
+        "Placeholder action three for Settle."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "settle.shadow.blunt",
+      "cardId": "settle",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Settle in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Settle.",
+        "Placeholder action two for Settle.",
+        "Placeholder action three for Settle."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "settle.shadow.hushed",
+      "cardId": "settle",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Settle in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Settle.",
+        "Placeholder action two for Settle.",
+        "Placeholder action three for Settle."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "settle.shadow.bright",
+      "cardId": "settle",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Settle in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Settle.",
+        "Placeholder action two for Settle.",
+        "Placeholder action three for Settle."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "hush.upright.blunt",
+      "cardId": "hush",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Hush in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Hush.",
+        "Placeholder action two for Hush.",
+        "Placeholder action three for Hush."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "hush.upright.hushed",
+      "cardId": "hush",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Hush in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Hush.",
+        "Placeholder action two for Hush.",
+        "Placeholder action three for Hush."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "hush.upright.bright",
+      "cardId": "hush",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Hush in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Hush.",
+        "Placeholder action two for Hush.",
+        "Placeholder action three for Hush."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "hush.shadow.blunt",
+      "cardId": "hush",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Hush in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Hush.",
+        "Placeholder action two for Hush.",
+        "Placeholder action three for Hush."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "hush.shadow.hushed",
+      "cardId": "hush",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Hush in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Hush.",
+        "Placeholder action two for Hush.",
+        "Placeholder action three for Hush."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "hush.shadow.bright",
+      "cardId": "hush",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Hush in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Hush.",
+        "Placeholder action two for Hush.",
+        "Placeholder action three for Hush."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "friction.upright.blunt",
+      "cardId": "friction",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Friction in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Friction.",
+        "Placeholder action two for Friction.",
+        "Placeholder action three for Friction."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "friction.upright.hushed",
+      "cardId": "friction",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Friction in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Friction.",
+        "Placeholder action two for Friction.",
+        "Placeholder action three for Friction."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "friction.upright.bright",
+      "cardId": "friction",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Friction in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Friction.",
+        "Placeholder action two for Friction.",
+        "Placeholder action three for Friction."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "friction.shadow.blunt",
+      "cardId": "friction",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Friction in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Friction.",
+        "Placeholder action two for Friction.",
+        "Placeholder action three for Friction."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "friction.shadow.hushed",
+      "cardId": "friction",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Friction in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Friction.",
+        "Placeholder action two for Friction.",
+        "Placeholder action three for Friction."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "friction.shadow.bright",
+      "cardId": "friction",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Friction in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Friction.",
+        "Placeholder action two for Friction.",
+        "Placeholder action three for Friction."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "clarity.upright.blunt",
+      "cardId": "clarity",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Clarity in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Clarity.",
+        "Placeholder action two for Clarity.",
+        "Placeholder action three for Clarity."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "clarity.upright.hushed",
+      "cardId": "clarity",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Clarity in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Clarity.",
+        "Placeholder action two for Clarity.",
+        "Placeholder action three for Clarity."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "clarity.upright.bright",
+      "cardId": "clarity",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Clarity in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Clarity.",
+        "Placeholder action two for Clarity.",
+        "Placeholder action three for Clarity."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "clarity.shadow.blunt",
+      "cardId": "clarity",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Clarity in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Clarity.",
+        "Placeholder action two for Clarity.",
+        "Placeholder action three for Clarity."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "clarity.shadow.hushed",
+      "cardId": "clarity",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Clarity in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Clarity.",
+        "Placeholder action two for Clarity.",
+        "Placeholder action three for Clarity."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "clarity.shadow.bright",
+      "cardId": "clarity",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Clarity in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Clarity.",
+        "Placeholder action two for Clarity.",
+        "Placeholder action three for Clarity."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "weight.upright.blunt",
+      "cardId": "weight",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Weight in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Weight.",
+        "Placeholder action two for Weight.",
+        "Placeholder action three for Weight."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "weight.upright.hushed",
+      "cardId": "weight",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Weight in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Weight.",
+        "Placeholder action two for Weight.",
+        "Placeholder action three for Weight."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "weight.upright.bright",
+      "cardId": "weight",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Weight in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Weight.",
+        "Placeholder action two for Weight.",
+        "Placeholder action three for Weight."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "weight.shadow.blunt",
+      "cardId": "weight",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Weight in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Weight.",
+        "Placeholder action two for Weight.",
+        "Placeholder action three for Weight."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "weight.shadow.hushed",
+      "cardId": "weight",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Weight in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Weight.",
+        "Placeholder action two for Weight.",
+        "Placeholder action three for Weight."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "weight.shadow.bright",
+      "cardId": "weight",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Weight in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Weight.",
+        "Placeholder action two for Weight.",
+        "Placeholder action three for Weight."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "spark.upright.blunt",
+      "cardId": "spark",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Spark in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Spark.",
+        "Placeholder action two for Spark.",
+        "Placeholder action three for Spark."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "spark.upright.hushed",
+      "cardId": "spark",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Spark in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Spark.",
+        "Placeholder action two for Spark.",
+        "Placeholder action three for Spark."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "spark.upright.bright",
+      "cardId": "spark",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Spark in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Spark.",
+        "Placeholder action two for Spark.",
+        "Placeholder action three for Spark."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "spark.shadow.blunt",
+      "cardId": "spark",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Spark in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Spark.",
+        "Placeholder action two for Spark.",
+        "Placeholder action three for Spark."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "spark.shadow.hushed",
+      "cardId": "spark",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Spark in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Spark.",
+        "Placeholder action two for Spark.",
+        "Placeholder action three for Spark."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "spark.shadow.bright",
+      "cardId": "spark",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Spark in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Spark.",
+        "Placeholder action two for Spark.",
+        "Placeholder action three for Spark."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "fog.upright.blunt",
+      "cardId": "fog",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Fog in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Fog.",
+        "Placeholder action two for Fog.",
+        "Placeholder action three for Fog."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "fog.upright.hushed",
+      "cardId": "fog",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Fog in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Fog.",
+        "Placeholder action two for Fog.",
+        "Placeholder action three for Fog."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "fog.upright.bright",
+      "cardId": "fog",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Fog in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Fog.",
+        "Placeholder action two for Fog.",
+        "Placeholder action three for Fog."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "fog.shadow.blunt",
+      "cardId": "fog",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Fog in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Fog.",
+        "Placeholder action two for Fog.",
+        "Placeholder action three for Fog."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "fog.shadow.hushed",
+      "cardId": "fog",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Fog in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Fog.",
+        "Placeholder action two for Fog.",
+        "Placeholder action three for Fog."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "fog.shadow.bright",
+      "cardId": "fog",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Fog in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Fog.",
+        "Placeholder action two for Fog.",
+        "Placeholder action three for Fog."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "overflow.upright.blunt",
+      "cardId": "overflow",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Overflow in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Overflow.",
+        "Placeholder action two for Overflow.",
+        "Placeholder action three for Overflow."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "overflow.upright.hushed",
+      "cardId": "overflow",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Overflow in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Overflow.",
+        "Placeholder action two for Overflow.",
+        "Placeholder action three for Overflow."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "overflow.upright.bright",
+      "cardId": "overflow",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Overflow in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Overflow.",
+        "Placeholder action two for Overflow.",
+        "Placeholder action three for Overflow."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "overflow.shadow.blunt",
+      "cardId": "overflow",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Overflow in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Overflow.",
+        "Placeholder action two for Overflow.",
+        "Placeholder action three for Overflow."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "overflow.shadow.hushed",
+      "cardId": "overflow",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Overflow in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Overflow.",
+        "Placeholder action two for Overflow.",
+        "Placeholder action three for Overflow."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "overflow.shadow.bright",
+      "cardId": "overflow",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Overflow in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Overflow.",
+        "Placeholder action two for Overflow.",
+        "Placeholder action three for Overflow."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "ease.upright.blunt",
+      "cardId": "ease",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Ease in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Ease.",
+        "Placeholder action two for Ease.",
+        "Placeholder action three for Ease."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "ease.upright.hushed",
+      "cardId": "ease",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Ease in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Ease.",
+        "Placeholder action two for Ease.",
+        "Placeholder action three for Ease."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "ease.upright.bright",
+      "cardId": "ease",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Ease in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Ease.",
+        "Placeholder action two for Ease.",
+        "Placeholder action three for Ease."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "ease.shadow.blunt",
+      "cardId": "ease",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Ease in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Ease.",
+        "Placeholder action two for Ease.",
+        "Placeholder action three for Ease."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "ease.shadow.hushed",
+      "cardId": "ease",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Ease in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Ease.",
+        "Placeholder action two for Ease.",
+        "Placeholder action three for Ease."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "ease.shadow.bright",
+      "cardId": "ease",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Ease in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Ease.",
+        "Placeholder action two for Ease.",
+        "Placeholder action three for Ease."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "tension.upright.blunt",
+      "cardId": "tension",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Tension in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Tension.",
+        "Placeholder action two for Tension.",
+        "Placeholder action three for Tension."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "tension.upright.hushed",
+      "cardId": "tension",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Tension in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Tension.",
+        "Placeholder action two for Tension.",
+        "Placeholder action three for Tension."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "tension.upright.bright",
+      "cardId": "tension",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Tension in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Tension.",
+        "Placeholder action two for Tension.",
+        "Placeholder action three for Tension."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "tension.shadow.blunt",
+      "cardId": "tension",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Tension in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Tension.",
+        "Placeholder action two for Tension.",
+        "Placeholder action three for Tension."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "tension.shadow.hushed",
+      "cardId": "tension",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Tension in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Tension.",
+        "Placeholder action two for Tension.",
+        "Placeholder action three for Tension."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "tension.shadow.bright",
+      "cardId": "tension",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Tension in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Tension.",
+        "Placeholder action two for Tension.",
+        "Placeholder action three for Tension."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "glow.upright.blunt",
+      "cardId": "glow",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Glow in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Glow.",
+        "Placeholder action two for Glow.",
+        "Placeholder action three for Glow."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "glow.upright.hushed",
+      "cardId": "glow",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Glow in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Glow.",
+        "Placeholder action two for Glow.",
+        "Placeholder action three for Glow."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "glow.upright.bright",
+      "cardId": "glow",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Glow in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Glow.",
+        "Placeholder action two for Glow.",
+        "Placeholder action three for Glow."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "glow.shadow.blunt",
+      "cardId": "glow",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Glow in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Glow.",
+        "Placeholder action two for Glow.",
+        "Placeholder action three for Glow."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "glow.shadow.hushed",
+      "cardId": "glow",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Glow in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Glow.",
+        "Placeholder action two for Glow.",
+        "Placeholder action three for Glow."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "glow.shadow.bright",
+      "cardId": "glow",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Glow in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Glow.",
+        "Placeholder action two for Glow.",
+        "Placeholder action three for Glow."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "hollow.upright.blunt",
+      "cardId": "hollow",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Hollow in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Hollow.",
+        "Placeholder action two for Hollow.",
+        "Placeholder action three for Hollow."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "hollow.upright.hushed",
+      "cardId": "hollow",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Hollow in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Hollow.",
+        "Placeholder action two for Hollow.",
+        "Placeholder action three for Hollow."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "hollow.upright.bright",
+      "cardId": "hollow",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Hollow in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Hollow.",
+        "Placeholder action two for Hollow.",
+        "Placeholder action three for Hollow."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "hollow.shadow.blunt",
+      "cardId": "hollow",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Hollow in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Hollow.",
+        "Placeholder action two for Hollow.",
+        "Placeholder action three for Hollow."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "hollow.shadow.hushed",
+      "cardId": "hollow",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Hollow in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Hollow.",
+        "Placeholder action two for Hollow.",
+        "Placeholder action three for Hollow."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "hollow.shadow.bright",
+      "cardId": "hollow",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Hollow in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Hollow.",
+        "Placeholder action two for Hollow.",
+        "Placeholder action three for Hollow."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "ground.upright.blunt",
+      "cardId": "ground",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Ground in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Ground.",
+        "Placeholder action two for Ground.",
+        "Placeholder action three for Ground."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "ground.upright.hushed",
+      "cardId": "ground",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Ground in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Ground.",
+        "Placeholder action two for Ground.",
+        "Placeholder action three for Ground."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "ground.upright.bright",
+      "cardId": "ground",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Ground in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Ground.",
+        "Placeholder action two for Ground.",
+        "Placeholder action three for Ground."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "ground.shadow.blunt",
+      "cardId": "ground",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Ground in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Ground.",
+        "Placeholder action two for Ground.",
+        "Placeholder action three for Ground."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "ground.shadow.hushed",
+      "cardId": "ground",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Ground in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Ground.",
+        "Placeholder action two for Ground.",
+        "Placeholder action three for Ground."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "ground.shadow.bright",
+      "cardId": "ground",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Ground in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Ground.",
+        "Placeholder action two for Ground.",
+        "Placeholder action three for Ground."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "release.upright.blunt",
+      "cardId": "release",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "You are allowed to stop carrying what was never yours to carry.",
+      "actions": [
+        "Delete the draft you keep rereading.",
+        "Stop explaining yourself to people who decided already.",
+        "Write the whole thing down. Then do not send it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "release.upright.hushed",
+      "cardId": "release",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Release in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Release.",
+        "Placeholder action two for Release.",
+        "Placeholder action three for Release."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "release.upright.bright",
+      "cardId": "release",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Release in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Release.",
+        "Placeholder action two for Release.",
+        "Placeholder action three for Release."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "release.shadow.blunt",
+      "cardId": "release",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "You say you have let it go. You still bring it up every time you are tired.",
+      "actions": [
+        "Delete the draft you keep rereading.",
+        "Stop explaining yourself to people who decided already.",
+        "Write the whole thing down. Then do not send it."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "release.shadow.hushed",
+      "cardId": "release",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Release in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Release.",
+        "Placeholder action two for Release.",
+        "Placeholder action three for Release."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "release.shadow.bright",
+      "cardId": "release",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Release in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Release.",
+        "Placeholder action two for Release.",
+        "Placeholder action three for Release."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "reach.upright.blunt",
+      "cardId": "reach",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Ask. The worst answer is a sentence you have already survived once.",
+      "actions": [
+        "Send the message you have been drafting.",
+        "Say your number out loud, once, and do not walk it back.",
+        "Ask one person for one specific thing today."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "reach.upright.hushed",
+      "cardId": "reach",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Reach in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Reach.",
+        "Placeholder action two for Reach.",
+        "Placeholder action three for Reach."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "reach.upright.bright",
+      "cardId": "reach",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Reach in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Reach.",
+        "Placeholder action two for Reach.",
+        "Placeholder action three for Reach."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "reach.shadow.blunt",
+      "cardId": "reach",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "You want the thing, but you want to be chosen without asking. That is not how this works.",
+      "actions": [
+        "Send the message you have been drafting.",
+        "Say your number out loud, once, and do not walk it back.",
+        "Ask one person for one specific thing today."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "reach.shadow.hushed",
+      "cardId": "reach",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Reach in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Reach.",
+        "Placeholder action two for Reach.",
+        "Placeholder action three for Reach."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "reach.shadow.bright",
+      "cardId": "reach",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Reach in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Reach.",
+        "Placeholder action two for Reach.",
+        "Placeholder action three for Reach."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "wait.upright.blunt",
+      "cardId": "wait",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Not yet is not no. It is only not yet.",
+      "actions": [
+        "Give it a date. If nothing has moved by then, move yourself.",
+        "Do one thing today that makes the waiting unnecessary.",
+        "Tell one person what you are actually waiting for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "wait.upright.hushed",
+      "cardId": "wait",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Wait in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Wait.",
+        "Placeholder action two for Wait.",
+        "Placeholder action three for Wait."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "wait.upright.bright",
+      "cardId": "wait",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Wait in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Wait.",
+        "Placeholder action two for Wait.",
+        "Placeholder action three for Wait."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "wait.shadow.blunt",
+      "cardId": "wait",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "You are calling it patience. It is fear with better branding.",
+      "actions": [
+        "Give it a date. If nothing has moved by then, move yourself.",
+        "Do one thing today that makes the waiting unnecessary.",
+        "Tell one person what you are actually waiting for."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "wait.shadow.hushed",
+      "cardId": "wait",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Wait in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Wait.",
+        "Placeholder action two for Wait.",
+        "Placeholder action three for Wait."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "wait.shadow.bright",
+      "cardId": "wait",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Wait in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Wait.",
+        "Placeholder action two for Wait.",
+        "Placeholder action three for Wait."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "hold.upright.blunt",
+      "cardId": "hold",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Hold in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Hold.",
+        "Placeholder action two for Hold.",
+        "Placeholder action three for Hold."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "hold.upright.hushed",
+      "cardId": "hold",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Hold in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Hold.",
+        "Placeholder action two for Hold.",
+        "Placeholder action three for Hold."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "hold.upright.bright",
+      "cardId": "hold",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Hold in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Hold.",
+        "Placeholder action two for Hold.",
+        "Placeholder action three for Hold."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "hold.shadow.blunt",
+      "cardId": "hold",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Hold in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Hold.",
+        "Placeholder action two for Hold.",
+        "Placeholder action three for Hold."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "hold.shadow.hushed",
+      "cardId": "hold",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Hold in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Hold.",
+        "Placeholder action two for Hold.",
+        "Placeholder action three for Hold."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "hold.shadow.bright",
+      "cardId": "hold",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Hold in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Hold.",
+        "Placeholder action two for Hold.",
+        "Placeholder action three for Hold."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "speak.upright.blunt",
+      "cardId": "speak",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Speak in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Speak.",
+        "Placeholder action two for Speak.",
+        "Placeholder action three for Speak."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "speak.upright.hushed",
+      "cardId": "speak",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Speak in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Speak.",
+        "Placeholder action two for Speak.",
+        "Placeholder action three for Speak."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "speak.upright.bright",
+      "cardId": "speak",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Speak in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Speak.",
+        "Placeholder action two for Speak.",
+        "Placeholder action three for Speak."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "speak.shadow.blunt",
+      "cardId": "speak",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Speak in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Speak.",
+        "Placeholder action two for Speak.",
+        "Placeholder action three for Speak."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "speak.shadow.hushed",
+      "cardId": "speak",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Speak in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Speak.",
+        "Placeholder action two for Speak.",
+        "Placeholder action three for Speak."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "speak.shadow.bright",
+      "cardId": "speak",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Speak in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Speak.",
+        "Placeholder action two for Speak.",
+        "Placeholder action three for Speak."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "rest.upright.blunt",
+      "cardId": "rest",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Rest in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Rest.",
+        "Placeholder action two for Rest.",
+        "Placeholder action three for Rest."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "rest.upright.hushed",
+      "cardId": "rest",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Rest in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Rest.",
+        "Placeholder action two for Rest.",
+        "Placeholder action three for Rest."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "rest.upright.bright",
+      "cardId": "rest",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Rest in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Rest.",
+        "Placeholder action two for Rest.",
+        "Placeholder action three for Rest."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "rest.shadow.blunt",
+      "cardId": "rest",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Rest in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Rest.",
+        "Placeholder action two for Rest.",
+        "Placeholder action three for Rest."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "rest.shadow.hushed",
+      "cardId": "rest",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Rest in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Rest.",
+        "Placeholder action two for Rest.",
+        "Placeholder action three for Rest."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "rest.shadow.bright",
+      "cardId": "rest",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Rest in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Rest.",
+        "Placeholder action two for Rest.",
+        "Placeholder action three for Rest."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "cut.upright.blunt",
+      "cardId": "cut",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Cut in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Cut.",
+        "Placeholder action two for Cut.",
+        "Placeholder action three for Cut."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "cut.upright.hushed",
+      "cardId": "cut",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Cut in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Cut.",
+        "Placeholder action two for Cut.",
+        "Placeholder action three for Cut."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "cut.upright.bright",
+      "cardId": "cut",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Cut in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Cut.",
+        "Placeholder action two for Cut.",
+        "Placeholder action three for Cut."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "cut.shadow.blunt",
+      "cardId": "cut",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Cut in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Cut.",
+        "Placeholder action two for Cut.",
+        "Placeholder action three for Cut."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "cut.shadow.hushed",
+      "cardId": "cut",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Cut in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Cut.",
+        "Placeholder action two for Cut.",
+        "Placeholder action three for Cut."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "cut.shadow.bright",
+      "cardId": "cut",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Cut in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Cut.",
+        "Placeholder action two for Cut.",
+        "Placeholder action three for Cut."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "build.upright.blunt",
+      "cardId": "build",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Build in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Build.",
+        "Placeholder action two for Build.",
+        "Placeholder action three for Build."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "build.upright.hushed",
+      "cardId": "build",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Build in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Build.",
+        "Placeholder action two for Build.",
+        "Placeholder action three for Build."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "build.upright.bright",
+      "cardId": "build",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Build in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Build.",
+        "Placeholder action two for Build.",
+        "Placeholder action three for Build."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "build.shadow.blunt",
+      "cardId": "build",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Build in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Build.",
+        "Placeholder action two for Build.",
+        "Placeholder action three for Build."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "build.shadow.hushed",
+      "cardId": "build",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Build in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Build.",
+        "Placeholder action two for Build.",
+        "Placeholder action three for Build."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "build.shadow.bright",
+      "cardId": "build",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Build in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Build.",
+        "Placeholder action two for Build.",
+        "Placeholder action three for Build."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "ask.upright.blunt",
+      "cardId": "ask",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Ask in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Ask.",
+        "Placeholder action two for Ask.",
+        "Placeholder action three for Ask."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "ask.upright.hushed",
+      "cardId": "ask",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Ask in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Ask.",
+        "Placeholder action two for Ask.",
+        "Placeholder action three for Ask."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "ask.upright.bright",
+      "cardId": "ask",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Ask in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Ask.",
+        "Placeholder action two for Ask.",
+        "Placeholder action three for Ask."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "ask.shadow.blunt",
+      "cardId": "ask",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Ask in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Ask.",
+        "Placeholder action two for Ask.",
+        "Placeholder action three for Ask."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "ask.shadow.hushed",
+      "cardId": "ask",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Ask in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Ask.",
+        "Placeholder action two for Ask.",
+        "Placeholder action three for Ask."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "ask.shadow.bright",
+      "cardId": "ask",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Ask in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Ask.",
+        "Placeholder action two for Ask.",
+        "Placeholder action three for Ask."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "forgive.upright.blunt",
+      "cardId": "forgive",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Forgive in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Forgive.",
+        "Placeholder action two for Forgive.",
+        "Placeholder action three for Forgive."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "forgive.upright.hushed",
+      "cardId": "forgive",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Forgive in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Forgive.",
+        "Placeholder action two for Forgive.",
+        "Placeholder action three for Forgive."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "forgive.upright.bright",
+      "cardId": "forgive",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Forgive in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Forgive.",
+        "Placeholder action two for Forgive.",
+        "Placeholder action three for Forgive."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "forgive.shadow.blunt",
+      "cardId": "forgive",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Forgive in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Forgive.",
+        "Placeholder action two for Forgive.",
+        "Placeholder action three for Forgive."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "forgive.shadow.hushed",
+      "cardId": "forgive",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Forgive in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Forgive.",
+        "Placeholder action two for Forgive.",
+        "Placeholder action three for Forgive."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "forgive.shadow.bright",
+      "cardId": "forgive",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Forgive in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Forgive.",
+        "Placeholder action two for Forgive.",
+        "Placeholder action three for Forgive."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "choose.upright.blunt",
+      "cardId": "choose",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Choose in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Choose.",
+        "Placeholder action two for Choose.",
+        "Placeholder action three for Choose."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "choose.upright.hushed",
+      "cardId": "choose",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Choose in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Choose.",
+        "Placeholder action two for Choose.",
+        "Placeholder action three for Choose."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "choose.upright.bright",
+      "cardId": "choose",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Choose in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Choose.",
+        "Placeholder action two for Choose.",
+        "Placeholder action three for Choose."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "choose.shadow.blunt",
+      "cardId": "choose",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Choose in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Choose.",
+        "Placeholder action two for Choose.",
+        "Placeholder action three for Choose."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "choose.shadow.hushed",
+      "cardId": "choose",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Choose in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Choose.",
+        "Placeholder action two for Choose.",
+        "Placeholder action three for Choose."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "choose.shadow.bright",
+      "cardId": "choose",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Choose in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Choose.",
+        "Placeholder action two for Choose.",
+        "Placeholder action three for Choose."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "begin.upright.blunt",
+      "cardId": "begin",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Begin in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Begin.",
+        "Placeholder action two for Begin.",
+        "Placeholder action three for Begin."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "begin.upright.hushed",
+      "cardId": "begin",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Begin in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Begin.",
+        "Placeholder action two for Begin.",
+        "Placeholder action three for Begin."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "begin.upright.bright",
+      "cardId": "begin",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Begin in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Begin.",
+        "Placeholder action two for Begin.",
+        "Placeholder action three for Begin."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "begin.shadow.blunt",
+      "cardId": "begin",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Begin in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Begin.",
+        "Placeholder action two for Begin.",
+        "Placeholder action three for Begin."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "begin.shadow.hushed",
+      "cardId": "begin",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Begin in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Begin.",
+        "Placeholder action two for Begin.",
+        "Placeholder action three for Begin."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "begin.shadow.bright",
+      "cardId": "begin",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Begin in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Begin.",
+        "Placeholder action two for Begin.",
+        "Placeholder action three for Begin."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "mirror.upright.blunt",
+      "cardId": "mirror",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "What annoys you in them is the part of you that has never been given room.",
+      "actions": [
+        "Say the thing without the sarcasm.",
+        "Ask what they meant before you decide what they meant.",
+        "Notice whose approval you were actually chasing."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "mirror.upright.hushed",
+      "cardId": "mirror",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Mirror in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Mirror.",
+        "Placeholder action two for Mirror.",
+        "Placeholder action three for Mirror."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "mirror.upright.bright",
+      "cardId": "mirror",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Mirror in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Mirror.",
+        "Placeholder action two for Mirror.",
+        "Placeholder action three for Mirror."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "mirror.shadow.blunt",
+      "cardId": "mirror",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "You are keeping score in a game the other person stopped playing a long time ago.",
+      "actions": [
+        "Say the thing without the sarcasm.",
+        "Ask what they meant before you decide what they meant.",
+        "Notice whose approval you were actually chasing."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "mirror.shadow.hushed",
+      "cardId": "mirror",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Mirror in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Mirror.",
+        "Placeholder action two for Mirror.",
+        "Placeholder action three for Mirror."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "mirror.shadow.bright",
+      "cardId": "mirror",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Mirror in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Mirror.",
+        "Placeholder action two for Mirror.",
+        "Placeholder action three for Mirror."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "boundary.upright.blunt",
+      "cardId": "boundary",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Boundary in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Boundary.",
+        "Placeholder action two for Boundary.",
+        "Placeholder action three for Boundary."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "boundary.upright.hushed",
+      "cardId": "boundary",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Boundary in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Boundary.",
+        "Placeholder action two for Boundary.",
+        "Placeholder action three for Boundary."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "boundary.upright.bright",
+      "cardId": "boundary",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Boundary in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Boundary.",
+        "Placeholder action two for Boundary.",
+        "Placeholder action three for Boundary."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "boundary.shadow.blunt",
+      "cardId": "boundary",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Boundary in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Boundary.",
+        "Placeholder action two for Boundary.",
+        "Placeholder action three for Boundary."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "boundary.shadow.hushed",
+      "cardId": "boundary",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Boundary in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Boundary.",
+        "Placeholder action two for Boundary.",
+        "Placeholder action three for Boundary."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "boundary.shadow.bright",
+      "cardId": "boundary",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Boundary in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Boundary.",
+        "Placeholder action two for Boundary.",
+        "Placeholder action three for Boundary."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "bridge.upright.blunt",
+      "cardId": "bridge",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Bridge in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Bridge.",
+        "Placeholder action two for Bridge.",
+        "Placeholder action three for Bridge."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "bridge.upright.hushed",
+      "cardId": "bridge",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Bridge in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Bridge.",
+        "Placeholder action two for Bridge.",
+        "Placeholder action three for Bridge."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "bridge.upright.bright",
+      "cardId": "bridge",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Bridge in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Bridge.",
+        "Placeholder action two for Bridge.",
+        "Placeholder action three for Bridge."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "bridge.shadow.blunt",
+      "cardId": "bridge",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Bridge in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Bridge.",
+        "Placeholder action two for Bridge.",
+        "Placeholder action three for Bridge."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "bridge.shadow.hushed",
+      "cardId": "bridge",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Bridge in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Bridge.",
+        "Placeholder action two for Bridge.",
+        "Placeholder action three for Bridge."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "bridge.shadow.bright",
+      "cardId": "bridge",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Bridge in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Bridge.",
+        "Placeholder action two for Bridge.",
+        "Placeholder action three for Bridge."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "distance.upright.blunt",
+      "cardId": "distance",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Distance in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Distance.",
+        "Placeholder action two for Distance.",
+        "Placeholder action three for Distance."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "distance.upright.hushed",
+      "cardId": "distance",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Distance in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Distance.",
+        "Placeholder action two for Distance.",
+        "Placeholder action three for Distance."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "distance.upright.bright",
+      "cardId": "distance",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Distance in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Distance.",
+        "Placeholder action two for Distance.",
+        "Placeholder action three for Distance."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "distance.shadow.blunt",
+      "cardId": "distance",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Distance in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Distance.",
+        "Placeholder action two for Distance.",
+        "Placeholder action three for Distance."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "distance.shadow.hushed",
+      "cardId": "distance",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Distance in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Distance.",
+        "Placeholder action two for Distance.",
+        "Placeholder action three for Distance."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "distance.shadow.bright",
+      "cardId": "distance",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Distance in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Distance.",
+        "Placeholder action two for Distance.",
+        "Placeholder action three for Distance."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "anchor.upright.blunt",
+      "cardId": "anchor",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Anchor in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Anchor.",
+        "Placeholder action two for Anchor.",
+        "Placeholder action three for Anchor."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "anchor.upright.hushed",
+      "cardId": "anchor",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Anchor in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Anchor.",
+        "Placeholder action two for Anchor.",
+        "Placeholder action three for Anchor."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "anchor.upright.bright",
+      "cardId": "anchor",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Anchor in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Anchor.",
+        "Placeholder action two for Anchor.",
+        "Placeholder action three for Anchor."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "anchor.shadow.blunt",
+      "cardId": "anchor",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Anchor in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Anchor.",
+        "Placeholder action two for Anchor.",
+        "Placeholder action three for Anchor."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "anchor.shadow.hushed",
+      "cardId": "anchor",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Anchor in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Anchor.",
+        "Placeholder action two for Anchor.",
+        "Placeholder action three for Anchor."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "anchor.shadow.bright",
+      "cardId": "anchor",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Anchor in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Anchor.",
+        "Placeholder action two for Anchor.",
+        "Placeholder action three for Anchor."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "echo.upright.blunt",
+      "cardId": "echo",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Echo in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Echo.",
+        "Placeholder action two for Echo.",
+        "Placeholder action three for Echo."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "echo.upright.hushed",
+      "cardId": "echo",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Echo in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Echo.",
+        "Placeholder action two for Echo.",
+        "Placeholder action three for Echo."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "echo.upright.bright",
+      "cardId": "echo",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Echo in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Echo.",
+        "Placeholder action two for Echo.",
+        "Placeholder action three for Echo."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "echo.shadow.blunt",
+      "cardId": "echo",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Echo in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Echo.",
+        "Placeholder action two for Echo.",
+        "Placeholder action three for Echo."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "echo.shadow.hushed",
+      "cardId": "echo",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Echo in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Echo.",
+        "Placeholder action two for Echo.",
+        "Placeholder action three for Echo."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "echo.shadow.bright",
+      "cardId": "echo",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Echo in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Echo.",
+        "Placeholder action two for Echo.",
+        "Placeholder action three for Echo."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "tether.upright.blunt",
+      "cardId": "tether",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Tether in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Tether.",
+        "Placeholder action two for Tether.",
+        "Placeholder action three for Tether."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "tether.upright.hushed",
+      "cardId": "tether",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Tether in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Tether.",
+        "Placeholder action two for Tether.",
+        "Placeholder action three for Tether."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "tether.upright.bright",
+      "cardId": "tether",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Tether in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Tether.",
+        "Placeholder action two for Tether.",
+        "Placeholder action three for Tether."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "tether.shadow.blunt",
+      "cardId": "tether",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Tether in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Tether.",
+        "Placeholder action two for Tether.",
+        "Placeholder action three for Tether."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "tether.shadow.hushed",
+      "cardId": "tether",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Tether in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Tether.",
+        "Placeholder action two for Tether.",
+        "Placeholder action three for Tether."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "tether.shadow.bright",
+      "cardId": "tether",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Tether in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Tether.",
+        "Placeholder action two for Tether.",
+        "Placeholder action three for Tether."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "room.upright.blunt",
+      "cardId": "room",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Room in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Room.",
+        "Placeholder action two for Room.",
+        "Placeholder action three for Room."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "room.upright.hushed",
+      "cardId": "room",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Room in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Room.",
+        "Placeholder action two for Room.",
+        "Placeholder action three for Room."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "room.upright.bright",
+      "cardId": "room",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Room in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Room.",
+        "Placeholder action two for Room.",
+        "Placeholder action three for Room."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "room.shadow.blunt",
+      "cardId": "room",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Room in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Room.",
+        "Placeholder action two for Room.",
+        "Placeholder action three for Room."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "room.shadow.hushed",
+      "cardId": "room",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Room in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Room.",
+        "Placeholder action two for Room.",
+        "Placeholder action three for Room."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "room.shadow.bright",
+      "cardId": "room",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Room in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Room.",
+        "Placeholder action two for Room.",
+        "Placeholder action three for Room."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "signal.upright.blunt",
+      "cardId": "signal",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Signal in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Signal.",
+        "Placeholder action two for Signal.",
+        "Placeholder action three for Signal."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "signal.upright.hushed",
+      "cardId": "signal",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Signal in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Signal.",
+        "Placeholder action two for Signal.",
+        "Placeholder action three for Signal."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "signal.upright.bright",
+      "cardId": "signal",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Signal in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Signal.",
+        "Placeholder action two for Signal.",
+        "Placeholder action three for Signal."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "signal.shadow.blunt",
+      "cardId": "signal",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Signal in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Signal.",
+        "Placeholder action two for Signal.",
+        "Placeholder action three for Signal."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "signal.shadow.hushed",
+      "cardId": "signal",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Signal in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Signal.",
+        "Placeholder action two for Signal.",
+        "Placeholder action three for Signal."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "signal.shadow.bright",
+      "cardId": "signal",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Signal in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Signal.",
+        "Placeholder action two for Signal.",
+        "Placeholder action three for Signal."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "debt.upright.blunt",
+      "cardId": "debt",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Debt in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Debt.",
+        "Placeholder action two for Debt.",
+        "Placeholder action three for Debt."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "debt.upright.hushed",
+      "cardId": "debt",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Debt in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Debt.",
+        "Placeholder action two for Debt.",
+        "Placeholder action three for Debt."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "debt.upright.bright",
+      "cardId": "debt",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Debt in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Debt.",
+        "Placeholder action two for Debt.",
+        "Placeholder action three for Debt."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "debt.shadow.blunt",
+      "cardId": "debt",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Debt in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Debt.",
+        "Placeholder action two for Debt.",
+        "Placeholder action three for Debt."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "debt.shadow.hushed",
+      "cardId": "debt",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Debt in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Debt.",
+        "Placeholder action two for Debt.",
+        "Placeholder action three for Debt."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "debt.shadow.bright",
+      "cardId": "debt",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Debt in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Debt.",
+        "Placeholder action two for Debt.",
+        "Placeholder action three for Debt."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "threshold.upright.blunt",
+      "cardId": "threshold",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "You are already on the other side. You are just still introducing yourself as the old you.",
+      "actions": [
+        "Tell someone about the change you have made.",
+        "Stop apologizing for a version of you that no longer exists.",
+        "Do one thing today as the person you are becoming."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "threshold.upright.hushed",
+      "cardId": "threshold",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Threshold in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Threshold.",
+        "Placeholder action two for Threshold.",
+        "Placeholder action three for Threshold."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "threshold.upright.bright",
+      "cardId": "threshold",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Threshold in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Threshold.",
+        "Placeholder action two for Threshold.",
+        "Placeholder action three for Threshold."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "threshold.shadow.blunt",
+      "cardId": "threshold",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "You keep reopening a door you already walked through.",
+      "actions": [
+        "Tell someone about the change you have made.",
+        "Stop apologizing for a version of you that no longer exists.",
+        "Do one thing today as the person you are becoming."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "样稿来源：《Aurea-文案体系-v0.1.md》§5"
+    },
+    {
+      "id": "threshold.shadow.hushed",
+      "cardId": "threshold",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Threshold in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Threshold.",
+        "Placeholder action two for Threshold.",
+        "Placeholder action three for Threshold."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "threshold.shadow.bright",
+      "cardId": "threshold",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Threshold in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Threshold.",
+        "Placeholder action two for Threshold.",
+        "Placeholder action three for Threshold."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "eclipse.upright.blunt",
+      "cardId": "eclipse",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Eclipse in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Eclipse.",
+        "Placeholder action two for Eclipse.",
+        "Placeholder action three for Eclipse."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "eclipse.upright.hushed",
+      "cardId": "eclipse",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Eclipse in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Eclipse.",
+        "Placeholder action two for Eclipse.",
+        "Placeholder action three for Eclipse."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "eclipse.upright.bright",
+      "cardId": "eclipse",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Eclipse in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Eclipse.",
+        "Placeholder action two for Eclipse.",
+        "Placeholder action three for Eclipse."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "eclipse.shadow.blunt",
+      "cardId": "eclipse",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Eclipse in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Eclipse.",
+        "Placeholder action two for Eclipse.",
+        "Placeholder action three for Eclipse."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "eclipse.shadow.hushed",
+      "cardId": "eclipse",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Eclipse in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Eclipse.",
+        "Placeholder action two for Eclipse.",
+        "Placeholder action three for Eclipse."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "eclipse.shadow.bright",
+      "cardId": "eclipse",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Eclipse in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Eclipse.",
+        "Placeholder action two for Eclipse.",
+        "Placeholder action three for Eclipse."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "return.upright.blunt",
+      "cardId": "return",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Return in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Return.",
+        "Placeholder action two for Return.",
+        "Placeholder action three for Return."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "return.upright.hushed",
+      "cardId": "return",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Return in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Return.",
+        "Placeholder action two for Return.",
+        "Placeholder action three for Return."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "return.upright.bright",
+      "cardId": "return",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Return in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Return.",
+        "Placeholder action two for Return.",
+        "Placeholder action three for Return."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "return.shadow.blunt",
+      "cardId": "return",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Return in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Return.",
+        "Placeholder action two for Return.",
+        "Placeholder action three for Return."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "return.shadow.hushed",
+      "cardId": "return",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Return in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Return.",
+        "Placeholder action two for Return.",
+        "Placeholder action three for Return."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "return.shadow.bright",
+      "cardId": "return",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Return in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Return.",
+        "Placeholder action two for Return.",
+        "Placeholder action three for Return."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "turn.upright.blunt",
+      "cardId": "turn",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Turn in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Turn.",
+        "Placeholder action two for Turn.",
+        "Placeholder action three for Turn."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "turn.upright.hushed",
+      "cardId": "turn",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Turn in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Turn.",
+        "Placeholder action two for Turn.",
+        "Placeholder action three for Turn."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "turn.upright.bright",
+      "cardId": "turn",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Turn in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Turn.",
+        "Placeholder action two for Turn.",
+        "Placeholder action three for Turn."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "turn.shadow.blunt",
+      "cardId": "turn",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Turn in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Turn.",
+        "Placeholder action two for Turn.",
+        "Placeholder action three for Turn."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "turn.shadow.hushed",
+      "cardId": "turn",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Turn in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Turn.",
+        "Placeholder action two for Turn.",
+        "Placeholder action three for Turn."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "turn.shadow.bright",
+      "cardId": "turn",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Turn in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Turn.",
+        "Placeholder action two for Turn.",
+        "Placeholder action three for Turn."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "crossing.upright.blunt",
+      "cardId": "crossing",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Crossing in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Crossing.",
+        "Placeholder action two for Crossing.",
+        "Placeholder action three for Crossing."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "crossing.upright.hushed",
+      "cardId": "crossing",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Crossing in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Crossing.",
+        "Placeholder action two for Crossing.",
+        "Placeholder action three for Crossing."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "crossing.upright.bright",
+      "cardId": "crossing",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Crossing in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Crossing.",
+        "Placeholder action two for Crossing.",
+        "Placeholder action three for Crossing."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "crossing.shadow.blunt",
+      "cardId": "crossing",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Crossing in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Crossing.",
+        "Placeholder action two for Crossing.",
+        "Placeholder action three for Crossing."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "crossing.shadow.hushed",
+      "cardId": "crossing",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Crossing in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Crossing.",
+        "Placeholder action two for Crossing.",
+        "Placeholder action three for Crossing."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "crossing.shadow.bright",
+      "cardId": "crossing",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Crossing in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Crossing.",
+        "Placeholder action two for Crossing.",
+        "Placeholder action three for Crossing."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "fade.upright.blunt",
+      "cardId": "fade",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Fade in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Fade.",
+        "Placeholder action two for Fade.",
+        "Placeholder action three for Fade."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "fade.upright.hushed",
+      "cardId": "fade",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Fade in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Fade.",
+        "Placeholder action two for Fade.",
+        "Placeholder action three for Fade."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "fade.upright.bright",
+      "cardId": "fade",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Fade in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Fade.",
+        "Placeholder action two for Fade.",
+        "Placeholder action three for Fade."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "fade.shadow.blunt",
+      "cardId": "fade",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Fade in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Fade.",
+        "Placeholder action two for Fade.",
+        "Placeholder action three for Fade."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "fade.shadow.hushed",
+      "cardId": "fade",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Fade in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Fade.",
+        "Placeholder action two for Fade.",
+        "Placeholder action three for Fade."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "fade.shadow.bright",
+      "cardId": "fade",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Fade in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Fade.",
+        "Placeholder action two for Fade.",
+        "Placeholder action three for Fade."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "unfold.upright.blunt",
+      "cardId": "unfold",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Unfold in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Unfold.",
+        "Placeholder action two for Unfold.",
+        "Placeholder action three for Unfold."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "unfold.upright.hushed",
+      "cardId": "unfold",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Unfold in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Unfold.",
+        "Placeholder action two for Unfold.",
+        "Placeholder action three for Unfold."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "unfold.upright.bright",
+      "cardId": "unfold",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Unfold in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Unfold.",
+        "Placeholder action two for Unfold.",
+        "Placeholder action three for Unfold."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "unfold.shadow.blunt",
+      "cardId": "unfold",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Unfold in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Unfold.",
+        "Placeholder action two for Unfold.",
+        "Placeholder action three for Unfold."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "unfold.shadow.hushed",
+      "cardId": "unfold",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Unfold in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Unfold.",
+        "Placeholder action two for Unfold.",
+        "Placeholder action three for Unfold."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "unfold.shadow.bright",
+      "cardId": "unfold",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Unfold in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Unfold.",
+        "Placeholder action two for Unfold.",
+        "Placeholder action three for Unfold."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "break.upright.blunt",
+      "cardId": "break",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Break in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Break.",
+        "Placeholder action two for Break.",
+        "Placeholder action three for Break."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "break.upright.hushed",
+      "cardId": "break",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Break in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Break.",
+        "Placeholder action two for Break.",
+        "Placeholder action three for Break."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "break.upright.bright",
+      "cardId": "break",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Break in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Break.",
+        "Placeholder action two for Break.",
+        "Placeholder action three for Break."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "break.shadow.blunt",
+      "cardId": "break",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Break in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Break.",
+        "Placeholder action two for Break.",
+        "Placeholder action three for Break."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "break.shadow.hushed",
+      "cardId": "break",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Break in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Break.",
+        "Placeholder action two for Break.",
+        "Placeholder action three for Break."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "break.shadow.bright",
+      "cardId": "break",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Break in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Break.",
+        "Placeholder action two for Break.",
+        "Placeholder action three for Break."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "mend.upright.blunt",
+      "cardId": "mend",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Mend in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Mend.",
+        "Placeholder action two for Mend.",
+        "Placeholder action three for Mend."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "mend.upright.hushed",
+      "cardId": "mend",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Mend in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Mend.",
+        "Placeholder action two for Mend.",
+        "Placeholder action three for Mend."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "mend.upright.bright",
+      "cardId": "mend",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Mend in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Mend.",
+        "Placeholder action two for Mend.",
+        "Placeholder action three for Mend."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "mend.shadow.blunt",
+      "cardId": "mend",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Mend in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Mend.",
+        "Placeholder action two for Mend.",
+        "Placeholder action three for Mend."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "mend.shadow.hushed",
+      "cardId": "mend",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Mend in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Mend.",
+        "Placeholder action two for Mend.",
+        "Placeholder action three for Mend."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "mend.shadow.bright",
+      "cardId": "mend",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Mend in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Mend.",
+        "Placeholder action two for Mend.",
+        "Placeholder action three for Mend."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "season.upright.blunt",
+      "cardId": "season",
+      "orientation": "upright",
+      "register": "blunt",
+      "text": "Placeholder upright line for Season in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Season.",
+        "Placeholder action two for Season.",
+        "Placeholder action three for Season."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "season.upright.hushed",
+      "cardId": "season",
+      "orientation": "upright",
+      "register": "hushed",
+      "text": "Placeholder upright line for Season in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Season.",
+        "Placeholder action two for Season.",
+        "Placeholder action three for Season."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "season.upright.bright",
+      "cardId": "season",
+      "orientation": "upright",
+      "register": "bright",
+      "text": "Placeholder upright line for Season in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Season.",
+        "Placeholder action two for Season.",
+        "Placeholder action three for Season."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "season.shadow.blunt",
+      "cardId": "season",
+      "orientation": "shadow",
+      "register": "blunt",
+      "text": "Placeholder shadow line for Season in the blunt register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Season.",
+        "Placeholder action two for Season.",
+        "Placeholder action three for Season."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "season.shadow.hushed",
+      "cardId": "season",
+      "orientation": "shadow",
+      "register": "hushed",
+      "text": "Placeholder shadow line for Season in the hushed register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Season.",
+        "Placeholder action two for Season.",
+        "Placeholder action three for Season."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    },
+    {
+      "id": "season.shadow.bright",
+      "cardId": "season",
+      "orientation": "shadow",
+      "register": "bright",
+      "text": "Placeholder shadow line for Season in the bright register. Replace this before release.",
+      "actions": [
+        "Placeholder action one for Season.",
+        "Placeholder action two for Season.",
+        "Placeholder action three for Season."
+      ],
+      "revision": 1,
+      "status": "active",
+      "firstPublishedAt": "2026-12-08",
+      "notes": "PLACEHOLDER · 待撰写（文案体系 §10）"
+    }
+  ]
+}
