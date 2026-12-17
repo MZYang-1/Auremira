@@ -40,8 +40,8 @@ class FakeShareActions implements ShareActions {
 
 /// 系统分享面板文本里的 App Store 链接。
 ///
-/// 上线前替换 `id0000000000` 为真实 App ID（M2 TestFlight/提审清单）。
-const String kAppStoreUrl = 'https://apps.apple.com/app/id0000000000';
+/// 真实 App Store ID：ASC App 记录 `6848506109`（Auremira）。
+const String kAppStoreUrl = 'https://apps.apple.com/app/id6848506109';
 
 /// 分享面板附带的文本：只有一句自我定位 + 链接，**不做任何承诺/占卜暗示**。
 const String kShareCaption = 'A quiet moment, from Auremira.\n$kAppStoreUrl';

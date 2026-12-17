@@ -43,7 +43,10 @@
 	</array>
 	<!-- 分享卡片：只请求"添加到相册"，不申请完整相册读取权限（§12.4） -->
 	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>Aurea saves your card to Photos only when you choose Save.</string>
+	<string>Auremira saves your card to Photos only when you choose Save.</string>
+	<!-- 导出合规：仅使用系统提供的加密能力，不含自研/受限加密，免出口申报 -->
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>

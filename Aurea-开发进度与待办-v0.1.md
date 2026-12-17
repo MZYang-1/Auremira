@@ -1,4 +1,4 @@
-# Aurea（对外名 Auremira）开发进度与待完成清单 v1.2
+# Aurea（对外名 Auremira）开发进度与待完成清单 v1.3
 
 **日期**：2026-12-17
 **范围**：`aurea/` Flutter 工程 + 配套文档 + 素材入包状态
@@ -14,6 +14,7 @@
 **v1.0**：`Aurea` 名称在 ASC 被占用，对外显示名改为 **Aureate**；工程内 4 处显示名同步（Info.plist / app title / 启动错误文案 / 分享文案）；Bundle ID、SKU 与工程代号不变。
 **v1.1**：`Aureate`、`Auriel` 在 ASC 同样被占用，对外显示名定为 **Aurelight**（造词，六区精确无占用）；4 处显示名同步为 Aurelight。
 **v1.2**：ASC App 记录已建（**Auremira**，app id `6848506109`）；7 个非消耗型内购通过 ASC API 建档（Product ID / en-US 名称与 ≤55 字描述 / 美元价格点 / 175 区可用性），状态 `MISSING_METADATA` 仅缺审核截图；工程显示名同步为 Auremira。
+**v1.3**：审核信息出稿（App 信息 / 版本描述 / 关键词 / 审核备注 / App 隐私 / 年龄分级，自检脚本 `check_asc_metadata.py`）；三个静态页 `site/{index,privacy,support}.html`；补 `PrivacyInfo.xcprivacy`、`ITSAppUsesNonExemptEncryption=false`、相册权限文案改名、分享链接换真实 App ID。
 
 ---
 
@@ -82,7 +83,7 @@
 | ~~**P0**~~ | ~~R11 规则与品牌冲突~~ | **v0.4 已关闭**：按 §4 第二人称硬约束豁免 `you`，其余开头词仍去重；`--strict` exit 0 | 已解决 |
 | ~~**P0**~~ | ~~Shadow 牌面未接进代码~~ | **v0.3 已关闭**：`Card.artPathFor()` 按朝向选图，48 张一一对应 | 已解决 |
 | ~~**P0**~~ | ~~StoreKit 2 未接~~ | **v0.6 已关闭**：自写通道 + 本地验签 + 先落库后 finish + 恢复/对账/撤销；`flutter build ios` 通过 | 已解决 |
-| **P1** | ASC 内购缺审核截图 + 沙盒未配置 | App 记录（Auremira，`6848506109`）与 7 个内购已通过 API 建档：类型/名称/≤55 字描述/美元价格点/175 区可用性齐全，状态 `MISSING_METADATA` **只缺审核截图**；尚无沙盒账号 | 截图上传前商品不能提交审核；无沙盒无法跑四条支付路径 |
+| **P1** | 提审材料缺口 | ✅ 审核文案与自检（`Auremira-ASC审核信息清单-v1.md` + `tools/asc_metadata.json`）；✅ 三个静态页 `site/`；✅ `PrivacyInfo.xcprivacy` + 出口合规键 + 相册权限文案；⬜ **App 图标仍是 Flutter 默认图标**（用户自做）；⬜ 审核截图（用户准备中）；⬜ 三页托管 URL 回填；⬜ 沙盒账号四路径 | 图标/截图/URL 不齐无法提交审核 |
 | ~~**P1**~~ | ~~5 款灵物无三态视频~~ | **v0.2 已关闭**：15 条转码入包，24/24 全齐 | 已解决 |
 | **P1** | 真机观感未验证 | 视频三态切换、HEVC 硬解、字体渲染、触觉渐强、通知实际送达 | 最后一批视频部署时设备掉线，未跑完 |
 | **P2** | 埋点无后台 | 只有 debugPrint | 分享率这条唯一标准目前**采不到数据** |

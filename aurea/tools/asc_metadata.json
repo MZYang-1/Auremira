@@ -1,0 +1,59 @@
+{
+  "note": "App Store Connect 审核信息单一事实来源（版本 1.0 提审用）。字段长度按 ASC 上限；所有文案已过 tools/wordlists 禁用词检查（词边界匹配）。supportUrl / privacyPolicyUrl 待定托管方式后回填。",
+  "updatedAt": "2026-12-17",
+  "appId": "6848506109",
+  "bundleId": "com.mingzheyang.aurea",
+  "limits": {
+    "appName": 30,
+    "subtitle": 30,
+    "promotionalText": 170,
+    "description": 4000,
+    "keywords": 100,
+    "whatsNew": 4000
+  },
+  "appInfo": {
+    "appName": "Auremira",
+    "subtitle": "Daily Ritual & Reflection",
+    "primaryCategory": "Lifestyle",
+    "secondaryCategory": "",
+    "contentRights": "Does not contain third-party content",
+    "price": "Free",
+    "availability": [
+      "United States"
+    ],
+    "copyright": "2026 [LEGAL NAME]"
+  },
+  "version": {
+    "versionString": "1.0",
+    "promotionalText": "A quiet 30-second ritual for the start or end of your day. Light your object, draw one card, and sit with one line that feels true. No account, no feed, no noise.",
+    "description": "Auremira is a quiet 30-second ritual for the beginning or end of your day.\n\nLight your object. Draw one card. Sit with a single line that feels true.\n\nNo account. No feed. No noise. Just a small, private moment that belongs to you.\n\nHOW IT WORKS\n\n• Light your object — Each of the eight objects has three states: resting, lit, and fully open. Tap to move through them at your own pace, or let them settle on their own.\n• Draw one card a day — A deck of 48 cards, each with two sides: upright and shadow. Every draw comes in one of three voices — blunt, hushed, or bright.\n• Read it like a letter — The card arrives as a short letter that reveals line by line. Tap to move faster, or stay with a line for as long as you like.\n• Keep what lands — Save the line that stays with you, and look back on it whenever you need it.\n• Share a card — Turn the day's card into a quiet, designed image for your photos or a message to a friend.\n\nEIGHT OBJECTS TO COLLECT\n\nEmber is free with the app. Seven more — Tide, Orbit, Prism, Bloom, Monolith, Lattice, and Halo — can be unlocked one at a time, each as a single one-time purchase. Every object is a small animated piece with its own resting, lit, and open states, and becomes a permanent part of your shelf.\n\nPRIVATE BY DESIGN\n\nAuremira runs entirely on your device. There is no account to create, no server to sync to, and no tracking across apps or websites. Your birthday shapes your local daily card and never leaves your phone. Your history, settings, and purchases live in the app's local storage and travel with your device backup if you use one. Deleting the app clears local data; purchases can be restored from your Apple account at any time.\n\nA NOTE ON WHAT THIS IS\n\nAuremira is a tool for reflection, not a promise about what comes next, and not a substitute for professional advice. You bring the meaning; the card is only a mirror.",
+    "keywords": "mindfulness,intention,calm,focus,journal,grounding,presence,morning,selfcare,quiet,clarity",
+    "supportUrl": "",
+    "marketingUrl": "",
+    "privacyPolicyUrl": "",
+    "whatsNew": "First release. A quiet 30-second ritual: light your object, draw one card, and keep the line that stays with you."
+  },
+  "ageRating": {
+    "result": "4+",
+    "answers": "All questionnaire items: None / No"
+  },
+  "appPrivacy": {
+    "dataCollected": "Data Not Collected",
+    "tracking": false,
+    "note": "无账号、无服务器、无第三方 SDK、无埋点后台上报；内购由 Apple 处理，开发者不接收个人数据。与 ios/Runner/PrivacyInfo.xcprivacy 一致。"
+  },
+  "review": {
+    "signInRequired": false,
+    "demoAccount": "不适用（无登录）",
+    "contactName": "[CONTACT NAME]",
+    "contactEmail": "[CONTACT EMAIL]",
+    "contactPhone": "[CONTACT PHONE]",
+    "notes": "Thank you for reviewing Auremira.\n\n• No account or login is required. Every part of the app works offline.\n• The core flow is free: open the app, complete onboarding (birthday and notifications are optional), then light the object and draw the day's card.\n• In-app purchases are seven non-consumable object unlocks (aurea.object.*). They unlock animated objects only — the daily card flow and all text content are available without them. To view the paywall: open the Collection tab and tap any locked object.\n• No user data is collected, no analytics SDK is included, and no third-party tracking is present.\n• The app is a tool for reflection. It does not provide medical, psychological, financial, or spiritual advice."
+  },
+  "sitePages": {
+    "index": "site/index.html（产品宣传）",
+    "privacy": "site/privacy.html（隐私政策）",
+    "support": "site/support.html（技术支持）",
+    "note": "纯静态、自带字体；上传 site/ 整个目录后将 https 地址回填到 version.supportUrl / privacyPolicyUrl / marketingUrl"
+  }
+}

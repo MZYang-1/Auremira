@@ -1,0 +1,170 @@
+# Auremira · App Store 审核信息清单 v1
+
+**日期**：2026-12-17
+**用途**：在 App Store Connect 逐项照抄填写版本 1.0 的审核信息（App 信息 / 版本信息 / 审核信息 / App 隐私 / 年龄分级 / 出口合规）。
+**数据来源**：`aurea/tools/asc_metadata.json`（机器可读单一事实来源）、`aurea/tools/check_asc_metadata.py`（自检）。
+**配套站点**：`site/privacy.html`、`site/support.html`、`site/index.html`（本次同时交付，需上传后得到 https 地址回填）。
+**口径**：所有对外文案已过 `aurea/tools/wordlists/` 全部禁用词（词边界匹配）与 ASC 字段长度上限校验。
+
+---
+
+## 1. 本轮顺手补掉的工程侧合规缺口
+
+| 项 | 状态 | 说明 |
+|---|---|---|
+| `ios/Runner/PrivacyInfo.xcprivacy` | ✅ 新增 | 原缺失（设计文档 §19.1 列为必做，缺失有拒审风险）。内容：不追踪、追踪域名为空、不收集数据、必需原因 API 仅 `UserDefaults (CA92.1)` 与 `FileTimestamp (C617.1)`；已登记进 `project.pbxproj` 的 Resources 构建阶段 |
+| `ITSAppUsesNonExemptEncryption` | ✅ 新增 `false` | 仅用系统加密能力，免出口合规申报，避免上传后卡在“Missing Compliance” |
+| `NSPhotoLibraryAddUsageDescription` | ✅ 文案改名 | 旧文案写的是 `Aurea saves your card...`，已改为 `Auremira saves your card to Photos only when you choose Save.` |
+| 分享链接 | ✅ 替换真实 ID | `kAppStoreUrl` 由 `id0000000000` 占位改为 `https://apps.apple.com/app/id6848506109` |
+
+> 说明：App 内 `legal_en.json` 的隐私政策/条款是本地弹层短版；本次三个 HTML 是面向外部的完整版，口径一致（无账号、无服务器、不追踪、购买由 Apple 处理）。
+
+---
+
+## 2. App 信息（App Information）
+
+| 字段 | 填写值 | 限制 |
+|---|---|---|
+| 名称（Name） | `Auremira` | 30，8 字符 |
+| 副标题（Subtitle） | `Daily Ritual & Reflection` | 30，25 字符 |
+| 主要类别 | `Lifestyle` | — |
+| 次要类别 | 留空（不选 Health & Fitness，避免被理解为健康功效类） | — |
+| 内容权利 | 选「否，不包含第三方内容」 | — |
+| 价格 | 免费（Free），内购为 7 个非消耗型解锁 | — |
+| 可用性 | 首发 `United States`；后续可在 Availability 里扩区 | — |
+| 版权（Copyright） | `2026 [LEGAL NAME]`（**待你填个人姓名或工作室名**） | — |
+| 年龄分级 | 4+（问卷全部选 No / None） | — |
+
+**年龄分级问卷口径**（全部无）：Cartoon or Fantasy Violence / Realistic Violence / Profanity or Crude Humor / Alcohol, Tobacco, or Drug Use / Mature or Suggestive Themes / Horror or Fear Themes / Gambling / Medical or Treatment Information / Contests / Unrestricted Web Access → 全部 **No**；「In-App Controls」无。结果自动为 **4+**。
+
+---
+
+## 3. 版本 1.0 信息（Version Information）
+
+### 3.1 宣传文本（Promotional Text，≤170，162 字符）
+
+```text
+A quiet 30-second ritual for the start or end of your day. Light your object, draw one card, and sit with one line that feels true. No account, no feed, no noise.
+```
+
+### 3.2 描述（Description，≤4000，1886 字符）
+
+```text
+Auremira is a quiet 30-second ritual for the beginning or end of your day.
+
+Light your object. Draw one card. Sit with a single line that feels true.
+
+No account. No feed. No noise. Just a small, private moment that belongs to you.
+
+HOW IT WORKS
+
+• Light your object — Each of the eight objects has three states: resting, lit, and fully open. Tap to move through them at your own pace, or let them settle on their own.
+• Draw one card a day — A deck of 48 cards, each with two sides: upright and shadow. Every draw comes in one of three voices — blunt, hushed, or bright.
+• Read it like a letter — The card arrives as a short letter that reveals line by line. Tap to move faster, or stay with a line for as long as you like.
+• Keep what lands — Save the line that stays with you, and look back on it whenever you need it.
+• Share a card — Turn the day's card into a quiet, designed image for your photos or a message to a friend.
+
+EIGHT OBJECTS TO COLLECT
+
+Ember is free with the app. Seven more — Tide, Orbit, Prism, Bloom, Monolith, Lattice, and Halo — can be unlocked one at a time, each as a single one-time purchase. Every object is a small animated piece with its own resting, lit, and open states, and becomes a permanent part of your shelf.
+
+PRIVATE BY DESIGN
+
+Auremira runs entirely on your device. There is no account to create, no server to sync to, and no tracking across apps or websites. Your birthday shapes your local daily card and never leaves your phone. Your history, settings, and purchases live in the app's local storage and travel with your device backup if you use one. Deleting the app clears local data; purchases can be restored from your Apple account at any time.
+
+A NOTE ON WHAT THIS IS
+
+Auremira is a tool for reflection, not a promise about what comes next, and not a substitute for professional advice. You bring the meaning; the card is only a mirror.
+```
+
+### 3.3 关键词（Keywords，≤100，90 字符）
+
+```text
+mindfulness,intention,calm,focus,journal,grounding,presence,morning,selfcare,quiet,clarity
+```
+
+规则核对：逗号分隔、无空格、无重复、未重复 App 名/副标题里的词（`daily/ritual/reflection` 已在副标题，不重复占字符）；不含 tarot / oracle / horoscope / zodiac 等禁用词。
+
+### 3.4 此版本新功能（What's New，≤4000，113 字符）
+
+```text
+First release. A quiet 30-second ritual: light your object, draw one card, and keep the line that stays with you.
+```
+
+### 3.5 URL
+
+| 字段 | 值 | 说明 |
+|---|---|---|
+| 支持网址（Support URL） | **待回填** | 上传 `site/support.html` 后的 https 地址（必填） |
+| 隐私政策网址（Privacy Policy URL） | **待回填** | 上传 `site/privacy.html` 后的 https 地址（必填） |
+| 营销网址（Marketing URL） | 可选 | 上传 `site/index.html` 后的 https 地址 |
+
+> 三个页面都在 `site/` 下，纯静态、无外部 CDN 依赖（字体已随包放在 `site/assets/fonts/`）。上传整个 `site/` 目录即可，三个页面互相有导航链接。页面内联系方式目前写的是 `mingzheyang@hotmail.com`，如需换成专用支持邮箱请全局替换。
+
+---
+
+## 4. App 审核信息（App Review Information）
+
+| 字段 | 填写值 |
+|---|---|
+| 登录要求 | 勾选「否」（无登录、无演示账号） |
+| 联系姓名 | `[CONTACT NAME]`（待填） |
+| 联系电话 | `[CONTACT PHONE]`（待填） |
+| 联系邮箱 | `[CONTACT EMAIL]`（待填，建议与支持页一致） |
+| 备注（Notes） | 见下方，直接粘贴 |
+
+```text
+Thank you for reviewing Auremira.
+
+• No account or login is required. Every part of the app works offline.
+• The core flow is free: open the app, complete onboarding (birthday and notifications are optional), then light the object and draw the day's card.
+• In-app purchases are seven non-consumable object unlocks (aurea.object.*). They unlock animated objects only — the daily card flow and all text content are available without them. To view the paywall: open the Collection tab and tap any locked object.
+• No user data is collected, no analytics SDK is included, and no third-party tracking is present.
+• The app is a tool for reflection. It does not provide medical, psychological, financial, or spiritual advice.
+```
+
+---
+
+## 5. App 隐私（App Privacy）
+
+| 项 | 填写 |
+|---|---|
+| 是否收集数据 | **Data Not Collected**（全部类别选 No） |
+| 追踪 | 否 |
+| 依据 | 无账号、无服务器、无第三方 SDK、无埋点后台上报（`NoopAnalytics` 仅 `debugPrint`）；内购由 Apple 处理，开发者不接收个人数据；与 `ios/Runner/PrivacyInfo.xcprivacy` 一致 |
+| 隐私政策网址 | 同 §3.5（必填） |
+
+---
+
+## 6. 出口合规（Export Compliance）
+
+- 已在 `Info.plist` 写入 `ITSAppUsesNonExemptEncryption = false`，上传构建后 ASC 通常会自动跳过加密问卷。
+- 若仍被询问：选「仅使用系统提供的加密 / 豁免」，不使用自研或受限加密算法。
+
+---
+
+## 7. 自检与复现
+
+```bash
+cd /Users/Zhuanz/WorkBuddy/2026-12-08-13-48-58/aurea
+
+python3 tools/check_asc_metadata.py      # 长度上限 + 禁用词 + keywords 规范（URL 为空给 WARN）
+python3 tools/check_asc_products.py      # 7 个内购 SKU / 描述一致
+dart run tools/check_content.dart --strict
+python3 tools/copy_authoring/precheck.py
+```
+
+`check_asc_metadata.py` 当前会报 2 条 WARN（`supportUrl` / `privacyPolicyUrl` 为空），回填托管地址后归零。
+
+---
+
+## 8. 提审前剩余缺口（按优先级）
+
+| # | 缺口 | 状态 | 说明 |
+|---|---|---|---|
+| 1 | App 图标 | ⬜ 你来做 | `ios/Runner/Assets.xcassets/AppIcon.appiconset/` 目前还是 Flutter 默认蓝色图标；提审必填 1024×1024、无 alpha、sRGB |
+| 2 | 审核截图 | ⬜ 你在准备 | 6.9" 竖屏 1320×2868 或 1290×2796，sRGB 无 alpha，≥3 张（建议：仪式页、阅读页、收藏架/付费墙） |
+| 3 | 7 个内购的审核截图 | ⬜ 待补 | 每个 SKU ≥1 张，上传后内购才会从 `MISSING_METADATA` 转 Ready to Submit |
+| 4 | 三个页面托管 + URL 回填 | ⬜ 待上传 | 上传 `site/` 后把 Support / Privacy / Marketing URL 填进 ASC 与 `asc_metadata.json` |
+| 5 | 占位符替换 | ⬜ 待填 | 版权里的 `[LEGAL NAME]`、审核联系人的 `[CONTACT NAME]/[PHONE]/[EMAIL]`、支持页邮箱如需更换 |
+| 6 | 构建上传 | ⬜ 待做 | `flutter build ipa` 后通过 Xcode Organizer / Transporter 上传，选构建版本并提交审核 |
