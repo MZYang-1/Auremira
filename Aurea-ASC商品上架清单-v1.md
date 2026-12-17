@@ -130,6 +130,8 @@ python3 tools/copy_authoring/precheck.py        # 全部规则通过
 |---|---|
 | 商品配置清单与描述 | ✅ 完成（本文 + `tools/asc_products.json`） |
 | 禁用词与 SKU 一致性自检 | ✅ 见 `tools/check_asc_products.py` |
-| ASC 手工建 7 个商品 | ⬜ 待账号持有人操作（无 API 凭证，无法代建） |
+| Bundle ID `com.mingzheyang.aurea` | ✅ 已建（ASC `3U95YBBN9A`，已带 In-App Purchase 能力） |
+| ASC App 记录 | ⬜ 需网页手工新建（ASC API 不支持 CREATE apps） |
+| ASC 手工建 7 个商品 | ⬜ 待新建 App 记录后操作 |
 | 审核截图 | ⬜ 待真机在线后截取 |
 | 沙盒四路径 | ⬜ 待商品配置完成后验证 |
