@@ -13,7 +13,7 @@ class AureaApp extends ConsumerWidget {
     final router = ref.watch(routerProvider);
 
     return MaterialApp.router(
-      title: 'Aureate',
+      title: 'Aurelight',
       debugShowCheckedModeBanner: false,
       theme: buildAureaTheme(),
       routerConfig: router,
