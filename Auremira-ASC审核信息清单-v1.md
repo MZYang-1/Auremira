@@ -162,7 +162,7 @@ python3 tools/copy_authoring/precheck.py
 
 | # | 缺口 | 状态 | 说明 |
 |---|---|---|---|
-| 1 | App 图标 | ⬜ 你来做 | `ios/Runner/Assets.xcassets/AppIcon.appiconset/` 目前还是 Flutter 默认蓝色图标；提审必填 1024×1024、无 alpha、sRGB |
+| 1 | App 图标 | ✅ 已完成 | 基于即梦徽章图去掉底部 `Aurea` 文字并补全背景，1024×1024、RGB 无 alpha、sRGB、全出血深色底、徽章直径 900px 安全边距；`AppIcon.appiconset` 15 个尺寸全部重生成 |
 | 2 | 审核截图 | ⬜ 你在准备 | 6.9" 竖屏 1320×2868 或 1290×2796，sRGB 无 alpha，≥3 张（建议：仪式页、阅读页、收藏架/付费墙） |
 | 3 | 7 个内购的审核截图 | ⬜ 待补 | 每个 SKU ≥1 张，上传后内购才会从 `MISSING_METADATA` 转 Ready to Submit |
 | 4 | 三个页面托管 + URL 回填 | ⬜ 待上传 | 上传 `site/` 后把 Support / Privacy / Marketing URL 填进 ASC 与 `asc_metadata.json` |
