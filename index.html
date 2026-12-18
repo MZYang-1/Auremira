@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auremira — A quiet 30-second ritual</title>
+<meta name="description" content="Auremira is a quiet 30-second ritual for the start or end of your day. Light your object, draw one card, and sit with a single line that feels true.">
+<meta property="og:title" content="Auremira — A quiet 30-second ritual">
+<meta property="og:description" content="Light your object. Draw one card. Sit with a single line that feels true.">
+<meta property="og:type" content="website">
+<style>
+@font-face{font-family:'Cormorant Garamond';src:url('assets/fonts/CormorantGaramond-400.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Cormorant Garamond';src:url('assets/fonts/CormorantGaramond-500.ttf') format('truetype');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('assets/fonts/Inter-400.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('assets/fonts/Inter-500.ttf') format('truetype');font-weight:500;font-style:normal;font-display:swap}
+:root{--void:#050506;--surface:#0C0C0F;--elev:#141418;--gold:#E6C27A;--gold-bright:#F6E2AE;--gold-deep:#9A7B3F;--text:#F4F1EA;--text-2:rgba(244,241,234,.62);--text-3:rgba(244,241,234,.38);--line:rgba(255,255,255,.08)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--void);color:var(--text);font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:0 24px}
+a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(230,194,122,.35)}
+a:hover{color:var(--gold-bright)}
+header.site{position:sticky;top:0;background:rgba(5,5,6,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);z-index:10}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;letter-spacing:.08em;color:var(--text);border:0}
+nav a{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-2);border:0;margin-left:22px}
+nav a:hover{color:var(--gold)}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:.01em;line-height:1.15;margin:0}
+.hero{position:relative;padding:120px 0 96px;text-align:center;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-40% -20% auto;height:520px;background:radial-gradient(ellipse at 50% 30%,rgba(230,194,122,.16),rgba(230,194,122,.04) 45%,transparent 70%);pointer-events:none}
+.eyebrow{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
+.hero h1{font-size:clamp(56px,11vw,96px);letter-spacing:.06em;color:var(--text)}
+.hero .tagline{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:clamp(22px,3.6vw,30px);color:var(--gold-bright);margin:22px auto 10px;max-width:640px;line-height:1.35}
+.hero .sub{color:var(--text-2);max-width:520px;margin:0 auto 40px}
+.cta{display:inline-block;background:var(--gold);color:#0A0A0C;font-weight:500;font-size:15px;letter-spacing:.02em;padding:15px 30px;border-radius:999px;border:0;transition:background .2s ease,transform .2s ease}
+.cta:hover{background:var(--gold-bright);color:#0A0A0C;transform:translateY(-1px)}
+.fineprint{margin-top:16px;font-size:12.5px;color:var(--text-3);letter-spacing:.04em}
+section{padding:72px 0;border-top:1px solid var(--line)}
+.kicker{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:14px}
+section h2{font-size:clamp(30px,4.4vw,40px);margin-bottom:16px}
+section p.lead{color:var(--text-2);max-width:600px;margin:0 0 36px}
+.steps{display:grid;gap:28px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:18px;align-items:start}
+.step .num{font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;color:var(--gold);line-height:1}
+.step h3{font-size:22px;margin-bottom:6px}
+.step p{margin:0;color:var(--text-2);font-size:15px}
+.objects{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:8px}
+.obj{background:var(--surface);padding:20px 22px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.obj .name{font-family:'Cormorant Garamond',Georgia,serif;font-size:23px;letter-spacing:.02em}
+.obj .price{font-size:12.5px;letter-spacing:.08em;color:var(--gold);white-space:nowrap}
+.obj .price.free{color:var(--text-2)}
+.obj .note{display:block;font-size:12.5px;color:var(--text-3);margin-top:4px}
+.obj{flex-direction:column;align-items:flex-start}
+.obj .row{display:flex;justify-content:space-between;align-items:baseline;width:100%;gap:12px}
+.privacy-list{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.privacy-list li{padding-left:22px;position:relative;color:var(--text-2);font-size:15px}
+.privacy-list li::before{content:"";position:absolute;left:0;top:10px;width:7px;height:7px;border-radius:50%;background:var(--gold-deep)}
+.note-box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:28px 30px}
+.note-box p{margin:0;color:var(--text-2);font-size:15px}
+.note-box p strong{color:var(--text);font-weight:500}
+footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--text-3);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between;align-items:center}
+footer a{color:var(--text-2);border:0;font-size:13px;letter-spacing:.04em}
+footer a:hover{color:var(--gold)}
+@media (max-width:600px){.hero{padding:88px 0 72px}section{padding:56px 0}nav a{margin-left:14px;font-size:11px}}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">Auremira</a>
+    <nav>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="border-top:0">
+    <div class="wrap">
+      <div class="eyebrow">A quiet ritual</div>
+      <h1>Auremira</h1>
+      <p class="tagline">A quiet 30-second ritual for the start or end of your day.</p>
+      <p class="sub">Light your object. Draw one card. Sit with a single line that feels true.</p>
+      <a class="cta" href="https://apps.apple.com/app/id6848506109">Download on the App Store</a>
+      <div class="fineprint">Free on iPhone &middot; iOS 16 or later</div>
+    </div>
+  </section>
+
+  <section id="ritual">
+    <div class="wrap">
+      <div class="kicker">01 &mdash; The ritual</div>
+      <h2>Thirty seconds that belong to you.</h2>
+      <p class="lead">No feed to scroll, no count to keep, no noise to answer. Just a small, private moment at the start or end of the day.</p>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <div>
+            <h3>Light your object</h3>
+            <p>Each of the eight objects moves through three states &mdash; resting, lit, and fully open. Tap to move through them at your own pace.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <div>
+            <h3>Draw one card</h3>
+            <p>A deck of 48 cards, each with two sides &mdash; upright and shadow. Every card is written in three voices: blunt, hushed, and bright.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <div>
+            <h3>Sit with one line</h3>
+            <p>The card arrives as a short letter, revealed line by line. Keep the line that stays with you, or turn the card into a quiet image to share.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="objects">
+    <div class="wrap">
+      <div class="kicker">02 &mdash; The collection</div>
+      <h2>Eight objects. One shelf.</h2>
+      <p class="lead">Ember comes free with the app. The other seven can be unlocked one at a time, each as a single one-time purchase, and each stays in your collection for good.</p>
+      <div class="objects">
+        <div class="obj"><div class="row"><span class="name">Ember</span><span class="price free">Free</span></div><span class="note">The first light</span></div>
+        <div class="obj"><div class="row"><span class="name">Tide</span><span class="price">$2.99</span></div><span class="note">A sphere that never settles</span></div>
+        <div class="obj"><div class="row"><span class="name">Orbit</span><span class="price">$2.99</span></div><span class="note">Rings and small lights in motion</span></div>
+        <div class="obj"><div class="row"><span class="name">Prism</span><span class="price">$3.99</span></div><span class="note">Light split into its parts</span></div>
+        <div class="obj"><div class="row"><span class="name">Bloom</span><span class="price">$3.99</span></div><span class="note">Petals that open and close</span></div>
+        <div class="obj"><div class="row"><span class="name">Monolith</span><span class="price">$4.99</span></div><span class="note">A dark slab, lit at the edges</span></div>
+        <div class="obj"><div class="row"><span class="name">Lattice</span><span class="price">$4.99</span></div><span class="note">A cubic grid with moving light</span></div>
+        <div class="obj"><div class="row"><span class="name">Halo</span><span class="price">$5.99</span></div><span class="note">A ring of light and dust</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="wrap">
+      <div class="kicker">03 &mdash; Private by design</div>
+      <h2>It stays on your phone.</h2>
+      <p class="lead">Auremira runs entirely on your device. There is no account to create, no server to sync to, and no one to sell your attention to.</p>
+      <ul class="privacy-list">
+        <li>No account, no login, no feed.</li>
+        <li>Your birthday stays on your phone and only shapes your local daily card.</li>
+        <li>No analytics SDK, no ad tracking, no third-party trackers.</li>
+        <li>Purchases are handled by Apple, and can be restored at any time in Settings.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="note">
+    <div class="wrap">
+      <div class="kicker">04 &mdash; A note</div>
+      <div class="note-box">
+        <p><strong>Auremira is a tool for reflection.</strong> It is not a promise about what comes next, and not a substitute for professional advice. You bring the meaning; the card is only a mirror.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Auremira</span>
+    <span>
+      <a href="privacy.html">Privacy Policy</a> &nbsp;&middot;&nbsp;
+      <a href="support.html">Support</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>

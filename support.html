@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Auremira</title>
+<meta name="description" content="Help and answers for Auremira: getting started, purchases, reminders, privacy, and how to reach us.">
+<style>
+@font-face{font-family:'Cormorant Garamond';src:url('assets/fonts/CormorantGaramond-400.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Cormorant Garamond';src:url('assets/fonts/CormorantGaramond-500.ttf') format('truetype');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('assets/fonts/Inter-400.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('assets/fonts/Inter-500.ttf') format('truetype');font-weight:500;font-style:normal;font-display:swap}
+:root{--void:#050506;--surface:#0C0C0F;--elev:#141418;--gold:#E6C27A;--gold-bright:#F6E2AE;--gold-deep:#9A7B3F;--text:#F4F1EA;--text-2:rgba(244,241,234,.62);--text-3:rgba(244,241,234,.38);--line:rgba(255,255,255,.08)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--void);color:var(--text);font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:0 24px}
+a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(230,194,122,.35)}
+a:hover{color:var(--gold-bright)}
+header.site{position:sticky;top:0;background:rgba(5,5,6,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);z-index:10}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;letter-spacing:.08em;color:var(--text);border:0}
+nav a{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-2);border:0;margin-left:22px}
+nav a:hover{color:var(--gold)}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:.01em;line-height:1.15;margin:0}
+.page-head{padding:88px 0 40px;border-bottom:1px solid var(--line)}
+.page-head .kicker{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.page-head h1{font-size:clamp(40px,7vw,60px);letter-spacing:.02em}
+.page-head .sub{margin-top:14px;color:var(--text-2);max-width:560px}
+main{padding:8px 0 24px}
+.contact{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:36px 0 8px}
+.contact .label{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:4px}
+.contact .mail{font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;letter-spacing:.01em}
+.contact .reply{font-size:13px;color:var(--text-3)}
+section{padding:40px 0;border-top:1px solid var(--line)}
+section h2{font-size:26px;margin-bottom:16px;color:var(--gold-bright)}
+section p{margin:0 0 14px;color:var(--text-2);font-size:15.5px}
+ol.steps{margin:0 0 14px;padding-left:22px;color:var(--text-2);font-size:15.5px}
+ol.steps li{margin:8px 0}
+details{border-top:1px solid var(--line);padding:16px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:baseline;font-size:15.5px;color:var(--text);font-weight:500}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;line-height:1;flex:0 0 auto}
+details[open] summary::after{content:"\2212"}
+details p{margin:10px 0 0;color:var(--text-2);font-size:15px}
+details ul{margin:10px 0 0;padding-left:20px;color:var(--text-2);font-size:15px}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:40px 0 56px;color:var(--text-3);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between;align-items:center}
+footer a{color:var(--text-2);border:0;font-size:13px;letter-spacing:.04em}
+footer a:hover{color:var(--gold)}
+@media (max-width:600px){.page-head{padding:64px 0 32px}nav a{margin-left:14px;font-size:11px}}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">Auremira</a>
+    <nav>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-head">
+  <div class="wrap">
+    <div class="kicker">Support</div>
+    <h1>We are here to help.</h1>
+    <p class="sub">Quick answers for getting started, purchases, reminders, and privacy. If your question is not here, email us.</p>
+  </div>
+</div>
+
+<main>
+  <div class="wrap">
+
+    <div class="contact">
+      <div>
+        <div class="label">Contact</div>
+        <div class="mail"><a href="mailto:aurelight@163.com" style="border:0;color:var(--gold-bright)">aurelight@163.com</a></div>
+      </div>
+      <div class="reply">We usually reply within 2 business days.<br>Please include your iPhone model and iOS version.</div>
+    </div>
+
+    <section>
+      <h2>Getting started</h2>
+      <ol class="steps">
+        <li>Open Auremira and follow the four short steps: a preview of the ritual, your birthday, your first object, and an optional daily reminder. The reminder can be skipped.</li>
+        <li>On the ritual screen, tap your object to move it through its three states &mdash; resting, lit, and open.</li>
+        <li>Draw today's card. It arrives as a letter and reveals line by line; tap to move faster.</li>
+        <li>Keep the line that stays with you, or share the card as an image.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Frequently asked questions</h2>
+
+      <details>
+        <summary>Do I need an account or an internet connection?</summary>
+        <p>No. There is no login and no server. Auremira works fully offline; only purchases need a connection to the App Store.</p>
+      </details>
+
+      <details>
+        <summary>How often can I draw a card?</summary>
+        <p>One draw per day. The next one becomes available after midnight in your local time. Your history is kept on this device.</p>
+      </details>
+
+      <details>
+        <summary>What are upright and shadow cards?</summary>
+        <p>Every card in the deck has two sides &mdash; upright and shadow. Each day's draw shows one of them; the shadow side is written from the other angle.</p>
+      </details>
+
+      <details>
+        <summary>What do the three voices mean?</summary>
+        <p>Each card is written in three registers &mdash; blunt, hushed, and bright &mdash; and one of them is chosen for your daily draw.</p>
+      </details>
+
+      <details>
+        <summary>How do I unlock the other objects?</summary>
+        <p>Open the <strong>Collection</strong> tab and tap any locked object to see its unlock screen. Each of the seven objects is a one-time purchase (not a subscription) and stays in your collection permanently. Ember is free.</p>
+      </details>
+
+      <details>
+        <summary>How do I restore purchases?</summary>
+        <p>Go to <strong>Settings &rarr; Restore purchases</strong>, or use the restore option on the unlock screen. Make sure you are signed in with the same Apple account you used to buy. Restoring is free and can be done on a new device or after reinstalling.</p>
+      </details>
+
+      <details>
+        <summary>How do I request a refund?</summary>
+        <p>All purchases are handled by Apple. Refund requests are reviewed by Apple at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</p>
+      </details>
+
+      <details>
+        <summary>My daily reminder is not arriving.</summary>
+        <p>Check three things: (1) <strong>Settings &rarr; Daily reminder</strong> is on in the app; (2) notifications are allowed for Auremira in iOS Settings; (3) Focus or Sleep mode is not holding notifications. Reminders are scheduled on your device and work offline.</p>
+      </details>
+
+      <details>
+        <summary>How do I turn off haptics or sound?</summary>
+        <p>Open <strong>Settings &rarr; Experience</strong> and switch Haptics or Sound off. If Reduce Motion is enabled in iOS Settings, animations are simplified automatically.</p>
+      </details>
+
+      <details>
+        <summary>How do I erase my data?</summary>
+        <p>Go to <strong>Settings &rarr; Erase everything</strong>. This clears local history and settings on this device. Purchases are kept by Apple and can be restored at any time. Deleting the app also removes local data.</p>
+      </details>
+
+      <details>
+        <summary>Is my data private?</summary>
+        <p>Yes. Everything stays on your device; there is no account, no server, and no tracking. Read the full <a href="privacy.html">Privacy Policy</a>.</p>
+      </details>
+
+      <details>
+        <summary>Which devices are supported?</summary>
+        <p>Auremira requires an iPhone with iOS 16 or later. It is designed for portrait orientation.</p>
+      </details>
+
+    </section>
+
+    <section>
+      <h2>A note on what Auremira is</h2>
+      <p>Auremira is a tool for reflection. It is not a promise about what comes next, and not a substitute for professional advice. If you are going through a difficult time, please reach out to someone qualified to help.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Auremira</span>
+    <span>
+      <a href="privacy.html">Privacy Policy</a> &nbsp;&middot;&nbsp;
+      <a href="support.html">Support</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
