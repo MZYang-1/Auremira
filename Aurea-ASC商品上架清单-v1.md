@@ -84,7 +84,7 @@
 
 **红线**：截图里不得出现"转盘 / 幸运 / 预测 / 财运 / 风水 / 转运"等字样或符号；不得有倒计时、"仅此一次"、虚假限时价；状态栏保持干净（不要真实运营商与低电量）。
 
-> 真机截图目前未跑（iPhone 14 Pro 离线，锁屏断无线调试），见第 5 节待办。商品可以先建、描述先填，截图等真机在线后补齐再提交审核。
+> **状态更新（2026-12-18）**：7 张审核截图已用 **iPhone 17 模拟器（iOS 26.4）运行正式版 App** 补齐，存于 `Auremira-ASC内购审核截图/`，每个 SKU 一张付费墙图（1206×2622，RGB 无 alpha、sRGB，名称/价格/可点 Unlock 按钮齐全）。每个内购商品的 App Review 截图**正好只能传一张**，本目录每个 SKU 的文件即对应一张，无需再截。上表"图 1/图 2"为早期建议，实际按 ASC 单图位取付费墙图即可。
 
 ---
 
@@ -108,7 +108,7 @@
 - [x] en-US 描述已写入（≤55 字符短描述，无中文字符）
 - [x] 价格点选对美元金额（baseTerritory=USA，2.99 / 3.99 / 4.99 / 5.99）
 - [x] 可用性：175 个区域全部勾选，`availableInNewTerritories: true`
-- [ ] 审核截图 ≥1 张，规格与红线符合第 3 节（唯一缺失项 → 当前 `MISSING_METADATA`）
+- [x] 审核截图 1 张/SKU（✅ 2026-12-18 已出，见 `Auremira-ASC内购审核截图/`，符合第 3 节红线）
 - [ ] Reviewed 状态为 Ready to Submit（ASC 内购状态）
 - [ ] 沙盒账号实测：购买成功 → 取消静默 → 已购恢复 → Ask to Buy 待批准
 - [ ] 重装后 Restore 能恢复；退款后本地权益被移除（对应 `removeEntitlement`）
@@ -139,7 +139,7 @@ python3 tools/copy_authoring/precheck.py        # 全部规则通过
 | Bundle ID `com.mingzheyang.aurea` | ✅ 已建（ASC `3U95YBBN9A`，已带 In-App Purchase 能力） |
 | ASC App 记录 | ✅ 已建：**Auremira**，App id `6848506109`，SKU `aurea-ios-001` |
 | ASC 7 个内购商品 | ✅ 已通过 API 建档（下表），状态 `MISSING_METADATA` |
-| 审核截图 | ⬜ 待真机截图后上传（每个 SKU ≥1 张） |
+| 审核截图 | ✅ 已出 7 张（模拟器真实付费墙，每 SKU 一张，1206×2622 无 alpha sRGB），待上传 ASC |
 | 沙盒四路径 | ⬜ 商品转 Ready to Submit 后验证 |
 
 **ASC 内购资源 ID（2026-12-17）**

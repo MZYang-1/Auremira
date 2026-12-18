@@ -1,4 +1,4 @@
-# Aurea（对外名 Auremira）开发进度与待完成清单 v1.4
+# Aurea（对外名 Auremira）开发进度与待完成清单 v1.5
 
 **日期**：2026-12-17
 **范围**：`aurea/` Flutter 工程 + 配套文档 + 素材入包状态
@@ -16,13 +16,14 @@
 **v1.2**：ASC App 记录已建（**Auremira**，app id `6848506109`）；7 个非消耗型内购通过 ASC API 建档（Product ID / en-US 名称与 ≤55 字描述 / 美元价格点 / 175 区可用性），状态 `MISSING_METADATA` 仅缺审核截图；工程显示名同步为 Auremira。
 **v1.3**：审核信息出稿（App 信息 / 版本描述 / 关键词 / 审核备注 / App 隐私 / 年龄分级，自检脚本 `check_asc_metadata.py`）；三个静态页 `site/{index,privacy,support}.html`（已推送 GitHub `MZYang-1/Auremira`，`gh-pages` 分支发布，URL 已回填；待启用 Pages）；补 `PrivacyInfo.xcprivacy`、`ITSAppUsesNonExemptEncryption=false`、相册权限文案改名、分享链接换真实 App ID。
 **v1.4**：联系邮箱统一为 `aurelight@163.com`（站点 / 审核元数据 / 文档 / 仓库级 git 配置）；App 图标替换为合规版（去文字、补全背景、1024×1024 无 alpha sRGB、徽章直径 900px 安全边距，15 个尺寸全套重生成）。
+**v1.5**：7 个内购的 App Review 审核截图补齐（`Auremira-ASC内购审核截图/`，每 SKU 一张付费墙图，1206×2622 模拟器真实截图）。
 
 ---
 
 ## 0. 一句话结论
 
 **业务链路已全通、视频轨已接入真机、素材全部入包且已被代码正确消费、文案已人工审校、StoreKit 2 已接入且全部门禁归零**，代码层没有已知崩溃或回归。
-工程侧已无 P0 缺口；发版前剩余工作全在**外部配置与真机验收**：App 记录与 7 个内购已建档完毕，**只剩审核截图上传 + 沙盒账号四路径验证** + iPhone 14 Pro 观感复验。Bundle ID（`com.mingzheyang.aurea`）、分发 profile 与 ASC App（Auremira，`6848506109`）已就绪。
+工程侧已无 P0 缺口；发版前剩余工作全在**外部配置与真机验收**：App 记录、7 个内购、全部审核截图（App 截图 + 创意素材 + 内购审核图）已备齐，**只剩素材/URL 上传 + 沙盒账号四路径验证** + iPhone 14 Pro 观感复验。Bundle ID（`com.mingzheyang.aurea`）、分发 profile 与 ASC App（Auremira，`6848506109`）已就绪。
 
 ---
 
@@ -84,7 +85,7 @@
 | ~~**P0**~~ | ~~R11 规则与品牌冲突~~ | **v0.4 已关闭**：按 §4 第二人称硬约束豁免 `you`，其余开头词仍去重；`--strict` exit 0 | 已解决 |
 | ~~**P0**~~ | ~~Shadow 牌面未接进代码~~ | **v0.3 已关闭**：`Card.artPathFor()` 按朝向选图，48 张一一对应 | 已解决 |
 | ~~**P0**~~ | ~~StoreKit 2 未接~~ | **v0.6 已关闭**：自写通道 + 本地验签 + 先落库后 finish + 恢复/对账/撤销；`flutter build ios` 通过 | 已解决 |
-| **P1** | 提审材料缺口 | ✅ 审核文案与自检（`Auremira-ASC审核信息清单-v1.md` + `tools/asc_metadata.json`）；✅ 三个静态页 `site/`；✅ `PrivacyInfo.xcprivacy` + 出口合规键 + 相册权限文案；✅ **App 图标已替换为合规版**（去文字、无 alpha、1024 全套）；✅ **创意素材**（`Auremira-ASC创意素材/`：产品页标题 3840×1646 + 搜索结果 3840×2560 + 通用素材 5244×2950，均无 alpha sRGB、关键元素在安全区内）；✅ **App Store 截图两版**：合成横版 6 张 2556×1179 + **模拟器真实截图 6 张 1206×2622**（欢迎/仪式/揭牌+阅读/收藏/分享/设置，iPhone 17 模拟器，RGB 无 alpha sRGB）；⬜ 三页托管 URL 回填；⬜ 沙盒账号四路径 | GitHub Pages 未启用 / 真机观感未复验 |
+| **P1** | 提审材料缺口 | ✅ 审核文案与自检（`Auremira-ASC审核信息清单-v1.md` + `tools/asc_metadata.json`）；✅ 三个静态页 `site/`；✅ `PrivacyInfo.xcprivacy` + 出口合规键 + 相册权限文案；✅ **App 图标已替换为合规版**（去文字、无 alpha、1024 全套）；✅ **创意素材**（`Auremira-ASC创意素材/`：产品页标题 3840×1646 + 搜索结果 3840×2560 + 通用素材 5244×2950，均无 alpha sRGB、关键元素在安全区内）；✅ **App Store 截图两版**：合成横版 6 张 2556×1179 + **模拟器真实截图 6 张 1206×2622**（欢迎/仪式/揭牌+阅读/收藏/分享/设置，iPhone 17 模拟器，RGB 无 alpha sRGB）；✅ **7 张内购审核截图**（`Auremira-ASC内购审核截图/`，每 SKU 一张付费墙图）；⬜ 三页托管 URL 回填；⬜ 沙盒账号四路径 | GitHub Pages 未启用 / 真机观感未复验 |
 | ~~**P1**~~ | ~~5 款灵物无三态视频~~ | **v0.2 已关闭**：15 条转码入包，24/24 全齐 | 已解决 |
 | **P1** | 真机观感未验证 | 视频三态切换、HEVC 硬解、字体渲染、触觉渐强、通知实际送达 | 最后一批视频部署时设备掉线，未跑完 |
 | **P2** | 埋点无后台 | 只有 debugPrint | 分享率这条唯一标准目前**采不到数据** |
@@ -129,11 +130,11 @@
 5. ~~**补 5 款灵物 × 3 态 = 15 条视频**~~ — **v0.2 已完成**（12.8MB 转码入包，24/24 齐）
    - 8 款源素材除 Ember 外全是 1:1 方形，靠四边淡出扩成竖屏；后续若再补素材，建议美术直接出 9:16 省一道处理
 
-6. **ASC 内购：已建档，待补审核截图 + 沙盒四路径**（v1.2 完成建档）
+6. **ASC 内购：已建档 + 截图已出，待上传 + 沙盒四路径**（v1.2 建档 / v1.5 截图）
    - App 记录：**Auremira**，ASC id `6848506109`，Bundle ID `com.mingzheyang.aurea`，SKU `aurea-ios-001`
    - 7 个内购已通过 ASC API（`/v2/inAppPurchases`）建档，ASC IAP ID 见 `Aurea-ASC商品上架清单-v1.md` §7
    - ⚠️ 实测约束：内购本地化 `description` **上限 55 字符**，原 150+ 字长描述已改为 ≤55 字短描述（`descriptionLong` 留档）
-   - 当前状态 `MISSING_METADATA`，唯一缺失是**每个 SKU ≥1 张审核截图**（6.9" 竖屏，1320×2868 或 1290×2796，sRGB 无 alpha）；真机在线后截取上传
+   - 当前状态 `MISSING_METADATA`，唯一缺失是**每个 SKU 1 张 App Review 审核截图**；✅ 已出：`Auremira-ASC内购审核截图/`（1206×2622 模拟器真实付费墙，RGB 无 alpha sRGB，名称/价格/可点 Unlock 按钮齐全），上传后转 Ready to Submit
    - 上传截图 → 商品转 Ready to Submit → 沙盒账号验证：购买成功 / 取消静默 / 已购恢复 / Ask to Buy 待批准
    - 追加验收：重装后 restore 恢复、退款后本地权益被移除
    - 机器可读源：`tools/asc_products.json`；自检：`python3 tools/check_asc_products.py`（SKU 三方一致 + 禁用词 + ≤55 字符，已做负向测试）
