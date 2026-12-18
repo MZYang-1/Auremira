@@ -3,7 +3,7 @@
 **日期**：2026-12-17
 **用途**：在 App Store Connect 逐项照抄填写版本 1.0 的审核信息（App 信息 / 版本信息 / 审核信息 / App 隐私 / 年龄分级 / 出口合规）。
 **数据来源**：`aurea/tools/asc_metadata.json`（机器可读单一事实来源）、`aurea/tools/check_asc_metadata.py`（自检）。
-**配套站点**：`site/privacy.html`、`site/support.html`、`site/index.html`（本次同时交付，需上传后得到 https 地址回填）。
+**配套站点**：已发布到 GitHub Pages（`gh-pages` 分支）；Marketing `https://mzyang-1.github.io/Auremira/`、Privacy `https://mzyang-1.github.io/Auremira/privacy.html`、Support `https://mzyang-1.github.io/Auremira/support.html`。**需先在 GitHub 仓库 Settings → Pages → Source 选 `gh-pages` / root 启用一次，启用前链接为 404。**
 **口径**：所有对外文案已过 `aurea/tools/wordlists/` 全部禁用词（词边界匹配）与 ASC 字段长度上限校验。
 
 ---
@@ -95,8 +95,8 @@ First release. A quiet 30-second ritual: light your object, draw one card, and k
 
 | 字段 | 值 | 说明 |
 |---|---|---|
-| 支持网址（Support URL） | **待回填** | 上传 `site/support.html` 后的 https 地址（必填） |
-| 隐私政策网址（Privacy Policy URL） | **待回填** | 上传 `site/privacy.html` 后的 https 地址（必填） |
+| 支持网址（Support URL） | `https://mzyang-1.github.io/Auremira/support.html` | GitHub Pages，**启用后生效**（必填） |
+| 隐私政策网址（Privacy Policy URL） | `https://mzyang-1.github.io/Auremira/privacy.html` | GitHub Pages，**启用后生效**（必填） |
 | 营销网址（Marketing URL） | 可选 | 上传 `site/index.html` 后的 https 地址 |
 
 > 三个页面都在 `site/` 下，纯静态、无外部 CDN 依赖（字体已随包放在 `site/assets/fonts/`）。上传整个 `site/` 目录即可，三个页面互相有导航链接。页面内联系方式统一为 `aurelight@163.com`。
@@ -154,7 +154,7 @@ dart run tools/check_content.dart --strict
 python3 tools/copy_authoring/precheck.py
 ```
 
-`check_asc_metadata.py` 当前会报 2 条 WARN（`supportUrl` / `privacyPolicyUrl` 为空），回填托管地址后归零。
+`check_asc_metadata.py` 现已 0 警告：三个 URL 已回填为 GitHub Pages 地址。启用 Pages 后访问 200 即可提交。
 
 ---
 

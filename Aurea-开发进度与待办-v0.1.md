@@ -14,7 +14,7 @@
 **v1.0**：`Aurea` 名称在 ASC 被占用，对外显示名改为 **Aureate**；工程内 4 处显示名同步（Info.plist / app title / 启动错误文案 / 分享文案）；Bundle ID、SKU 与工程代号不变。
 **v1.1**：`Aureate`、`Auriel` 在 ASC 同样被占用，对外显示名定为 **Aurelight**（造词，六区精确无占用）；4 处显示名同步为 Aurelight。
 **v1.2**：ASC App 记录已建（**Auremira**，app id `6848506109`）；7 个非消耗型内购通过 ASC API 建档（Product ID / en-US 名称与 ≤55 字描述 / 美元价格点 / 175 区可用性），状态 `MISSING_METADATA` 仅缺审核截图；工程显示名同步为 Auremira。
-**v1.3**：审核信息出稿（App 信息 / 版本描述 / 关键词 / 审核备注 / App 隐私 / 年龄分级，自检脚本 `check_asc_metadata.py`）；三个静态页 `site/{index,privacy,support}.html`；补 `PrivacyInfo.xcprivacy`、`ITSAppUsesNonExemptEncryption=false`、相册权限文案改名、分享链接换真实 App ID。
+**v1.3**：审核信息出稿（App 信息 / 版本描述 / 关键词 / 审核备注 / App 隐私 / 年龄分级，自检脚本 `check_asc_metadata.py`）；三个静态页 `site/{index,privacy,support}.html`（已推送 GitHub `MZYang-1/Auremira`，`gh-pages` 分支发布，URL 已回填；待启用 Pages）；补 `PrivacyInfo.xcprivacy`、`ITSAppUsesNonExemptEncryption=false`、相册权限文案改名、分享链接换真实 App ID。
 **v1.4**：联系邮箱统一为 `aurelight@163.com`（站点 / 审核元数据 / 文档 / 仓库级 git 配置）；App 图标替换为合规版（去文字、补全背景、1024×1024 无 alpha sRGB、徽章直径 900px 安全边距，15 个尺寸全套重生成）。
 
 ---
@@ -84,7 +84,7 @@
 | ~~**P0**~~ | ~~R11 规则与品牌冲突~~ | **v0.4 已关闭**：按 §4 第二人称硬约束豁免 `you`，其余开头词仍去重；`--strict` exit 0 | 已解决 |
 | ~~**P0**~~ | ~~Shadow 牌面未接进代码~~ | **v0.3 已关闭**：`Card.artPathFor()` 按朝向选图，48 张一一对应 | 已解决 |
 | ~~**P0**~~ | ~~StoreKit 2 未接~~ | **v0.6 已关闭**：自写通道 + 本地验签 + 先落库后 finish + 恢复/对账/撤销；`flutter build ios` 通过 | 已解决 |
-| **P1** | 提审材料缺口 | ✅ 审核文案与自检（`Auremira-ASC审核信息清单-v1.md` + `tools/asc_metadata.json`）；✅ 三个静态页 `site/`；✅ `PrivacyInfo.xcprivacy` + 出口合规键 + 相册权限文案；✅ **App 图标已替换为合规版**（去文字、无 alpha、1024 全套）；✅ **创意素材**（`Auremira-ASC创意素材/`：产品页标题 3840×1646 + 搜索结果 3840×2560 + 通用素材 5244×2950，均无 alpha sRGB、关键元素在安全区内）；✅ **App Store 截图 6 张**（横版 2556×1179，欢迎/仪式/揭牌/阅读/收藏/分享）；⬜ 三页托管 URL 回填；⬜ 沙盒账号四路径 | URL 不齐无法提交审核 |
+| **P1** | 提审材料缺口 | ✅ 审核文案与自检（`Auremira-ASC审核信息清单-v1.md` + `tools/asc_metadata.json`）；✅ 三个静态页 `site/`；✅ `PrivacyInfo.xcprivacy` + 出口合规键 + 相册权限文案；✅ **App 图标已替换为合规版**（去文字、无 alpha、1024 全套）；✅ **创意素材**（`Auremira-ASC创意素材/`：产品页标题 3840×1646 + 搜索结果 3840×2560 + 通用素材 5244×2950，均无 alpha sRGB、关键元素在安全区内）；✅ **App Store 截图 6 张**（横版 2556×1179，欢迎/仪式/揭牌/阅读/收藏/分享）；⬜ 三页托管 URL 回填；⬜ 沙盒账号四路径 | GitHub Pages 未启用 / 真机观感未复验 |
 | ~~**P1**~~ | ~~5 款灵物无三态视频~~ | **v0.2 已关闭**：15 条转码入包，24/24 全齐 | 已解决 |
 | **P1** | 真机观感未验证 | 视频三态切换、HEVC 硬解、字体渲染、触觉渐强、通知实际送达 | 最后一批视频部署时设备掉线，未跑完 |
 | **P2** | 埋点无后台 | 只有 debugPrint | 分享率这条唯一标准目前**采不到数据** |
