@@ -163,7 +163,7 @@ python3 tools/copy_authoring/precheck.py
 | # | 缺口 | 状态 | 说明 |
 |---|---|---|---|
 | 1 | App 图标 | ✅ 已完成 | 基于即梦徽章图去掉底部 `Aurea` 文字并补全背景，1024×1024、RGB 无 alpha、sRGB、全出血深色底、徽章直径 900px 安全边距；`AppIcon.appiconset` 15 个尺寸全部重生成 |
-| 2 | 审核截图 | ✅ 已出 6 张 | `Auremira-ASC截屏/` 横版 2556×1179（iPhone 6.1" Pro），RGB 无 alpha、sRGB；六页：欢迎 / 仪式 / 揭牌 / 阅读 / 收藏架 / 分享。**注**：App 仅竖屏，截图采用「左侧文案 + 右侧竖屏真机画面」构图；若 ASC 要求竖屏截图，需另出 1179×2556 版 |
+| 2 | 审核截图 | ✅ 两版齐备 | ①合成横版 `Auremira-ASC截屏/` 6 张 2556×1179；②**模拟器真实截图** `Auremira-ASC截屏-模拟器/` 6 张 1206×2622（iPhone 17 / 6.3"，RGB 无 alpha、sRGB），六页：欢迎 / 仪式 / 揭牌+阅读 / 收藏架 / 分享卡片 / 设置。真实版由 Xcode 模拟器运行正式版 App 截取，符合 2.3.3「展示使用中的真实界面」 |
 | 3 | 7 个内购的审核截图 | ⬜ 待补 | 每个 SKU ≥1 张，上传后内购才会从 `MISSING_METADATA` 转 Ready to Submit |
 | 4 | 三个页面托管 + URL 回填 | ⬜ 待上传 | 上传 `site/` 后把 Support / Privacy / Marketing URL 填进 ASC 与 `asc_metadata.json` |
 | 5 | 占位符替换 | ⬜ 待填 | 版权里的 `[LEGAL NAME]`、审核联系人的 `[CONTACT NAME]/[PHONE]`（邮箱已填 `aurelight@163.com`） |
