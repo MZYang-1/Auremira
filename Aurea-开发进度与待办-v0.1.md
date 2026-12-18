@@ -1,6 +1,6 @@
-# Aurea（对外名 Auremira）开发进度与待完成清单 v1.5
+# Aurea（对外名 Auremira）开发进度与待完成清单 v1.6
 
-**日期**：2026-12-17
+**日期**：2026-12-18
 **范围**：`aurea/` Flutter 工程 + 配套文档 + 素材入包状态
 **口径**：以下结论全部基于本机实测（`flutter analyze` / `flutter test` / `flutter build ios` / 文件与内容校验），非估算。
 **v0.2**：8 款灵物三态视频 24/24 全部补齐；272 条占位文案出稿入库。
@@ -17,6 +17,7 @@
 **v1.3**：审核信息出稿（App 信息 / 版本描述 / 关键词 / 审核备注 / App 隐私 / 年龄分级，自检脚本 `check_asc_metadata.py`）；三个静态页 `site/{index,privacy,support}.html`（已推送 GitHub `MZYang-1/Auremira`，`gh-pages` 分支发布，URL 已回填；待启用 Pages）；补 `PrivacyInfo.xcprivacy`、`ITSAppUsesNonExemptEncryption=false`、相册权限文案改名、分享链接换真实 App ID。
 **v1.4**：联系邮箱统一为 `aurelight@163.com`（站点 / 审核元数据 / 文档 / 仓库级 git 配置）；App 图标替换为合规版（去文字、补全背景、1024×1024 无 alpha sRGB、徽章直径 900px 安全边距，15 个尺寸全套重生成）。
 **v1.5**：7 个内购的 App Review 审核截图补齐（`Auremira-ASC内购审核截图/`，每 SKU 一张付费墙图，1206×2622 模拟器真实截图）。
+**v1.6**：首发构建归档并上传 ASC（version 1.0.0 / build 1，48.1 MB，profile `Aurea App Store`）；`xcrun altool` 上传成功无错误（1 条 SDK 版本提醒：iOS 26.4 SDK 构建，2027 年 4 月起须换 iOS 27 SDK，不影响本次提审）；Apple 后台处理完成，processingState=VALID（构建 ID `20c3cca8-2202-4c72-b7ae-f07925586ebd`）。补 6 张 13 英寸 iPad 截图（2064×2752，`Auremira-ASC截屏-iPad13/`，Apple 对支持 iPadOS 的 App 强制要求）。
 
 ---
 

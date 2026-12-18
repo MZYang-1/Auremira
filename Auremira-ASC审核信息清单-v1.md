@@ -163,8 +163,8 @@ python3 tools/copy_authoring/precheck.py
 | # | 缺口 | 状态 | 说明 |
 |---|---|---|---|
 | 1 | App 图标 | ✅ 已完成 | 基于即梦徽章图去掉底部 `Aurea` 文字并补全背景，1024×1024、RGB 无 alpha、sRGB、全出血深色底、徽章直径 900px 安全边距；`AppIcon.appiconset` 15 个尺寸全部重生成 |
-| 2 | 审核截图 | ✅ 两版齐备 | ①合成横版 `Auremira-ASC截屏/` 6 张 2556×1179；②**模拟器真实截图** `Auremira-ASC截屏-模拟器/` 6 张 1206×2622（iPhone 17 / 6.3"，RGB 无 alpha、sRGB），六页：欢迎 / 仪式 / 揭牌+阅读 / 收藏架 / 分享卡片 / 设置。真实版由 Xcode 模拟器运行正式版 App 截取，符合 2.3.3「展示使用中的真实界面」 |
+| 2 | 审核截图 | ✅ 三版齐备 | ①合成横版 `Auremira-ASC截屏/` 6 张 2556×1179；②**iPhone 模拟器真实截图** `Auremira-ASC截屏-模拟器/` 6 张 1206×2622（iPhone 17 / 6.3"）；③**13 英寸 iPad 截图** `Auremira-ASC截屏-iPad13/` 6 张 **2064×2752**（iPad Pro 13" M4/M5，Apple 规定的 13 英寸 iPad 必需尺寸），均为 RGB 无 alpha、sRGB，六页：欢迎 / 仪式 / 揭牌+阅读 / 收藏架 / 分享卡片 / 设置。真实版由 Xcode 模拟器运行 App 截取，符合 2.3.3「展示使用中的真实界面」；App 支持 iPadOS（`TARGETED_DEVICE_FAMILY=1,2`）故 13 英寸 iPad 截图为**强制项** |
 | 3 | 7 个内购的审核截图 | ✅ 已出 7 张 | `Auremira-ASC内购审核截图/` 每个 SKU 一张付费墙图（1206×2622，RGB 无 alpha、sRGB），由模拟器真实 App 弹出各灵物付费墙截取，含名称/描述/`Unlock · $X.XX` 可点按钮。上传后内购从 `MISSING_METADATA` 转 Ready to Submit |
 | 4 | 三个页面托管 + URL 回填 | ⬜ 待上传 | 上传 `site/` 后把 Support / Privacy / Marketing URL 填进 ASC 与 `asc_metadata.json` |
 | 5 | 占位符替换 | ⬜ 待填 | 版权里的 `[LEGAL NAME]`、审核联系人的 `[CONTACT NAME]/[PHONE]`（邮箱已填 `aurelight@163.com`） |
-| 6 | 构建上传 | ⬜ 待做 | `flutter build ipa` 后通过 Xcode Organizer / Transporter 上传，选构建版本并提交审核 |
+| 6 | 构建上传 | ✅ 已上传 VALID | v1.6：version 1.0.0 / build 1，48.1 MB，altool 上传成功；Apple 后台处理完成，processingState=**VALID**，构建 ID `20c3cca8-2202-4c72-b7ae-f07925586ebd`。待确认元数据/截图后在 ASC 手动提交审核 |
