@@ -1,4 +1,4 @@
-# Aurea（对外名 Auremira）开发进度与待完成清单 v1.6
+# Aurea（对外名 Auremira）开发进度与待完成清单 v1.7
 
 **日期**：2026-12-18
 **范围**：`aurea/` Flutter 工程 + 配套文档 + 素材入包状态
@@ -18,6 +18,8 @@
 **v1.4**：联系邮箱统一为 `aurelight@163.com`（站点 / 审核元数据 / 文档 / 仓库级 git 配置）；App 图标替换为合规版（去文字、补全背景、1024×1024 无 alpha sRGB、徽章直径 900px 安全边距，15 个尺寸全套重生成）。
 **v1.5**：7 个内购的 App Review 审核截图补齐（`Auremira-ASC内购审核截图/`，每 SKU 一张付费墙图，1206×2622 模拟器真实截图）。
 **v1.6**：首发构建归档并上传 ASC（version 1.0.0 / build 1，48.1 MB，profile `Aurea App Store`）；`xcrun altool` 上传成功无错误（1 条 SDK 版本提醒：iOS 26.4 SDK 构建，2027 年 4 月起须换 iOS 27 SDK，不影响本次提审）；Apple 后台处理完成，processingState=VALID（构建 ID `20c3cca8-2202-4c72-b7ae-f07925586ebd`）。补 6 张 13 英寸 iPad 截图（2064×2752，`Auremira-ASC截屏-iPad13/`，Apple 对支持 iPadOS 的 App 强制要求）。
+
+**v1.7**：真机（iPhone 14 Pro / iOS 27.2.1）安装验证发现 build 1 白屏——根因是传递依赖 `objective_c 9.5.0`（`path_provider_foundation 2.6.0` 引入）在 iOS 26.4 模拟器与 iOS 27.2 真机上 `DOBJC_initializeApi` 无法解析，Dart 引擎初始化失败。已在 `pubspec.yaml` 正式锁定 `objective_c: 9.2.4`（满足 `^9.2.1`），版本号递增至 `1.0.0+2`；门禁全绿（analyze 0 / test 192/192 / asc products+metadata 0 WARN）；修复版 47.4 MB IPA 已上传 ASC，**build 1 必须废弃，后续审核使用 build 2**。
 
 ---
 

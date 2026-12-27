@@ -16,7 +16,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 1.0.0+1
+version: 1.0.0+2
 
 environment:
   sdk: ^3.10.7
@@ -122,3 +122,9 @@ flutter:
           weight: 500
         - asset: assets/fonts/Inter-600.ttf
           weight: 600
+
+# objective_c 9.5.0 在 iOS 26.4 模拟器 / iOS 27.2 真机上导致 DOBJC_initializeApi
+# 无法解析、Dart 引擎初始化失败并白屏（path_provider_foundation 2.6.0 传递依赖）。
+# 锁定到已验证可用的 9.2.4（满足 ^9.2.1 约束），直至上游修复。
+dependency_overrides:
+  objective_c: 9.2.4
