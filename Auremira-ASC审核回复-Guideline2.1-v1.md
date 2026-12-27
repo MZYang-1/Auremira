@@ -3,7 +3,7 @@
 **日期**：2026-12-21
 **触发**：Apple 发来 *Guideline 2.1 – Information Needed – New App Submission*，要求 7 项补充信息。
 **用法**：
-1. 下方 **Part B 英文正文** → 粘贴到 App Store Connect 的 **Resolution Center 回复框**；
+1. 下方 **Part B 精简版（340 词）** → 粘贴到 App Store Connect 的 **Resolution Center 回复框**（若后台按 668 字符限制，改用 **Part B-2 极简版 631 字符**）；
 2. 同一段英文 → 再粘贴到 **版本信息 → App Review Information → Notes** 字段（Apple 明确要求两处都放）；
 3. **Part A 的真机录屏** 由你本人操作完成后，作为附件上传到回复框。
 
@@ -52,7 +52,52 @@ Apple 原文要求 *"captured on a physical device, running the latest operating
 
 ---
 
-## Part B · 英文回复正文（粘贴到 Resolution Center + Notes 字段）
+## Part B · 英文回复正文（精简版，340 词，主推粘贴到 Resolution Center + Notes）
+
+> Apple 回复框上限 668：本版 **340 词 / 2210 字符**，7 项全覆盖、禁用词 0 命中。若后台实际按 668 **字符**限制，请改用 Part B-2 极简版（631 字符）。
+
+```text
+Dear App Review Team,
+
+A screen recording is attached, and the same information is added to the Notes field. We also uploaded build 2 (1.0.0) to fix a startup issue found in physical-device testing; please review the latest build.
+
+1. Screen recording: Captured on an iPhone 14 Pro running the latest iOS, starting from the Home Screen. It shows onboarding, lighting the object, drawing and reading the day's card, saving and sharing, the Collection shelf, the paywall, a purchase, and Restore Purchases in Settings. Auremira has no accounts and no user-generated content, so there is no registration, login, deletion, reporting, or blocking flow.
+
+2. Purpose and audience: A daily 30-second self-reflection ritual (Lifestyle) for adults seeking a short, quiet, private pause. It offers a calm check-in: light an animated object, draw one original card, and read a single reflective line. It is a tool for reflection, not a promise about what comes next and not professional advice.
+
+3. Setup and main features: No account, credentials, or sample files. The app works immediately; birthday and reminders are optional. The core flow is free. Tap a locked object in Collection to see the paywall, and use Restore Purchases in Settings to restore.
+
+4. External services: Fully on-device. No backend, data provider, authentication, analytics, crash SDK, ads, or AI. All content and media are bundled. The only external service is Apple StoreKit 2 for purchases; no personal or payment data is received. Fonts are loaded locally.
+
+5. Regional differences: None. First release is in the United States; all content is English and identical across storefronts.
+
+6. Regulated industry / third-party material: Lifestyle app, not regulated; no medical, psychological, financial, or spiritual advice. No protected third-party material except two SIL OFL 1.1 fonts (Cormorant Garamond and Inter), with licenses bundled. All artwork and videos are original.
+
+7. In-app purchases: Seven non-consumables ($2.99-$5.99) each permanently unlock one animated object. Ember and all daily cards and text are free. Purchases are restored through the user's Apple account.
+
+Thank you for your review.
+Auremira Team | aurelight@163.com
+```
+
+---
+
+## Part B-2 · 极简版（631 字符 / 92 词，仅当后台按 668 字符限制时使用）
+
+```text
+Attached: iPhone 14 Pro (latest iOS) recording; review build 2 (startup fix).
+1. Recording: launch, onboarding, card, share, paywall, purchase, Restore. No accounts/UGC.
+2. Purpose: 30-second daily self-reflection for adults (Lifestyle); not advice.
+3. Setup: No account/files; core flow free; buy in Collection, Restore in Settings.
+4. Services: On-device; no backend, AI, analytics, ads or data; only StoreKit 2.
+5. Regions: No differences; US release, English.
+6. Third-party: Not regulated; SIL OFL 1.1 fonts only; original art.
+7. IAP: 7 non-consumables unlock objects only; Ember and all cards free; restorable.
+Auremira Team
+```
+
+---
+
+## Part B-3 · 完整版（原稿备查，字数超限，勿直接粘贴）
 
 ```text
 Dear App Review Team,
@@ -102,6 +147,7 @@ aurelight@163.com
 | 5 | 录屏 MP4 已作为附件上传 | ⬜ |
 | 6 | 7 个内购商品均为 Ready to Submit（否则触发 3.1.1） | ⬜ |
 | 7 | 回复中无 fortune/tarot/psychic/predict/luck/horoscope/zodiac 禁用词 | ✅ 已核对 |
+| 8 | 回复字数 ≤668（Part B 精简版 340 词 / Part B-2 极简版 631 字符） | ✅ 已压缩并复核 |
 
 ---
 
