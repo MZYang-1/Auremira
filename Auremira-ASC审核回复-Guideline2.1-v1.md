@@ -95,7 +95,7 @@ aurelight@163.com
 | # | 项 | 状态 |
 |---|---|---|
 | 1 | iPhone 14 Pro 已连接并升级到最新 iOS（**iOS 27.2.1**，2026-12-27 已装好修复版 App 并确认正常显示） | ✅ 已完成 |
-| 1b | 白屏根因修复（`objective_c 9.5.0 → 9.2.4`）已随 **1.0.0 (build 2)** 上传 ASC，待 Apple 处理为 VALID | ✅ 已上传 / ⬜ 待 VALID |
+| 1b | 白屏根因修复（`objective_c 9.5.0 → 9.2.4`）已随 **1.0.0 (build 2)** 上传 ASC 并 **VALID**（ID `13040de1-2af0-4c21-a850-87db9b6381bc`），build 1 废弃 | ✅ 已完成 |
 | 2 | 真机录屏已按 A3 脚本完成（含启动 + 完整流程 + 付费墙 + 购买 + 恢复） | ⬜ 待你录制 |
 | 3 | 英文正文已粘贴到 **Resolution Center 回复框** | ⬜ |
 | 4 | 同一段英文已粘贴到 **App Review Information → Notes** | ⬜ |
